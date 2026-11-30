@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-23T15:56:43.317Z",
+  "generatedAt": "2026-11-30T16:53:01.203Z",
   "repos": {
     "a2aproject/a2a": {
       "nameWithOwner": "a2aproject/A2A",
-      "stars": 26643,
-      "pushedAt": "2026-11-20T12:53:38Z",
+      "stars": 26755,
+      "pushedAt": "2026-11-30T13:23:37Z",
       "createdAt": "2025-03-25T18:44:21Z",
       "archived": false,
       "isFork": false,
@@ -17,8 +17,8 @@
     },
     "agentgateway/agentgateway": {
       "nameWithOwner": "agentgateway/agentgateway",
-      "stars": 6380,
-      "pushedAt": "2026-11-23T13:16:50Z",
+      "stars": 6542,
+      "pushedAt": "2026-11-30T16:24:59Z",
       "createdAt": "2025-03-18T20:55:22Z",
       "archived": false,
       "isFork": false,
@@ -31,7 +31,7 @@
     },
     "ai-dynamo/aiconfigurator": {
       "nameWithOwner": "ai-dynamo/aiconfigurator",
-      "stars": 470,
+      "stars": 476,
       "pushedAt": "2026-10-29T04:17:46Z",
       "createdAt": "2025-07-22T04:28:47Z",
       "archived": false,
@@ -45,8 +45,8 @@
     },
     "ai-dynamo/aiperf": {
       "nameWithOwner": "ai-dynamo/aiperf",
-      "stars": 904,
-      "pushedAt": "2026-11-20T20:50:40Z",
+      "stars": 922,
+      "pushedAt": "2026-11-30T09:36:18Z",
       "createdAt": "2025-04-16T22:51:08Z",
       "archived": false,
       "isFork": false,
@@ -59,36 +59,36 @@
     },
     "ai-dynamo/aisim": {
       "nameWithOwner": "ai-dynamo/aisim",
-      "stars": 141,
-      "pushedAt": "2026-11-23T15:41:40Z",
+      "stars": 149,
+      "pushedAt": "2026-11-30T16:25:50Z",
       "createdAt": "2026-08-11T00:17:42Z",
       "archived": false,
       "isFork": false,
       "license": "NOASSERTION",
       "latestRelease": {
-        "tag": "v0.13.0",
-        "publishedAt": "2026-10-21T23:51:49Z"
+        "tag": "v0.14.0",
+        "publishedAt": "2026-11-24T20:12:31Z"
       },
       "description": "AISim predicts LLM serving behavior and searches for strong deployment configurations offline, without bringing up a GPU serving cluster"
     },
     "ai-dynamo/dynamo": {
       "nameWithOwner": "ai-dynamo/dynamo",
-      "stars": 8555,
-      "pushedAt": "2026-11-23T15:47:42Z",
+      "stars": 8594,
+      "pushedAt": "2026-11-30T16:49:41Z",
       "createdAt": "2025-03-03T18:40:07Z",
       "archived": false,
       "isFork": false,
       "license": "NOASSERTION",
       "latestRelease": {
-        "tag": "v1.6.2",
-        "publishedAt": "2026-11-05T22:11:38Z"
+        "tag": "v1.7.0",
+        "publishedAt": "2026-11-24T07:08:34Z"
       },
       "description": "A Datacenter Scale Distributed Inference Serving Framework"
     },
     "ai-dynamo/grove": {
       "nameWithOwner": "ai-dynamo/grove",
-      "stars": 298,
-      "pushedAt": "2026-11-23T15:18:55Z",
+      "stars": 299,
+      "pushedAt": "2026-11-30T14:24:21Z",
       "createdAt": "2024-09-25T16:54:47Z",
       "archived": false,
       "isFork": false,
@@ -101,8 +101,8 @@
     },
     "ai-dynamo/modelexpress": {
       "nameWithOwner": "ai-dynamo/modelexpress",
-      "stars": 205,
-      "pushedAt": "2026-11-23T09:39:41Z",
+      "stars": 209,
+      "pushedAt": "2026-11-30T09:01:23Z",
       "createdAt": "2025-05-13T17:45:18Z",
       "archived": false,
       "isFork": false,
@@ -115,8 +115,8 @@
     },
     "ai-dynamo/nixl": {
       "nameWithOwner": "ai-dynamo/nixl",
-      "stars": 1375,
-      "pushedAt": "2026-11-23T15:55:00Z",
+      "stars": 1392,
+      "pushedAt": "2026-11-30T15:52:54Z",
       "createdAt": "2025-03-05T17:20:28Z",
       "archived": false,
       "isFork": false,
@@ -129,7 +129,7 @@
     },
     "ali-vilab/teacache": {
       "nameWithOwner": "ali-vilab/TeaCache",
-      "stars": 1394,
+      "stars": 1396,
       "pushedAt": "2025-06-08T14:29:09Z",
       "createdAt": "2024-11-27T09:34:58Z",
       "archived": false,
@@ -140,7 +140,7 @@
     },
     "alibaba/clusterdata": {
       "nameWithOwner": "alibaba/clusterdata",
-      "stars": 2272,
+      "stars": 2282,
       "pushedAt": "2026-10-13T09:47:22Z",
       "createdAt": "2017-09-05T03:16:34Z",
       "archived": false,
@@ -151,8 +151,8 @@
     },
     "alibaba/mnn": {
       "nameWithOwner": "alibaba/MNN",
-      "stars": 16605,
-      "pushedAt": "2026-11-23T11:27:02Z",
+      "stars": 16664,
+      "pushedAt": "2026-11-30T13:07:29Z",
       "createdAt": "2019-04-15T07:40:18Z",
       "archived": false,
       "isFork": false,
@@ -165,8 +165,8 @@
     },
     "alibaba/rtp-llm": {
       "nameWithOwner": "alibaba/rtp-llm",
-      "stars": 1402,
-      "pushedAt": "2026-11-23T15:48:06Z",
+      "stars": 1404,
+      "pushedAt": "2026-11-30T16:50:44Z",
       "createdAt": "2023-12-27T08:22:59Z",
       "archived": false,
       "isFork": false,
@@ -190,7 +190,7 @@
     },
     "amd/quark": {
       "nameWithOwner": "amd/Quark",
-      "stars": 190,
+      "stars": 193,
       "pushedAt": "2026-11-23T11:11:52Z",
       "createdAt": "2024-06-19T10:27:17Z",
       "archived": false,
@@ -204,7 +204,7 @@
     },
     "amd/ryzenai-sw": {
       "nameWithOwner": "amd/RyzenAI-SW",
-      "stars": 902,
+      "stars": 900,
       "pushedAt": "2026-11-18T19:45:59Z",
       "createdAt": "2023-05-12T00:10:59Z",
       "archived": false,
@@ -218,8 +218,8 @@
     },
     "apache/tvm": {
       "nameWithOwner": "apache/tvm",
-      "stars": 13923,
-      "pushedAt": "2026-11-22T08:52:25Z",
+      "stars": 13932,
+      "pushedAt": "2026-11-24T19:47:31Z",
       "createdAt": "2016-10-12T22:20:28Z",
       "archived": false,
       "isFork": false,
@@ -232,7 +232,7 @@
     },
     "apple/coremltools": {
       "nameWithOwner": "apple/coremltools",
-      "stars": 5456,
+      "stars": 5465,
       "pushedAt": "2026-09-30T16:18:33Z",
       "createdAt": "2017-06-30T07:39:02Z",
       "archived": false,
@@ -246,8 +246,8 @@
     },
     "areal-project/areal": {
       "nameWithOwner": "areal-project/AReaL",
-      "stars": 5930,
-      "pushedAt": "2026-11-23T13:29:08Z",
+      "stars": 5943,
+      "pushedAt": "2026-11-30T14:23:13Z",
       "createdAt": "2025-02-24T07:23:43Z",
       "archived": false,
       "isFork": false,
@@ -260,7 +260,7 @@
     },
     "argmaxinc/argmax-oss-swift": {
       "nameWithOwner": "argmaxinc/argmax-oss-swift",
-      "stars": 6472,
+      "stars": 6478,
       "pushedAt": "2026-10-27T23:59:52Z",
       "createdAt": "2024-01-26T07:11:52Z",
       "archived": false,
@@ -274,8 +274,8 @@
     },
     "azure/azurepublicdataset": {
       "nameWithOwner": "Azure/AzurePublicDataset",
-      "stars": 1231,
-      "pushedAt": "2026-11-17T05:43:12Z",
+      "stars": 1237,
+      "pushedAt": "2026-11-24T18:44:45Z",
       "createdAt": "2017-08-18T17:37:45Z",
       "archived": false,
       "isFork": false,
@@ -288,21 +288,21 @@
     },
     "basetenlabs/truss": {
       "nameWithOwner": "basetenlabs/truss",
-      "stars": 1236,
-      "pushedAt": "2026-11-20T22:59:48Z",
+      "stars": 1242,
+      "pushedAt": "2026-11-30T16:49:37Z",
       "createdAt": "2022-07-06T05:39:37Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v0.18.43",
-        "publishedAt": "2026-11-20T02:03:59Z"
+        "tag": "v0.18.44",
+        "publishedAt": "2026-11-26T05:38:00Z"
       },
       "description": "The simplest way to serve AI/ML models in production"
     },
     "bentoml/bentoml": {
       "nameWithOwner": "bentoml/BentoML",
-      "stars": 8949,
+      "stars": 8954,
       "pushedAt": "2026-11-17T01:44:00Z",
       "createdAt": "2019-04-02T01:39:27Z",
       "archived": false,
@@ -316,7 +316,7 @@
     },
     "bentoml/llm-optimizer": {
       "nameWithOwner": "bentoml/llm-optimizer",
-      "stars": 205,
+      "stars": 206,
       "pushedAt": "2026-10-20T01:42:02Z",
       "createdAt": "2025-07-28T17:17:20Z",
       "archived": false,
@@ -327,22 +327,22 @@
     },
     "berriai/litellm": {
       "nameWithOwner": "BerriAI/litellm",
-      "stars": 63770,
-      "pushedAt": "2026-11-23T15:04:32Z",
+      "stars": 64180,
+      "pushedAt": "2026-11-30T16:45:10Z",
       "createdAt": "2023-07-27T00:09:52Z",
       "archived": false,
       "isFork": false,
       "license": "NOASSERTION",
       "latestRelease": {
-        "tag": "v1.110.2",
-        "publishedAt": "2026-11-20T04:06:19Z"
+        "tag": "v1.111.1",
+        "publishedAt": "2026-11-29T00:04:20Z"
       },
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
     },
     "bitsandbytes-foundation/bitsandbytes": {
       "nameWithOwner": "bitsandbytes-foundation/bitsandbytes",
-      "stars": 8548,
-      "pushedAt": "2026-11-02T14:36:37Z",
+      "stars": 8560,
+      "pushedAt": "2026-11-27T20:30:20Z",
       "createdAt": "2021-06-04T00:10:34Z",
       "archived": false,
       "isFork": false,
@@ -355,7 +355,7 @@
     },
     "bytedance-seed/triton-distributed": {
       "nameWithOwner": "ByteDance-Seed/Triton-distributed",
-      "stars": 1589,
+      "stars": 1596,
       "pushedAt": "2026-11-23T11:43:03Z",
       "createdAt": "2025-04-02T06:57:03Z",
       "archived": false,
@@ -366,8 +366,8 @@
     },
     "cactus-compute/cactus": {
       "nameWithOwner": "cactus-compute/cactus",
-      "stars": 14895,
-      "pushedAt": "2026-11-22T21:13:52Z",
+      "stars": 15014,
+      "pushedAt": "2026-11-29T23:07:12Z",
       "createdAt": "2026-02-24T04:50:47Z",
       "archived": false,
       "isFork": false,
@@ -377,8 +377,8 @@
     },
     "cfregly/ai-performance-engineering": {
       "nameWithOwner": "cfregly/ai-performance-engineering",
-      "stars": 2243,
-      "pushedAt": "2026-11-19T01:16:46Z",
+      "stars": 2259,
+      "pushedAt": "2026-11-30T16:18:55Z",
       "createdAt": "2025-04-21T13:16:52Z",
       "archived": false,
       "isFork": false,
@@ -399,8 +399,8 @@
     },
     "comfy-org/comfyui": {
       "nameWithOwner": "Comfy-Org/ComfyUI",
-      "stars": 148262,
-      "pushedAt": "2026-11-23T15:33:46Z",
+      "stars": 149347,
+      "pushedAt": "2026-11-30T16:51:07Z",
       "createdAt": "2023-01-17T03:15:56Z",
       "archived": false,
       "isFork": false,
@@ -413,8 +413,8 @@
     },
     "containers/ramalama": {
       "nameWithOwner": "containers/ramalama",
-      "stars": 3118,
-      "pushedAt": "2026-11-23T00:03:40Z",
+      "stars": 3123,
+      "pushedAt": "2026-11-30T14:31:19Z",
       "createdAt": "2024-07-24T19:09:58Z",
       "archived": false,
       "isFork": false,
@@ -427,8 +427,8 @@
     },
     "contrastive-lm/clm": {
       "nameWithOwner": "Contrastive-LM/CLM",
-      "stars": 3216,
-      "pushedAt": "2026-10-05T21:13:17Z",
+      "stars": 3219,
+      "pushedAt": "2026-11-28T02:27:27Z",
       "createdAt": "2026-09-23T19:29:56Z",
       "archived": false,
       "isFork": false,
@@ -463,8 +463,8 @@
     },
     "dao-ailab/flash-attention": {
       "nameWithOwner": "Dao-AILab/flash-attention",
-      "stars": 25336,
-      "pushedAt": "2026-11-23T06:17:56Z",
+      "stars": 25361,
+      "pushedAt": "2026-11-30T03:27:37Z",
       "createdAt": "2022-05-19T21:22:06Z",
       "archived": false,
       "isFork": false,
@@ -477,8 +477,8 @@
     },
     "dao-ailab/quack": {
       "nameWithOwner": "Dao-AILab/quack",
-      "stars": 1197,
-      "pushedAt": "2026-11-22T15:56:05Z",
+      "stars": 1201,
+      "pushedAt": "2026-11-30T16:51:06Z",
       "createdAt": "2025-05-20T18:34:37Z",
       "archived": false,
       "isFork": false,
@@ -491,8 +491,8 @@
     },
     "deepseek-ai/deepep": {
       "nameWithOwner": "deepseek-ai/DeepEP",
-      "stars": 10471,
-      "pushedAt": "2026-11-20T02:11:29Z",
+      "stars": 10487,
+      "pushedAt": "2026-11-27T09:01:24Z",
       "createdAt": "2025-02-17T01:33:04Z",
       "archived": false,
       "isFork": false,
@@ -505,8 +505,8 @@
     },
     "deepseek-ai/deepgemm": {
       "nameWithOwner": "deepseek-ai/DeepGEMM",
-      "stars": 9224,
-      "pushedAt": "2026-11-19T07:19:32Z",
+      "stars": 9250,
+      "pushedAt": "2026-11-26T09:25:25Z",
       "createdAt": "2025-02-13T09:09:21Z",
       "archived": false,
       "isFork": false,
@@ -519,7 +519,7 @@
     },
     "deepseek-ai/deepinfer": {
       "nameWithOwner": "deepseek-ai/DeepInfer",
-      "stars": 26341,
+      "stars": 26458,
       "pushedAt": "2026-11-19T08:28:29Z",
       "createdAt": "2026-10-16T07:47:23Z",
       "archived": false,
@@ -530,8 +530,8 @@
     },
     "deepseek-ai/deepselect": {
       "nameWithOwner": "deepseek-ai/DeepSelect",
-      "stars": 550,
-      "pushedAt": "2026-09-30T01:54:54Z",
+      "stars": 559,
+      "pushedAt": "2026-11-26T09:37:59Z",
       "createdAt": "2026-09-09T14:38:04Z",
       "archived": false,
       "isFork": false,
@@ -541,7 +541,7 @@
     },
     "deepseek-ai/eplb": {
       "nameWithOwner": "deepseek-ai/EPLB",
-      "stars": 1482,
+      "stars": 1484,
       "pushedAt": "2025-03-24T09:17:10Z",
       "createdAt": "2025-02-26T10:41:00Z",
       "archived": false,
@@ -552,8 +552,8 @@
     },
     "deepseek-ai/flashmla": {
       "nameWithOwner": "deepseek-ai/FlashMLA",
-      "stars": 13280,
-      "pushedAt": "2026-10-27T02:50:40Z",
+      "stars": 13319,
+      "pushedAt": "2026-11-28T11:13:37Z",
       "createdAt": "2025-02-21T06:31:27Z",
       "archived": false,
       "isFork": false,
@@ -563,7 +563,7 @@
     },
     "deepseek-ai/open-infra-index": {
       "nameWithOwner": "deepseek-ai/open-infra-index",
-      "stars": 8141,
+      "stars": 8142,
       "pushedAt": "2025-05-15T02:00:43Z",
       "createdAt": "2025-02-21T02:29:19Z",
       "archived": false,
@@ -574,8 +574,8 @@
     },
     "deepseek-ai/tilekernels": {
       "nameWithOwner": "deepseek-ai/TileKernels",
-      "stars": 2083,
-      "pushedAt": "2026-10-14T05:49:06Z",
+      "stars": 2102,
+      "pushedAt": "2026-11-27T09:19:50Z",
       "createdAt": "2026-04-22T05:38:31Z",
       "archived": false,
       "isFork": false,
@@ -585,8 +585,8 @@
     },
     "dmlc/treelite": {
       "nameWithOwner": "dmlc/treelite",
-      "stars": 833,
-      "pushedAt": "2026-11-17T02:48:01Z",
+      "stars": 834,
+      "pushedAt": "2026-11-26T03:17:35Z",
       "createdAt": "2017-06-28T23:39:47Z",
       "archived": false,
       "isFork": false,
@@ -599,7 +599,7 @@
     },
     "docker/mcp-gateway": {
       "nameWithOwner": "docker/mcp-gateway",
-      "stars": 1645,
+      "stars": 1655,
       "pushedAt": "2026-11-19T17:01:41Z",
       "createdAt": "2025-04-22T09:02:03Z",
       "archived": false,
@@ -610,22 +610,22 @@
     },
     "docker/model-runner": {
       "nameWithOwner": "docker/model-runner",
-      "stars": 666,
-      "pushedAt": "2026-11-23T14:55:01Z",
+      "stars": 669,
+      "pushedAt": "2026-11-30T16:44:34Z",
       "createdAt": "2025-03-28T20:51:37Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v1.2.9",
-        "publishedAt": "2026-10-22T08:34:13Z"
+        "tag": "v1.2.10",
+        "publishedAt": "2026-11-23T18:34:41Z"
       },
       "description": "Docker Model Runner"
     },
     "dottxt-ai/outlines": {
       "nameWithOwner": "dottxt-ai/outlines",
-      "stars": 16022,
-      "pushedAt": "2026-09-21T17:58:05Z",
+      "stars": 16028,
+      "pushedAt": "2026-11-25T13:15:01Z",
       "createdAt": "2023-03-17T16:01:18Z",
       "archived": false,
       "isFork": false,
@@ -652,22 +652,22 @@
     },
     "dstackai/dstack": {
       "nameWithOwner": "dstackai/dstack",
-      "stars": 2319,
-      "pushedAt": "2026-11-23T12:30:39Z",
+      "stars": 2324,
+      "pushedAt": "2026-11-30T12:33:40Z",
       "createdAt": "2022-01-04T10:29:46Z",
       "archived": false,
       "isFork": false,
       "license": "MPL-2.0",
       "latestRelease": {
-        "tag": "0.22.8",
-        "publishedAt": "2026-11-12T14:08:26Z"
+        "tag": "0.22.9",
+        "publishedAt": "2026-11-26T12:01:03Z"
       },
       "description": "A unified orchestration layer for heterogeneous AI compute. It standardizes how to manage compute and run training and inference on GPU clouds, Kubernetes, VMs, or bare-metal clusters."
     },
     "dsx-ai-factory/model-streamer": {
       "nameWithOwner": "dsx-ai-factory/model-streamer",
-      "stars": 414,
-      "pushedAt": "2026-11-23T14:35:21Z",
+      "stars": 416,
+      "pushedAt": "2026-11-30T15:52:34Z",
       "createdAt": "2024-07-28T13:29:46Z",
       "archived": false,
       "isFork": false,
@@ -680,8 +680,8 @@
     },
     "dsx-ai-factory/run-ai": {
       "nameWithOwner": "dsx-ai-factory/run-ai",
-      "stars": 779,
-      "pushedAt": "2026-11-23T15:46:15Z",
+      "stars": 791,
+      "pushedAt": "2026-11-30T16:45:32Z",
       "createdAt": "2026-08-25T14:43:10Z",
       "archived": false,
       "isFork": false,
@@ -694,8 +694,8 @@
     },
     "dusty-nv/jetson-containers": {
       "nameWithOwner": "dusty-nv/jetson-containers",
-      "stars": 4902,
-      "pushedAt": "2026-11-23T06:58:36Z",
+      "stars": 4905,
+      "pushedAt": "2026-11-30T07:04:27Z",
       "createdAt": "2020-04-29T19:50:58Z",
       "archived": false,
       "isFork": false,
@@ -705,7 +705,7 @@
     },
     "ericlbuehler/mistral.rs": {
       "nameWithOwner": "EricLBuehler/mistral.rs",
-      "stars": 7856,
+      "stars": 7885,
       "pushedAt": "2026-11-20T20:53:29Z",
       "createdAt": "2024-02-26T22:30:06Z",
       "archived": false,
@@ -719,7 +719,7 @@
     },
     "exo-explore/exo": {
       "nameWithOwner": "exo-explore/exo",
-      "stars": 48568,
+      "stars": 48654,
       "pushedAt": "2026-11-06T22:00:57Z",
       "createdAt": "2024-06-24T18:36:22Z",
       "archived": false,
@@ -733,7 +733,7 @@
     },
     "facebookresearch/holistictraceanalysis": {
       "nameWithOwner": "facebookresearch/HolisticTraceAnalysis",
-      "stars": 566,
+      "stars": 570,
       "pushedAt": "2026-11-19T01:44:54Z",
       "createdAt": "2022-11-29T20:55:25Z",
       "archived": false,
@@ -747,8 +747,8 @@
     },
     "fla-org/flash-linear-attention": {
       "nameWithOwner": "fla-org/flash-linear-attention",
-      "stars": 6079,
-      "pushedAt": "2026-11-23T15:52:03Z",
+      "stars": 6101,
+      "pushedAt": "2026-11-30T16:48:23Z",
       "createdAt": "2023-12-20T06:50:18Z",
       "archived": false,
       "isFork": false,
@@ -761,21 +761,21 @@
     },
     "flashinfer-ai/flashinfer": {
       "nameWithOwner": "flashinfer-ai/flashinfer",
-      "stars": 6993,
-      "pushedAt": "2026-11-23T08:16:51Z",
+      "stars": 7041,
+      "pushedAt": "2026-11-30T10:35:41Z",
       "createdAt": "2023-07-22T00:29:04Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.7.5.post1",
-        "publishedAt": "2026-11-20T19:34:59Z"
+        "tag": "v0.7.6",
+        "publishedAt": "2026-11-25T06:18:25Z"
       },
       "description": "FlashInfer: Kernel Library for LLM Serving"
     },
     "flashinfer-ai/flashinfer-bench": {
       "nameWithOwner": "flashinfer-ai/flashinfer-bench",
-      "stars": 311,
+      "stars": 313,
       "pushedAt": "2026-09-25T20:05:00Z",
       "createdAt": "2025-06-30T23:55:54Z",
       "archived": false,
@@ -790,7 +790,7 @@
     "foundation-model-stack/fastsafetensors": {
       "nameWithOwner": "foundation-model-stack/fastsafetensors",
       "stars": 185,
-      "pushedAt": "2026-11-18T00:57:44Z",
+      "pushedAt": "2026-11-28T05:08:18Z",
       "createdAt": "2024-05-22T01:57:20Z",
       "archived": false,
       "isFork": false,
@@ -803,7 +803,7 @@
     },
     "geeeekexplorer/nano-vllm": {
       "nameWithOwner": "GeeeekExplorer/nano-vllm",
-      "stars": 16544,
+      "stars": 16638,
       "pushedAt": "2026-04-26T05:10:12Z",
       "createdAt": "2025-06-09T16:22:14Z",
       "archived": false,
@@ -814,78 +814,78 @@
     },
     "ggml-org/ggml": {
       "nameWithOwner": "ggml-org/ggml",
-      "stars": 16170,
-      "pushedAt": "2026-11-23T10:22:32Z",
+      "stars": 16261,
+      "pushedAt": "2026-11-26T07:26:39Z",
       "createdAt": "2022-09-18T17:07:19Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v1.0.0",
-        "publishedAt": "2026-11-13T08:34:21Z"
+        "tag": "v1.1.1",
+        "publishedAt": "2026-11-26T07:26:40Z"
       },
       "description": "Tensor library for machine learning"
     },
     "ggml-org/llama.cpp": {
       "nameWithOwner": "ggml-org/llama.cpp",
-      "stars": 136161,
-      "pushedAt": "2026-11-23T15:50:48Z",
+      "stars": 136746,
+      "pushedAt": "2026-11-30T16:16:34Z",
       "createdAt": "2023-03-10T18:58:00Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v1.0.0",
-        "publishedAt": "2026-11-13T10:20:19Z"
+        "tag": "v1.1.0",
+        "publishedAt": "2026-11-26T09:16:47Z"
       },
       "description": "LLM inference in C/C++"
     },
     "ggml-org/whisper.cpp": {
       "nameWithOwner": "ggml-org/whisper.cpp",
-      "stars": 55445,
-      "pushedAt": "2026-11-23T10:11:53Z",
+      "stars": 55698,
+      "pushedAt": "2026-11-30T14:28:28Z",
       "createdAt": "2022-09-25T18:26:37Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v1.9.5",
-        "publishedAt": "2026-10-06T17:39:17Z"
+        "tag": "v1.9.6",
+        "publishedAt": "2026-11-23T17:51:11Z"
       },
       "description": "Port of OpenAI's Whisper model in C/C++"
     },
     "google-ai-edge/litert": {
       "nameWithOwner": "google-ai-edge/LiteRT",
-      "stars": 3615,
-      "pushedAt": "2026-11-23T15:44:48Z",
+      "stars": 3632,
+      "pushedAt": "2026-11-30T16:48:00Z",
       "createdAt": "2024-09-04T03:33:35Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v2.3.2",
-        "publishedAt": "2026-10-26T20:48:08Z"
+        "tag": "v2.4.1",
+        "publishedAt": "2026-11-28T19:19:18Z"
       },
       "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization"
     },
     "google-ai-edge/litert-lm": {
       "nameWithOwner": "google-ai-edge/LiteRT-LM",
-      "stars": 6923,
-      "pushedAt": "2026-11-23T15:43:42Z",
+      "stars": 6969,
+      "pushedAt": "2026-11-30T16:53:02Z",
       "createdAt": "2025-04-14T21:00:20Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.19.1",
-        "publishedAt": "2026-11-05T21:57:29Z"
+        "tag": "v0.20.0",
+        "publishedAt": "2026-11-23T23:31:21Z"
       },
       "description": "LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices."
     },
     "google-ai-edge/mediapipe": {
       "nameWithOwner": "google-ai-edge/mediapipe",
-      "stars": 37797,
-      "pushedAt": "2026-11-23T11:30:11Z",
+      "stars": 37957,
+      "pushedAt": "2026-11-30T14:42:09Z",
       "createdAt": "2019-06-13T19:16:41Z",
       "archived": false,
       "isFork": false,
@@ -898,8 +898,8 @@
     },
     "google/gemma.cpp": {
       "nameWithOwner": "google/gemma.cpp",
-      "stars": 7089,
-      "pushedAt": "2026-11-20T14:33:25Z",
+      "stars": 7090,
+      "pushedAt": "2026-11-27T17:00:21Z",
       "createdAt": "2024-02-13T04:36:03Z",
       "archived": false,
       "isFork": false,
@@ -912,8 +912,8 @@
     },
     "google/perfetto": {
       "nameWithOwner": "google/perfetto",
-      "stars": 6825,
-      "pushedAt": "2026-11-23T15:54:49Z",
+      "stars": 6861,
+      "pushedAt": "2026-11-30T16:16:49Z",
       "createdAt": "2019-12-10T10:32:44Z",
       "archived": false,
       "isFork": false,
@@ -926,7 +926,7 @@
     },
     "gpu-mode/awesomemlsys": {
       "nameWithOwner": "gpu-mode/awesomeMLSys",
-      "stars": 1157,
+      "stars": 1155,
       "pushedAt": "2026-02-19T06:25:40Z",
       "createdAt": "2024-05-06T02:54:42Z",
       "archived": false,
@@ -937,7 +937,7 @@
     },
     "gpu-mode/lectures": {
       "nameWithOwner": "gpu-mode/lectures",
-      "stars": 7116,
+      "stars": 7149,
       "pushedAt": "2026-09-09T00:33:47Z",
       "createdAt": "2024-01-20T19:28:02Z",
       "archived": false,
@@ -948,7 +948,7 @@
     },
     "gpu-mode/triton-puzzles": {
       "nameWithOwner": "gpu-mode/Triton-Puzzles",
-      "stars": 2672,
+      "stars": 2683,
       "pushedAt": "2026-04-01T04:01:16Z",
       "createdAt": "2024-03-19T00:40:03Z",
       "archived": false,
@@ -959,8 +959,8 @@
     },
     "gpustack/gpustack": {
       "nameWithOwner": "gpustack/gpustack",
-      "stars": 6105,
-      "pushedAt": "2026-11-23T09:04:08Z",
+      "stars": 6144,
+      "pushedAt": "2026-11-30T03:25:40Z",
       "createdAt": "2024-05-11T03:41:58Z",
       "archived": false,
       "isFork": false,
@@ -973,8 +973,8 @@
     },
     "gpuweb/gpuweb": {
       "nameWithOwner": "gpuweb/gpuweb",
-      "stars": 5535,
-      "pushedAt": "2026-11-21T13:17:40Z",
+      "stars": 5542,
+      "pushedAt": "2026-11-28T14:24:06Z",
       "createdAt": "2017-02-10T01:17:35Z",
       "archived": false,
       "isFork": false,
@@ -984,7 +984,7 @@
     },
     "guidance-ai/guidance": {
       "nameWithOwner": "guidance-ai/guidance",
-      "stars": 21830,
+      "stars": 21831,
       "pushedAt": "2026-05-21T17:08:04Z",
       "createdAt": "2022-11-10T18:21:45Z",
       "archived": false,
@@ -998,7 +998,7 @@
     },
     "guidance-ai/jsonschemabench": {
       "nameWithOwner": "guidance-ai/jsonschemabench",
-      "stars": 104,
+      "stars": 106,
       "pushedAt": "2026-09-28T09:41:42Z",
       "createdAt": "2025-01-15T00:16:38Z",
       "archived": false,
@@ -1009,7 +1009,7 @@
     },
     "guidance-ai/llguidance": {
       "nameWithOwner": "guidance-ai/llguidance",
-      "stars": 919,
+      "stars": 927,
       "pushedAt": "2026-11-18T21:59:57Z",
       "createdAt": "2024-07-25T23:34:06Z",
       "archived": false,
@@ -1020,7 +1020,7 @@
     },
     "hahnyuan/llm-viewer": {
       "nameWithOwner": "hahnyuan/LLM-Viewer",
-      "stars": 693,
+      "stars": 692,
       "pushedAt": "2024-09-11T05:51:47Z",
       "createdAt": "2024-01-07T15:43:24Z",
       "archived": false,
@@ -1045,8 +1045,8 @@
     },
     "hao-ai-lab/fastvideo": {
       "nameWithOwner": "hao-ai-lab/FastVideo",
-      "stars": 4849,
-      "pushedAt": "2026-11-23T07:21:23Z",
+      "stars": 4864,
+      "pushedAt": "2026-11-26T01:15:26Z",
       "createdAt": "2024-10-24T02:11:32Z",
       "archived": false,
       "isFork": false,
@@ -1059,8 +1059,8 @@
     },
     "harvard-edge/cs249r_book": {
       "nameWithOwner": "harvard-edge/cs249r_book",
-      "stars": 30298,
-      "pushedAt": "2026-11-23T12:35:02Z",
+      "stars": 30347,
+      "pushedAt": "2026-11-30T13:05:59Z",
       "createdAt": "2023-09-06T19:31:06Z",
       "archived": false,
       "isFork": false,
@@ -1073,8 +1073,8 @@
     },
     "hazyresearch/hipkittens": {
       "nameWithOwner": "HazyResearch/HipKittens",
-      "stars": 487,
-      "pushedAt": "2026-10-15T08:16:07Z",
+      "stars": 491,
+      "pushedAt": "2026-11-26T03:43:55Z",
       "createdAt": "2025-10-31T19:15:23Z",
       "archived": false,
       "isFork": false,
@@ -1084,7 +1084,7 @@
     },
     "hazyresearch/megakernels": {
       "nameWithOwner": "HazyResearch/Megakernels",
-      "stars": 888,
+      "stars": 890,
       "pushedAt": "2026-05-26T20:37:19Z",
       "createdAt": "2025-05-27T18:25:49Z",
       "archived": false,
@@ -1095,7 +1095,7 @@
     },
     "hazyresearch/thunderkittens": {
       "nameWithOwner": "HazyResearch/ThunderKittens",
-      "stars": 3808,
+      "stars": 3817,
       "pushedAt": "2026-09-12T19:29:53Z",
       "createdAt": "2024-03-04T13:27:35Z",
       "archived": false,
@@ -1117,21 +1117,21 @@
     },
     "higress-group/higress": {
       "nameWithOwner": "higress-group/higress",
-      "stars": 9823,
-      "pushedAt": "2026-11-23T09:38:02Z",
+      "stars": 9886,
+      "pushedAt": "2026-11-30T15:51:33Z",
       "createdAt": "2022-10-27T03:53:00Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v2.2.6",
-        "publishedAt": "2026-11-10T02:48:37Z"
+        "tag": "v2.2.8",
+        "publishedAt": "2026-11-30T14:29:37Z"
       },
       "description": "🤖 AI Gateway | AI Native API Gateway"
     },
     "hpmll/burstgpt": {
       "nameWithOwner": "HPMLL/BurstGPT",
-      "stars": 298,
+      "stars": 300,
       "pushedAt": "2026-06-30T07:03:47Z",
       "createdAt": "2024-01-30T06:27:21Z",
       "archived": false,
@@ -1156,8 +1156,8 @@
     },
     "huggingface/candle": {
       "nameWithOwner": "huggingface/candle",
-      "stars": 21390,
-      "pushedAt": "2026-11-23T13:17:35Z",
+      "stars": 21457,
+      "pushedAt": "2026-11-27T23:36:28Z",
       "createdAt": "2023-06-19T16:06:31Z",
       "archived": false,
       "isFork": false,
@@ -1167,8 +1167,8 @@
     },
     "huggingface/diffusers": {
       "nameWithOwner": "huggingface/diffusers",
-      "stars": 34969,
-      "pushedAt": "2026-11-23T12:36:32Z",
+      "stars": 34990,
+      "pushedAt": "2026-11-30T15:56:05Z",
       "createdAt": "2022-05-30T16:04:02Z",
       "archived": false,
       "isFork": false,
@@ -1195,22 +1195,22 @@
     },
     "huggingface/kernels": {
       "nameWithOwner": "huggingface/kernels",
-      "stars": 792,
-      "pushedAt": "2026-11-23T15:03:50Z",
+      "stars": 796,
+      "pushedAt": "2026-11-30T16:07:59Z",
       "createdAt": "2024-11-29T15:46:13Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.19.0",
-        "publishedAt": "2026-11-23T08:45:21Z"
+        "tag": "v0.19.1",
+        "publishedAt": "2026-11-27T12:55:14Z"
       },
       "description": "Build compute kernels and load them from the Hub."
     },
     "huggingface/sentence-transformers": {
       "nameWithOwner": "huggingface/sentence-transformers",
-      "stars": 19304,
-      "pushedAt": "2026-11-23T14:20:23Z",
+      "stars": 19318,
+      "pushedAt": "2026-11-30T14:52:28Z",
       "createdAt": "2019-07-24T10:53:51Z",
       "archived": false,
       "isFork": false,
@@ -1223,21 +1223,21 @@
     },
     "huggingface/text-embeddings-inference": {
       "nameWithOwner": "huggingface/text-embeddings-inference",
-      "stars": 5128,
-      "pushedAt": "2026-11-17T14:45:32Z",
+      "stars": 5143,
+      "pushedAt": "2026-11-25T14:37:28Z",
       "createdAt": "2023-10-13T13:36:51Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v1.9.4",
-        "publishedAt": "2026-09-15T09:28:03Z"
+        "tag": "v1.10.0",
+        "publishedAt": "2026-11-25T14:44:42Z"
       },
       "description": "A blazing fast inference solution for text embeddings models"
     },
     "huggingface/text-generation-inference": {
       "nameWithOwner": "huggingface/text-generation-inference",
-      "stars": 10876,
+      "stars": 10874,
       "pushedAt": "2026-03-21T11:34:22Z",
       "createdAt": "2022-10-08T10:26:28Z",
       "archived": true,
@@ -1251,8 +1251,8 @@
     },
     "huggingface/transformers.js": {
       "nameWithOwner": "huggingface/transformers.js",
-      "stars": 16448,
-      "pushedAt": "2026-11-23T14:51:25Z",
+      "stars": 16459,
+      "pushedAt": "2026-11-30T07:30:17Z",
       "createdAt": "2023-02-13T13:51:45Z",
       "archived": false,
       "isFork": false,
@@ -1265,8 +1265,8 @@
     },
     "huggingface/xet-core": {
       "nameWithOwner": "huggingface/xet-core",
-      "stars": 637,
-      "pushedAt": "2026-11-23T15:00:27Z",
+      "stars": 643,
+      "pushedAt": "2026-11-29T17:20:30Z",
       "createdAt": "2024-09-10T20:57:29Z",
       "archived": false,
       "isFork": false,
@@ -1279,22 +1279,22 @@
     },
     "ibm/mcp-context-forge": {
       "nameWithOwner": "IBM/mcp-context-forge",
-      "stars": 4876,
-      "pushedAt": "2026-11-23T15:50:45Z",
+      "stars": 4916,
+      "pushedAt": "2026-11-30T16:51:01Z",
       "createdAt": "2025-05-08T08:16:59Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v1.1.1",
-        "publishedAt": "2026-11-10T13:46:57Z"
+        "tag": "v1.1.2",
+        "publishedAt": "2026-11-25T09:38:04Z"
       },
       "description": "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins."
     },
     "ikawrakow/ik_llama.cpp": {
       "nameWithOwner": "ikawrakow/ik_llama.cpp",
-      "stars": 3422,
-      "pushedAt": "2026-11-23T14:11:24Z",
+      "stars": 3444,
+      "pushedAt": "2026-11-30T15:44:06Z",
       "createdAt": "2024-06-27T06:01:47Z",
       "archived": false,
       "isFork": false,
@@ -1304,7 +1304,7 @@
     },
     "inclusionai/dinfer": {
       "nameWithOwner": "inclusionAI/dInfer",
-      "stars": 492,
+      "stars": 494,
       "pushedAt": "2026-11-05T07:55:26Z",
       "createdAt": "2025-09-29T08:07:23Z",
       "archived": false,
@@ -1318,22 +1318,22 @@
     },
     "intel/auto-round": {
       "nameWithOwner": "intel/auto-round",
-      "stars": 1706,
-      "pushedAt": "2026-11-23T14:04:25Z",
+      "stars": 1712,
+      "pushedAt": "2026-11-30T08:24:12Z",
       "createdAt": "2024-01-04T02:41:51Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.16.1",
-        "publishedAt": "2026-10-16T03:10:46Z"
+        "tag": "v0.17.0",
+        "publishedAt": "2026-11-27T03:03:19Z"
       },
       "description": "PTQ-Level Efficiency, QAT-Level Accuracy | 训练后量化的效率，量化感知训练的精度"
     },
     "internlm/lmdeploy": {
       "nameWithOwner": "InternLM/lmdeploy",
-      "stars": 8155,
-      "pushedAt": "2026-11-23T11:01:58Z",
+      "stars": 8163,
+      "pushedAt": "2026-11-30T08:09:22Z",
       "createdAt": "2023-06-15T12:38:06Z",
       "archived": false,
       "isFork": false,
@@ -1346,8 +1346,8 @@
     },
     "iree-org/iree": {
       "nameWithOwner": "iree-org/iree",
-      "stars": 4027,
-      "pushedAt": "2026-11-23T14:08:27Z",
+      "stars": 4035,
+      "pushedAt": "2026-11-30T16:36:25Z",
       "createdAt": "2019-09-12T20:57:39Z",
       "archived": false,
       "isFork": false,
@@ -1360,7 +1360,7 @@
     },
     "ist-daslab/marlin": {
       "nameWithOwner": "IST-DASLab/marlin",
-      "stars": 1182,
+      "stars": 1185,
       "pushedAt": "2024-09-04T13:35:00Z",
       "createdAt": "2024-01-17T13:07:53Z",
       "archived": false,
@@ -1371,7 +1371,7 @@
     },
     "janhq/jan": {
       "nameWithOwner": "janhq/jan",
-      "stars": 46044,
+      "stars": 46302,
       "pushedAt": "2026-11-23T07:01:13Z",
       "createdAt": "2023-08-17T02:17:10Z",
       "archived": false,
@@ -1385,8 +1385,8 @@
     },
     "jax-ml/jax": {
       "nameWithOwner": "jax-ml/jax",
-      "stars": 36675,
-      "pushedAt": "2026-11-23T15:56:18Z",
+      "stars": 36699,
+      "pushedAt": "2026-11-30T16:52:06Z",
       "createdAt": "2018-10-25T21:25:02Z",
       "archived": false,
       "isFork": false,
@@ -1399,7 +1399,7 @@
     },
     "jax-ml/scaling-book": {
       "nameWithOwner": "jax-ml/scaling-book",
-      "stars": 1538,
+      "stars": 1544,
       "pushedAt": "2026-10-19T19:48:39Z",
       "createdAt": "2025-02-03T01:38:25Z",
       "archived": false,
@@ -1410,7 +1410,7 @@
     },
     "jmaczan/tiny-vllm": {
       "nameWithOwner": "jmaczan/tiny-vllm",
-      "stars": 1208,
+      "stars": 1215,
       "pushedAt": "2026-11-15T17:17:12Z",
       "createdAt": "2026-02-09T16:40:15Z",
       "archived": false,
@@ -1421,8 +1421,8 @@
     },
     "k2-fsa/sherpa-onnx": {
       "nameWithOwner": "k2-fsa/sherpa-onnx",
-      "stars": 16164,
-      "pushedAt": "2026-11-23T08:14:07Z",
+      "stars": 16337,
+      "pushedAt": "2026-11-30T13:39:05Z",
       "createdAt": "2022-09-01T05:47:33Z",
       "archived": false,
       "isFork": false,
@@ -1435,8 +1435,8 @@
     },
     "kai-scheduler/kai-scheduler": {
       "nameWithOwner": "kai-scheduler/KAI-Scheduler",
-      "stars": 1655,
-      "pushedAt": "2026-11-23T15:04:55Z",
+      "stars": 1671,
+      "pushedAt": "2026-11-30T16:00:27Z",
       "createdAt": "2025-02-26T20:39:42Z",
       "archived": false,
       "isFork": false,
@@ -1450,7 +1450,7 @@
     "kaito-project/kaito": {
       "nameWithOwner": "kaito-project/kaito",
       "stars": 1046,
-      "pushedAt": "2026-11-23T06:09:27Z",
+      "pushedAt": "2026-11-30T15:55:12Z",
       "createdAt": "2023-09-09T01:53:38Z",
       "archived": false,
       "isFork": false,
@@ -1463,7 +1463,7 @@
     },
     "katanemo/plano": {
       "nameWithOwner": "katanemo/plano",
-      "stars": 7119,
+      "stars": 7129,
       "pushedAt": "2026-10-24T19:03:25Z",
       "createdAt": "2024-07-09T20:25:56Z",
       "archived": false,
@@ -1477,8 +1477,8 @@
     },
     "kedacore/keda": {
       "nameWithOwner": "kedacore/keda",
-      "stars": 10738,
-      "pushedAt": "2026-11-23T04:04:40Z",
+      "stars": 10750,
+      "pushedAt": "2026-11-30T14:54:55Z",
       "createdAt": "2019-02-13T00:12:33Z",
       "archived": false,
       "isFork": false,
@@ -1491,8 +1491,8 @@
     },
     "kitops-ml/kitops": {
       "nameWithOwner": "kitops-ml/kitops",
-      "stars": 1452,
-      "pushedAt": "2026-11-20T22:24:04Z",
+      "stars": 1455,
+      "pushedAt": "2026-11-23T20:07:51Z",
       "createdAt": "2024-02-02T18:53:31Z",
       "archived": false,
       "isFork": false,
@@ -1505,7 +1505,7 @@
     },
     "kong/kong": {
       "nameWithOwner": "Kong/kong",
-      "stars": 44407,
+      "stars": 44432,
       "pushedAt": "2026-11-23T09:13:42Z",
       "createdAt": "2014-11-17T23:56:08Z",
       "archived": false,
@@ -1519,8 +1519,8 @@
     },
     "kserve/kserve": {
       "nameWithOwner": "kserve/kserve",
-      "stars": 6261,
-      "pushedAt": "2026-11-23T13:35:06Z",
+      "stars": 6280,
+      "pushedAt": "2026-11-30T16:33:49Z",
       "createdAt": "2019-03-27T21:14:14Z",
       "archived": false,
       "isFork": false,
@@ -1544,7 +1544,7 @@
     },
     "kubeai-project/kubeai": {
       "nameWithOwner": "kubeai-project/kubeai",
-      "stars": 1295,
+      "stars": 1294,
       "pushedAt": "2026-11-23T01:05:08Z",
       "createdAt": "2023-10-21T00:59:51Z",
       "archived": false,
@@ -1558,22 +1558,22 @@
     },
     "kuberay-project/kuberay": {
       "nameWithOwner": "kuberay-project/kuberay",
-      "stars": 2775,
-      "pushedAt": "2026-11-23T04:26:59Z",
+      "stars": 2776,
+      "pushedAt": "2026-11-26T01:30:36Z",
       "createdAt": "2020-10-29T20:42:00Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v1.7.3",
-        "publishedAt": "2026-11-23T04:17:52Z"
+        "tag": "v1.8.0",
+        "publishedAt": "2026-11-26T01:22:14Z"
       },
       "description": "A toolkit to run Ray applications on Kubernetes"
     },
     "kubernetes-sigs/gateway-api-inference-extension": {
       "nameWithOwner": "kubernetes-sigs/gateway-api-inference-extension",
       "stars": 808,
-      "pushedAt": "2026-11-09T22:03:31Z",
+      "pushedAt": "2026-11-24T08:21:05Z",
       "createdAt": "2024-08-28T20:04:10Z",
       "archived": false,
       "isFork": false,
@@ -1586,22 +1586,22 @@
     },
     "kubernetes-sigs/inference-perf": {
       "nameWithOwner": "kubernetes-sigs/inference-perf",
-      "stars": 281,
-      "pushedAt": "2026-11-19T18:30:31Z",
+      "stars": 283,
+      "pushedAt": "2026-11-30T08:59:02Z",
       "createdAt": "2025-01-14T22:26:31Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.7.0",
-        "publishedAt": "2026-09-15T17:19:14Z"
+        "tag": "v0.7.1",
+        "publishedAt": "2026-11-28T07:40:55Z"
       },
       "description": "GenAI inference performance benchmarking tool"
     },
     "kubernetes-sigs/lws": {
       "nameWithOwner": "kubernetes-sigs/lws",
-      "stars": 911,
-      "pushedAt": "2026-11-23T10:36:35Z",
+      "stars": 916,
+      "pushedAt": "2026-11-30T15:31:25Z",
       "createdAt": "2024-02-22T05:07:17Z",
       "archived": false,
       "isFork": false,
@@ -1614,8 +1614,8 @@
     },
     "kvcache-ai/ktransformers": {
       "nameWithOwner": "kvcache-ai/ktransformers",
-      "stars": 19697,
-      "pushedAt": "2026-11-22T10:51:24Z",
+      "stars": 19712,
+      "pushedAt": "2026-11-26T14:09:40Z",
       "createdAt": "2024-07-26T07:18:28Z",
       "archived": false,
       "isFork": false,
@@ -1628,8 +1628,8 @@
     },
     "kvcache-ai/mooncake": {
       "nameWithOwner": "kvcache-ai/Mooncake",
-      "stars": 7118,
-      "pushedAt": "2026-11-23T15:05:19Z",
+      "stars": 7161,
+      "pushedAt": "2026-11-30T16:48:26Z",
       "createdAt": "2024-06-25T05:21:05Z",
       "archived": false,
       "isFork": false,
@@ -1642,7 +1642,7 @@
     },
     "kyutai-labs/delayed-streams-modeling": {
       "nameWithOwner": "kyutai-labs/delayed-streams-modeling",
-      "stars": 3056,
+      "stars": 3058,
       "pushedAt": "2026-01-26T09:28:20Z",
       "createdAt": "2025-06-16T19:36:53Z",
       "archived": false,
@@ -1653,36 +1653,36 @@
     },
     "leejet/stable-diffusion.cpp": {
       "nameWithOwner": "leejet/stable-diffusion.cpp",
-      "stars": 8118,
-      "pushedAt": "2026-11-23T15:50:20Z",
+      "stars": 8163,
+      "pushedAt": "2026-11-30T16:40:58Z",
       "createdAt": "2023-08-13T07:36:51Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "master-1117-0d71f96",
-        "publishedAt": "2026-11-22T20:05:10Z"
+        "tag": "master-1158-b3319c0",
+        "publishedAt": "2026-11-29T17:53:27Z"
       },
       "description": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++"
     },
     "lemonade-sdk/lemonade": {
       "nameWithOwner": "lemonade-sdk/lemonade",
-      "stars": 6269,
-      "pushedAt": "2026-11-23T15:53:11Z",
+      "stars": 6303,
+      "pushedAt": "2026-11-30T16:04:54Z",
       "createdAt": "2025-05-15T19:17:39Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v2026.47.1",
-        "publishedAt": "2026-11-18T18:19:42Z"
+        "tag": "v2026.48.3",
+        "publishedAt": "2026-11-25T17:53:01Z"
       },
       "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk"
     },
     "lightning-ai/lightning-thunder": {
       "nameWithOwner": "Lightning-AI/lightning-thunder",
       "stars": 1476,
-      "pushedAt": "2026-10-12T22:06:56Z",
+      "pushedAt": "2026-11-27T11:15:38Z",
       "createdAt": "2024-03-18T15:30:56Z",
       "archived": false,
       "isFork": false,
@@ -1695,8 +1695,8 @@
     },
     "lightning-ai/litserve": {
       "nameWithOwner": "Lightning-AI/LitServe",
-      "stars": 4017,
-      "pushedAt": "2026-11-01T21:03:30Z",
+      "stars": 4028,
+      "pushedAt": "2026-11-27T10:20:31Z",
       "createdAt": "2023-12-12T14:45:03Z",
       "archived": false,
       "isFork": false,
@@ -1709,8 +1709,8 @@
     },
     "lightseekorg/tokenspeed": {
       "nameWithOwner": "lightseekorg/tokenspeed",
-      "stars": 2956,
-      "pushedAt": "2026-11-23T15:44:08Z",
+      "stars": 2975,
+      "pushedAt": "2026-11-30T16:48:47Z",
       "createdAt": "2026-05-06T13:13:21Z",
       "archived": false,
       "isFork": false,
@@ -1723,7 +1723,7 @@
     },
     "lightseekorg/torchspec": {
       "nameWithOwner": "lightseekorg/TorchSpec",
-      "stars": 268,
+      "stars": 272,
       "pushedAt": "2026-11-21T19:56:19Z",
       "createdAt": "2026-02-21T04:18:35Z",
       "archived": false,
@@ -1734,22 +1734,22 @@
     },
     "livekit/agents": {
       "nameWithOwner": "livekit/agents",
-      "stars": 15315,
-      "pushedAt": "2026-11-23T15:06:49Z",
+      "stars": 15413,
+      "pushedAt": "2026-11-30T16:37:42Z",
       "createdAt": "2023-10-19T23:00:55Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "livekit-agents@1.8.13",
-        "publishedAt": "2026-11-18T21:41:53Z"
+        "tag": "livekit-agents@1.9.0",
+        "publishedAt": "2026-11-25T18:33:32Z"
       },
       "description": "A framework for building realtime voice AI agents 🤖🎙️📹 "
     },
     "llm-d/llm-d": {
       "nameWithOwner": "llm-d/llm-d",
-      "stars": 5339,
-      "pushedAt": "2026-11-23T14:57:25Z",
+      "stars": 5391,
+      "pushedAt": "2026-11-30T15:39:19Z",
       "createdAt": "2025-04-29T18:28:17Z",
       "archived": false,
       "isFork": false,
@@ -1763,7 +1763,7 @@
     "llm-d/llm-d-autoscaling": {
       "nameWithOwner": "llm-d/llm-d-autoscaling",
       "stars": 61,
-      "pushedAt": "2026-11-23T10:37:05Z",
+      "pushedAt": "2026-11-30T16:50:08Z",
       "createdAt": "2025-06-02T15:34:38Z",
       "archived": false,
       "isFork": false,
@@ -1776,8 +1776,8 @@
     },
     "llm-d/llm-d-router": {
       "nameWithOwner": "llm-d/llm-d-router",
-      "stars": 478,
-      "pushedAt": "2026-11-23T13:12:31Z",
+      "stars": 497,
+      "pushedAt": "2026-11-30T16:39:14Z",
       "createdAt": "2025-05-05T12:45:33Z",
       "archived": false,
       "isFork": false,
@@ -1804,8 +1804,8 @@
     },
     "llvm/llvm-project": {
       "nameWithOwner": "llvm/llvm-project",
-      "stars": 41573,
-      "pushedAt": "2026-11-23T15:55:31Z",
+      "stars": 41658,
+      "pushedAt": "2026-11-30T16:52:04Z",
       "createdAt": "2016-12-07T09:39:33Z",
       "archived": false,
       "isFork": false,
@@ -1818,22 +1818,22 @@
     },
     "lmcache/lmcache": {
       "nameWithOwner": "LMCache/LMCache",
-      "stars": 12449,
-      "pushedAt": "2026-11-23T13:11:53Z",
+      "stars": 12528,
+      "pushedAt": "2026-11-30T16:45:12Z",
       "createdAt": "2024-05-28T21:06:04Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.5.8",
-        "publishedAt": "2026-11-22T15:39:57Z"
+        "tag": "v0.5.9rc2",
+        "publishedAt": "2026-11-28T01:11:14Z"
       },
       "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer"
     },
     "lmstudio-ai/lms": {
       "nameWithOwner": "lmstudio-ai/lms",
-      "stars": 5444,
-      "pushedAt": "2026-11-17T21:55:01Z",
+      "stars": 5455,
+      "pushedAt": "2026-11-27T18:11:18Z",
       "createdAt": "2024-04-15T15:04:41Z",
       "archived": false,
       "isFork": false,
@@ -1843,8 +1843,8 @@
     },
     "lostruins/koboldcpp": {
       "nameWithOwner": "LostRuins/koboldcpp",
-      "stars": 12373,
-      "pushedAt": "2026-11-23T13:36:50Z",
+      "stars": 12433,
+      "pushedAt": "2026-11-30T11:19:46Z",
       "createdAt": "2023-03-16T02:07:02Z",
       "archived": false,
       "isFork": true,
@@ -1857,8 +1857,8 @@
     },
     "luminal-ai/luminal": {
       "nameWithOwner": "luminal-ai/luminal",
-      "stars": 3066,
-      "pushedAt": "2026-11-19T23:27:09Z",
+      "stars": 3067,
+      "pushedAt": "2026-11-28T17:43:36Z",
       "createdAt": "2023-07-18T22:02:51Z",
       "archived": false,
       "isFork": false,
@@ -1871,35 +1871,35 @@
     },
     "lyogavin/airllm": {
       "nameWithOwner": "lyogavin/airllm",
-      "stars": 43106,
-      "pushedAt": "2026-11-23T06:19:24Z",
+      "stars": 43698,
+      "pushedAt": "2026-11-30T06:19:21Z",
       "createdAt": "2023-06-12T16:28:41Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v4.0.0",
-        "publishedAt": "2026-09-05T15:43:11Z"
+        "tag": "v4.0.1",
+        "publishedAt": "2026-11-23T16:58:47Z"
       },
       "description": "AirLLM 2.8T LLM inference with single 4GB GPU"
     },
     "maximhq/bifrost": {
       "nameWithOwner": "maximhq/bifrost",
-      "stars": 9966,
-      "pushedAt": "2026-11-23T15:56:32Z",
+      "stars": 10124,
+      "pushedAt": "2026-11-30T16:48:03Z",
       "createdAt": "2025-03-19T07:21:26Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "helm-chart-v2.1.49",
-        "publishedAt": "2026-11-19T07:42:33Z"
+        "tag": "ent-v2.7.0-base",
+        "publishedAt": "2026-11-27T10:27:39Z"
       },
       "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS."
     },
     "meta-pytorch/gpt-fast": {
       "nameWithOwner": "meta-pytorch/gpt-fast",
-      "stars": 6275,
+      "stars": 6278,
       "pushedAt": "2025-08-22T23:37:14Z",
       "createdAt": "2023-10-17T05:30:32Z",
       "archived": false,
@@ -1910,8 +1910,8 @@
     },
     "meta-pytorch/torchrec": {
       "nameWithOwner": "meta-pytorch/torchrec",
-      "stars": 2630,
-      "pushedAt": "2026-11-22T07:12:29Z",
+      "stars": 2632,
+      "pushedAt": "2026-11-30T16:09:01Z",
       "createdAt": "2021-07-12T23:15:48Z",
       "archived": false,
       "isFork": false,
@@ -1924,8 +1924,8 @@
     },
     "meta-pytorch/tritonbench": {
       "nameWithOwner": "meta-pytorch/tritonbench",
-      "stars": 375,
-      "pushedAt": "2026-11-21T00:46:28Z",
+      "stars": 378,
+      "pushedAt": "2026-11-24T19:01:22Z",
       "createdAt": "2024-10-07T21:06:25Z",
       "archived": false,
       "isFork": false,
@@ -1935,8 +1935,8 @@
     },
     "meta-recsys/generative-recommenders": {
       "nameWithOwner": "meta-recsys/generative-recommenders",
-      "stars": 2031,
-      "pushedAt": "2026-11-20T15:50:44Z",
+      "stars": 2035,
+      "pushedAt": "2026-11-25T15:15:16Z",
       "createdAt": "2024-04-08T06:03:18Z",
       "archived": false,
       "isFork": false,
@@ -1946,7 +1946,7 @@
     },
     "michaelfeil/infinity": {
       "nameWithOwner": "michaelfeil/infinity",
-      "stars": 2991,
+      "stars": 2994,
       "pushedAt": "2026-11-12T20:51:26Z",
       "createdAt": "2023-10-11T17:53:38Z",
       "archived": false,
@@ -1960,7 +1960,7 @@
     },
     "microsoft/bitnet": {
       "nameWithOwner": "microsoft/BitNet",
-      "stars": 42439,
+      "stars": 42558,
       "pushedAt": "2026-07-27T05:52:06Z",
       "createdAt": "2024-08-05T09:07:38Z",
       "archived": false,
@@ -1974,7 +1974,7 @@
     },
     "microsoft/mcp-gateway": {
       "nameWithOwner": "microsoft/mcp-gateway",
-      "stars": 925,
+      "stars": 928,
       "pushedAt": "2026-11-21T21:46:59Z",
       "createdAt": "2025-05-14T18:16:35Z",
       "archived": false,
@@ -1988,8 +1988,8 @@
     },
     "microsoft/minference": {
       "nameWithOwner": "microsoft/MInference",
-      "stars": 1230,
-      "pushedAt": "2026-11-18T09:14:21Z",
+      "stars": 1231,
+      "pushedAt": "2026-11-24T00:44:48Z",
       "createdAt": "2024-05-22T12:59:47Z",
       "archived": false,
       "isFork": false,
@@ -2002,8 +2002,8 @@
     },
     "microsoft/mscclpp": {
       "nameWithOwner": "microsoft/mscclpp",
-      "stars": 576,
-      "pushedAt": "2026-11-21T00:41:55Z",
+      "stars": 578,
+      "pushedAt": "2026-11-30T04:18:43Z",
       "createdAt": "2023-02-02T00:24:25Z",
       "archived": false,
       "isFork": false,
@@ -2022,7 +2022,7 @@
     },
     "microsoft/vidur": {
       "nameWithOwner": "microsoft/vidur",
-      "stars": 733,
+      "stars": 740,
       "pushedAt": "2026-08-24T12:47:47Z",
       "createdAt": "2023-11-02T10:05:21Z",
       "archived": false,
@@ -2033,8 +2033,8 @@
     },
     "mirage-project/mirage": {
       "nameWithOwner": "mirage-project/mirage",
-      "stars": 2630,
-      "pushedAt": "2026-11-23T02:29:38Z",
+      "stars": 2645,
+      "pushedAt": "2026-11-30T08:22:27Z",
       "createdAt": "2024-05-08T04:14:42Z",
       "archived": false,
       "isFork": false,
@@ -2061,7 +2061,7 @@
     },
     "ml-energy/zeus": {
       "nameWithOwner": "ml-energy/zeus",
-      "stars": 389,
+      "stars": 391,
       "pushedAt": "2026-11-17T19:41:10Z",
       "createdAt": "2022-08-13T21:20:30Z",
       "archived": false,
@@ -2075,22 +2075,22 @@
     },
     "ml-explore/mlx": {
       "nameWithOwner": "ml-explore/mlx",
-      "stars": 29262,
-      "pushedAt": "2026-11-23T13:42:34Z",
+      "stars": 29344,
+      "pushedAt": "2026-11-30T14:56:37Z",
       "createdAt": "2023-11-28T23:33:45Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v0.32.4",
-        "publishedAt": "2026-10-14T23:37:14Z"
+        "tag": "v0.32.5",
+        "publishedAt": "2026-11-25T07:24:28Z"
       },
       "description": "MLX: An array framework for Apple silicon"
     },
     "ml-explore/mlx-lm": {
       "nameWithOwner": "ml-explore/mlx-lm",
-      "stars": 7742,
-      "pushedAt": "2026-11-21T04:00:13Z",
+      "stars": 7801,
+      "pushedAt": "2026-11-30T14:26:01Z",
       "createdAt": "2025-03-11T16:38:30Z",
       "archived": false,
       "isFork": false,
@@ -2103,8 +2103,8 @@
     },
     "ml-explore/mlx-swift": {
       "nameWithOwner": "ml-explore/mlx-swift",
-      "stars": 2098,
-      "pushedAt": "2026-11-18T00:33:24Z",
+      "stars": 2103,
+      "pushedAt": "2026-11-30T16:50:50Z",
       "createdAt": "2023-12-12T19:58:52Z",
       "archived": false,
       "isFork": false,
@@ -2117,8 +2117,8 @@
     },
     "ml-explore/mlx-swift-lm": {
       "nameWithOwner": "ml-explore/mlx-swift-lm",
-      "stars": 879,
-      "pushedAt": "2026-11-20T03:26:23Z",
+      "stars": 884,
+      "pushedAt": "2026-11-30T16:52:09Z",
       "createdAt": "2025-10-02T00:45:12Z",
       "archived": false,
       "isFork": false,
@@ -2131,7 +2131,7 @@
     },
     "mlc-ai/mlc-llm": {
       "nameWithOwner": "mlc-ai/mlc-llm",
-      "stars": 23516,
+      "stars": 23442,
       "pushedAt": "2026-11-21T11:46:42Z",
       "createdAt": "2023-04-29T01:59:25Z",
       "archived": false,
@@ -2142,7 +2142,7 @@
     },
     "mlc-ai/web-llm": {
       "nameWithOwner": "mlc-ai/web-llm",
-      "stars": 19398,
+      "stars": 19419,
       "pushedAt": "2026-11-20T14:21:53Z",
       "createdAt": "2023-04-13T18:11:59Z",
       "archived": false,
@@ -2156,8 +2156,8 @@
     },
     "mlc-ai/xgrammar": {
       "nameWithOwner": "mlc-ai/xgrammar",
-      "stars": 2026,
-      "pushedAt": "2026-11-18T18:46:59Z",
+      "stars": 2033,
+      "pushedAt": "2026-11-30T15:44:42Z",
       "createdAt": "2024-06-28T06:34:27Z",
       "archived": false,
       "isFork": false,
@@ -2170,7 +2170,7 @@
     },
     "mlcommons/endpoints": {
       "nameWithOwner": "mlcommons/endpoints",
-      "stars": 27,
+      "stars": 28,
       "pushedAt": "2026-11-21T01:10:57Z",
       "createdAt": "2025-10-30T00:21:12Z",
       "archived": false,
@@ -2181,7 +2181,7 @@
     },
     "mlcommons/inference": {
       "nameWithOwner": "mlcommons/inference",
-      "stars": 1659,
+      "stars": 1664,
       "pushedAt": "2026-11-06T17:07:16Z",
       "createdAt": "2018-09-13T01:53:57Z",
       "archived": false,
@@ -2209,8 +2209,8 @@
     },
     "modelcloud/gptqmodel": {
       "nameWithOwner": "ModelCloud/GPTQModel",
-      "stars": 1296,
-      "pushedAt": "2026-11-23T13:06:15Z",
+      "stars": 1298,
+      "pushedAt": "2026-11-30T14:11:39Z",
       "createdAt": "2024-06-17T06:45:30Z",
       "archived": false,
       "isFork": false,
@@ -2223,8 +2223,8 @@
     },
     "modelcontextprotocol/modelcontextprotocol": {
       "nameWithOwner": "modelcontextprotocol/modelcontextprotocol",
-      "stars": 9755,
-      "pushedAt": "2026-11-23T15:22:06Z",
+      "stars": 9797,
+      "pushedAt": "2026-11-30T08:09:45Z",
       "createdAt": "2024-09-24T20:26:52Z",
       "archived": false,
       "isFork": false,
@@ -2237,8 +2237,8 @@
     },
     "modelpack/model-spec": {
       "nameWithOwner": "modelpack/model-spec",
-      "stars": 241,
-      "pushedAt": "2026-11-16T16:14:05Z",
+      "stars": 242,
+      "pushedAt": "2026-11-26T10:15:25Z",
       "createdAt": "2024-08-28T12:14:18Z",
       "archived": false,
       "isFork": false,
@@ -2248,8 +2248,8 @@
     },
     "modeltc/lightllm": {
       "nameWithOwner": "ModelTC/LightLLM",
-      "stars": 4372,
-      "pushedAt": "2026-11-23T15:48:49Z",
+      "stars": 4379,
+      "pushedAt": "2026-11-30T14:20:17Z",
       "createdAt": "2023-07-22T08:11:15Z",
       "archived": false,
       "isFork": false,
@@ -2262,8 +2262,8 @@
     },
     "modeltc/lightx2v": {
       "nameWithOwner": "ModelTC/LightX2V",
-      "stars": 3020,
-      "pushedAt": "2026-11-23T13:43:40Z",
+      "stars": 3040,
+      "pushedAt": "2026-11-30T12:47:12Z",
       "createdAt": "2025-03-24T10:27:56Z",
       "archived": false,
       "isFork": false,
@@ -2276,8 +2276,8 @@
     },
     "modular/modular": {
       "nameWithOwner": "modular/modular",
-      "stars": 30189,
-      "pushedAt": "2026-11-21T08:19:08Z",
+      "stars": 30226,
+      "pushedAt": "2026-11-30T07:29:52Z",
       "createdAt": "2023-04-28T22:17:24Z",
       "archived": false,
       "isFork": false,
@@ -2290,8 +2290,8 @@
     },
     "modular/mojo-gpu-puzzles": {
       "nameWithOwner": "modular/mojo-gpu-puzzles",
-      "stars": 446,
-      "pushedAt": "2026-11-21T07:57:19Z",
+      "stars": 448,
+      "pushedAt": "2026-11-30T07:25:29Z",
       "createdAt": "2025-04-30T20:48:00Z",
       "archived": false,
       "isFork": false,
@@ -2315,8 +2315,8 @@
     },
     "moonshotai/kimi-vendor-verifier": {
       "nameWithOwner": "MoonshotAI/Kimi-Vendor-Verifier",
-      "stars": 211,
-      "pushedAt": "2026-11-23T10:31:01Z",
+      "stars": 214,
+      "pushedAt": "2026-11-26T10:37:00Z",
       "createdAt": "2026-01-02T05:43:58Z",
       "archived": false,
       "isFork": false,
@@ -2326,7 +2326,7 @@
     },
     "moonshotai/moonep": {
       "nameWithOwner": "MoonshotAI/MoonEP",
-      "stars": 1217,
+      "stars": 1220,
       "pushedAt": "2026-10-12T09:18:17Z",
       "createdAt": "2026-07-24T09:07:21Z",
       "archived": false,
@@ -2337,7 +2337,7 @@
     },
     "mozilla-ai/llamafile": {
       "nameWithOwner": "mozilla-ai/llamafile",
-      "stars": 26703,
+      "stars": 26755,
       "pushedAt": "2026-11-09T00:15:20Z",
       "createdAt": "2023-09-10T21:12:32Z",
       "archived": false,
@@ -2351,22 +2351,22 @@
     },
     "mudler/localai": {
       "nameWithOwner": "mudler/LocalAI",
-      "stars": 50512,
-      "pushedAt": "2026-11-23T15:51:37Z",
+      "stars": 50627,
+      "pushedAt": "2026-11-30T15:10:24Z",
       "createdAt": "2023-03-18T22:58:02Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v5.0.1",
-        "publishedAt": "2026-11-20T17:03:10Z"
+        "tag": "v5.1.1",
+        "publishedAt": "2026-11-30T13:49:43Z"
       },
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required."
     },
     "mukel/llama3.java": {
       "nameWithOwner": "mukel/llama3.java",
-      "stars": 818,
-      "pushedAt": "2026-04-24T16:38:39Z",
+      "stars": 819,
+      "pushedAt": "2026-11-26T16:09:32Z",
       "createdAt": "2024-04-25T09:09:02Z",
       "archived": false,
       "isFork": false,
@@ -2376,22 +2376,22 @@
     },
     "nandhakishorm/laya": {
       "nameWithOwner": "NandhaKishorM/laya",
-      "stars": 35844,
-      "pushedAt": "2026-11-23T15:02:29Z",
+      "stars": 36073,
+      "pushedAt": "2026-11-30T15:12:39Z",
       "createdAt": "2026-09-18T04:46:33Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.5.3",
-        "publishedAt": "2026-11-23T10:46:57Z"
+        "tag": "v0.5.10",
+        "publishedAt": "2026-11-30T15:28:53Z"
       },
       "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request."
     },
     "ngxson/wllama": {
       "nameWithOwner": "ngxson/wllama",
-      "stars": 1407,
-      "pushedAt": "2026-11-23T02:39:23Z",
+      "stars": 1429,
+      "pushedAt": "2026-11-30T01:46:48Z",
       "createdAt": "2024-03-13T23:18:27Z",
       "archived": false,
       "isFork": false,
@@ -2404,7 +2404,7 @@
     },
     "noamgat/lm-format-enforcer": {
       "nameWithOwner": "noamgat/lm-format-enforcer",
-      "stars": 2041,
+      "stars": 2042,
       "pushedAt": "2026-04-04T14:57:50Z",
       "createdAt": "2023-09-21T12:16:48Z",
       "archived": false,
@@ -2416,23 +2416,9 @@
       },
       "description": "Enforce the output format (JSON Schema, Regex etc) of a language model"
     },
-    "novasky-ai/skyrl": {
-      "nameWithOwner": "skyrl-project/SkyRL",
-      "stars": 2558,
-      "pushedAt": "2026-11-23T01:53:52Z",
-      "createdAt": "2025-04-22T17:33:31Z",
-      "archived": false,
-      "isFork": false,
-      "license": "Apache-2.0",
-      "latestRelease": {
-        "tag": "skyrl-v0.5.0",
-        "publishedAt": "2026-11-17T08:58:42Z"
-      },
-      "description": "SkyRL: A Modular Full-stack RL Library for LLMs"
-    },
     "nunchux-ai/nunchaku": {
       "nameWithOwner": "nunchux-ai/nunchaku",
-      "stars": 3969,
+      "stars": 3968,
       "pushedAt": "2026-09-06T23:07:26Z",
       "createdAt": "2024-11-06T07:24:40Z",
       "archived": false,
@@ -2446,8 +2432,8 @@
     },
     "nvidia-nemo/rl": {
       "nameWithOwner": "NVIDIA-NeMo/RL",
-      "stars": 2152,
-      "pushedAt": "2026-11-23T15:42:15Z",
+      "stars": 2172,
+      "pushedAt": "2026-11-30T15:40:02Z",
       "createdAt": "2025-03-16T17:43:21Z",
       "archived": false,
       "isFork": false,
@@ -2460,21 +2446,21 @@
     },
     "nvidia-nemo/switchyard": {
       "nameWithOwner": "NVIDIA-NeMo/Switchyard",
-      "stars": 3671,
-      "pushedAt": "2026-11-23T10:29:16Z",
+      "stars": 3793,
+      "pushedAt": "2026-11-30T16:48:23Z",
       "createdAt": "2026-05-19T19:06:33Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.3.0",
-        "publishedAt": "2026-09-22T18:06:59Z"
+        "tag": "v0.4.0",
+        "publishedAt": "2026-11-23T23:46:14Z"
       },
       "description": "Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization."
     },
     "nvidia/accelerated-computing-hub": {
       "nameWithOwner": "NVIDIA/accelerated-computing-hub",
-      "stars": 2248,
+      "stars": 2271,
       "pushedAt": "2026-11-23T09:48:16Z",
       "createdAt": "2024-06-14T21:57:48Z",
       "archived": false,
@@ -2485,7 +2471,7 @@
     },
     "nvidia/cuda-checkpoint": {
       "nameWithOwner": "NVIDIA/cuda-checkpoint",
-      "stars": 510,
+      "stars": 512,
       "pushedAt": "2026-11-20T18:10:26Z",
       "createdAt": "2024-04-17T19:45:28Z",
       "archived": false,
@@ -2496,8 +2482,8 @@
     },
     "nvidia/cutile-python": {
       "nameWithOwner": "NVIDIA/cutile-python",
-      "stars": 2172,
-      "pushedAt": "2026-11-21T11:06:36Z",
+      "stars": 2178,
+      "pushedAt": "2026-11-25T11:40:45Z",
       "createdAt": "2025-06-13T22:07:17Z",
       "archived": false,
       "isFork": false,
@@ -2507,8 +2493,8 @@
     },
     "nvidia/cutlass": {
       "nameWithOwner": "NVIDIA/cutlass",
-      "stars": 10759,
-      "pushedAt": "2026-11-23T07:22:01Z",
+      "stars": 10791,
+      "pushedAt": "2026-11-25T02:16:17Z",
       "createdAt": "2017-11-30T00:11:24Z",
       "archived": false,
       "isFork": false,
@@ -2521,8 +2507,8 @@
     },
     "nvidia/dcgm": {
       "nameWithOwner": "NVIDIA/DCGM",
-      "stars": 820,
-      "pushedAt": "2026-11-13T23:58:15Z",
+      "stars": 825,
+      "pushedAt": "2026-11-24T20:33:39Z",
       "createdAt": "2020-12-15T23:12:04Z",
       "archived": false,
       "isFork": false,
@@ -2532,7 +2518,7 @@
     },
     "nvidia/dcgm-exporter": {
       "nameWithOwner": "NVIDIA/dcgm-exporter",
-      "stars": 1937,
+      "stars": 1945,
       "pushedAt": "2026-11-06T18:51:30Z",
       "createdAt": "2021-08-11T15:40:37Z",
       "archived": false,
@@ -2546,7 +2532,7 @@
     },
     "nvidia/isaac-gr00t": {
       "nameWithOwner": "NVIDIA/Isaac-GR00T",
-      "stars": 8412,
+      "stars": 8429,
       "pushedAt": "2026-11-17T22:53:19Z",
       "createdAt": "2025-03-11T18:34:24Z",
       "archived": false,
@@ -2560,8 +2546,8 @@
     },
     "nvidia/kvpress": {
       "nameWithOwner": "NVIDIA/kvpress",
-      "stars": 1258,
-      "pushedAt": "2026-11-23T10:47:13Z",
+      "stars": 1266,
+      "pushedAt": "2026-11-30T08:24:04Z",
       "createdAt": "2024-11-06T19:23:20Z",
       "archived": false,
       "isFork": false,
@@ -2574,8 +2560,8 @@
     },
     "nvidia/model-optimizer": {
       "nameWithOwner": "NVIDIA/Model-Optimizer",
-      "stars": 5654,
-      "pushedAt": "2026-11-23T15:50:17Z",
+      "stars": 5698,
+      "pushedAt": "2026-11-30T16:48:34Z",
       "createdAt": "2024-04-23T19:00:54Z",
       "archived": false,
       "isFork": false,
@@ -2588,21 +2574,21 @@
     },
     "nvidia/nccl": {
       "nameWithOwner": "NVIDIA/nccl",
-      "stars": 5254,
-      "pushedAt": "2026-11-20T16:16:41Z",
+      "stars": 5270,
+      "pushedAt": "2026-11-24T16:46:32Z",
       "createdAt": "2015-11-14T00:12:04Z",
       "archived": false,
       "isFork": false,
       "license": "NOASSERTION",
       "latestRelease": {
-        "tag": "v2.32.6-1",
-        "publishedAt": "2026-11-09T19:28:46Z"
+        "tag": "v2.32.7-1",
+        "publishedAt": "2026-11-24T00:46:26Z"
       },
       "description": "Optimized primitives for collective multi-GPU communication"
     },
     "nvidia/nvshmem": {
       "nameWithOwner": "NVIDIA/nvshmem",
-      "stars": 607,
+      "stars": 609,
       "pushedAt": "2026-11-12T17:31:59Z",
       "createdAt": "2025-08-27T15:37:11Z",
       "archived": false,
@@ -2616,8 +2602,8 @@
     },
     "nvidia/recsys-examples": {
       "nameWithOwner": "NVIDIA/recsys-examples",
-      "stars": 368,
-      "pushedAt": "2026-11-23T06:45:37Z",
+      "stars": 369,
+      "pushedAt": "2026-11-30T08:20:18Z",
       "createdAt": "2025-04-18T20:57:50Z",
       "archived": false,
       "isFork": false,
@@ -2630,7 +2616,7 @@
     },
     "nvidia/sol-execbench": {
       "nameWithOwner": "NVIDIA/SOL-ExecBench",
-      "stars": 340,
+      "stars": 347,
       "pushedAt": "2026-07-15T17:31:33Z",
       "createdAt": "2026-03-04T23:59:22Z",
       "archived": false,
@@ -2641,7 +2627,7 @@
     },
     "nvidia/tensorrt": {
       "nameWithOwner": "NVIDIA/TensorRT",
-      "stars": 13479,
+      "stars": 13495,
       "pushedAt": "2026-11-18T22:35:20Z",
       "createdAt": "2019-05-02T22:02:08Z",
       "archived": false,
@@ -2655,7 +2641,7 @@
     },
     "nvidia/tensorrt-edge-llm": {
       "nameWithOwner": "NVIDIA/TensorRT-Edge-LLM",
-      "stars": 637,
+      "stars": 650,
       "pushedAt": "2026-11-17T22:46:57Z",
       "createdAt": "2025-10-02T17:40:17Z",
       "archived": false,
@@ -2669,8 +2655,8 @@
     },
     "nvidia/tensorrt-llm": {
       "nameWithOwner": "NVIDIA/TensorRT-LLM",
-      "stars": 15119,
-      "pushedAt": "2026-11-23T13:36:57Z",
+      "stars": 15161,
+      "pushedAt": "2026-11-30T16:38:47Z",
       "createdAt": "2023-08-16T17:14:27Z",
       "archived": false,
       "isFork": false,
@@ -2697,8 +2683,8 @@
     },
     "nvidia/transformerengine": {
       "nameWithOwner": "NVIDIA/TransformerEngine",
-      "stars": 3611,
-      "pushedAt": "2026-11-21T21:36:19Z",
+      "stars": 3622,
+      "pushedAt": "2026-11-30T09:48:56Z",
       "createdAt": "2022-09-20T15:20:26Z",
       "archived": false,
       "isFork": false,
@@ -2722,22 +2708,22 @@
     },
     "ollama/ollama": {
       "nameWithOwner": "ollama/ollama",
-      "stars": 187900,
-      "pushedAt": "2026-11-22T10:10:02Z",
+      "stars": 188620,
+      "pushedAt": "2026-11-29T18:03:39Z",
       "createdAt": "2023-06-26T19:39:32Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v0.40.17",
-        "publishedAt": "2026-11-10T22:25:00Z"
+        "tag": "v0.40.19",
+        "publishedAt": "2026-11-26T17:52:02Z"
       },
-      "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
     },
     "ome-projects/ome": {
       "nameWithOwner": "ome-projects/ome",
       "stars": 529,
-      "pushedAt": "2026-11-23T00:05:27Z",
+      "pushedAt": "2026-11-30T05:46:29Z",
       "createdAt": "2025-05-19T19:30:46Z",
       "archived": false,
       "isFork": false,
@@ -2750,8 +2736,8 @@
     },
     "onnx/onnx": {
       "nameWithOwner": "onnx/onnx",
-      "stars": 21747,
-      "pushedAt": "2026-11-23T14:11:58Z",
+      "stars": 21787,
+      "pushedAt": "2026-11-30T15:33:08Z",
       "createdAt": "2017-09-07T04:53:45Z",
       "archived": false,
       "isFork": false,
@@ -2764,7 +2750,7 @@
     },
     "oobabooga/textgen": {
       "nameWithOwner": "oobabooga/textgen",
-      "stars": 47741,
+      "stars": 47755,
       "pushedAt": "2026-08-17T17:38:16Z",
       "createdAt": "2022-12-21T04:17:37Z",
       "archived": false,
@@ -2778,8 +2764,8 @@
     },
     "open-telemetry/semantic-conventions-genai": {
       "nameWithOwner": "open-telemetry/semantic-conventions-genai",
-      "stars": 560,
-      "pushedAt": "2026-11-23T06:42:55Z",
+      "stars": 574,
+      "pushedAt": "2026-11-30T08:26:36Z",
       "createdAt": "2026-05-05T03:08:44Z",
       "archived": false,
       "isFork": false,
@@ -2803,8 +2789,8 @@
     },
     "openai/openai-openapi": {
       "nameWithOwner": "openai/openai-openapi",
-      "stars": 2590,
-      "pushedAt": "2026-11-21T00:57:44Z",
+      "stars": 2591,
+      "pushedAt": "2026-11-30T16:43:02Z",
       "createdAt": "2021-12-14T22:18:57Z",
       "archived": false,
       "isFork": false,
@@ -2817,7 +2803,7 @@
     },
     "openresponses/openresponses": {
       "nameWithOwner": "openresponses/openresponses",
-      "stars": 1216,
+      "stars": 1222,
       "pushedAt": "2026-10-29T17:17:06Z",
       "createdAt": "2026-01-15T01:53:57Z",
       "archived": false,
@@ -2828,8 +2814,8 @@
     },
     "openvinotoolkit/model_server": {
       "nameWithOwner": "openvinotoolkit/model_server",
-      "stars": 965,
-      "pushedAt": "2026-11-23T15:45:43Z",
+      "stars": 971,
+      "pushedAt": "2026-11-30T16:52:35Z",
       "createdAt": "2018-09-26T16:40:53Z",
       "archived": false,
       "isFork": false,
@@ -2842,36 +2828,36 @@
     },
     "openvinotoolkit/openvino": {
       "nameWithOwner": "openvinotoolkit/openvino",
-      "stars": 12227,
-      "pushedAt": "2026-11-23T15:29:35Z",
+      "stars": 13261,
+      "pushedAt": "2026-11-30T16:50:22Z",
       "createdAt": "2018-10-15T10:54:40Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "2026.4.1",
-        "publishedAt": "2026-10-01T13:45:59Z"
+        "tag": "2026.5.0",
+        "publishedAt": "2026-11-30T15:09:28Z"
       },
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference"
     },
     "openvinotoolkit/openvino.genai": {
       "nameWithOwner": "openvinotoolkit/openvino.genai",
-      "stars": 624,
-      "pushedAt": "2026-11-23T15:45:48Z",
+      "stars": 632,
+      "pushedAt": "2026-11-30T15:11:28Z",
       "createdAt": "2023-10-16T13:38:16Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "2026.4.1.0",
-        "publishedAt": "2026-10-01T13:52:44Z"
+        "tag": "2026.5.0.0",
+        "publishedAt": "2026-11-30T16:06:32Z"
       },
       "description": "Run Generative AI models with simple C++/Python API and using OpenVINO Runtime"
     },
     "openxla/stablehlo": {
       "nameWithOwner": "openxla/stablehlo",
-      "stars": 730,
-      "pushedAt": "2026-11-23T15:55:56Z",
+      "stars": 732,
+      "pushedAt": "2026-11-30T15:34:49Z",
       "createdAt": "2022-08-04T00:19:31Z",
       "archived": false,
       "isFork": false,
@@ -2884,8 +2870,8 @@
     },
     "openxla/xla": {
       "nameWithOwner": "openxla/xla",
-      "stars": 4683,
-      "pushedAt": "2026-11-23T15:56:17Z",
+      "stars": 4696,
+      "pushedAt": "2026-11-30T16:46:17Z",
       "createdAt": "2022-08-09T15:30:01Z",
       "archived": false,
       "isFork": false,
@@ -2895,8 +2881,8 @@
     },
     "ovg-project/kvcached": {
       "nameWithOwner": "ovg-project/kvcached",
-      "stars": 2055,
-      "pushedAt": "2026-11-23T09:11:22Z",
+      "stars": 2058,
+      "pushedAt": "2026-11-27T08:48:34Z",
       "createdAt": "2025-05-27T17:34:02Z",
       "archived": false,
       "isFork": false,
@@ -2909,7 +2895,7 @@
     },
     "paddlepaddle/fastdeploy": {
       "nameWithOwner": "PaddlePaddle/FastDeploy",
-      "stars": 3723,
+      "stars": 3726,
       "pushedAt": "2026-09-24T14:17:31Z",
       "createdAt": "2022-06-27T10:22:10Z",
       "archived": false,
@@ -2923,7 +2909,7 @@
     },
     "perplexityai/pplx-garden": {
       "nameWithOwner": "perplexityai/pplx-garden",
-      "stars": 959,
+      "stars": 960,
       "pushedAt": "2026-09-02T22:40:14Z",
       "createdAt": "2025-11-04T17:35:34Z",
       "archived": false,
@@ -2934,7 +2920,7 @@
     },
     "physical-intelligence/openpi": {
       "nameWithOwner": "Physical-Intelligence/openpi",
-      "stars": 14743,
+      "stars": 14809,
       "pushedAt": "2026-08-24T16:27:13Z",
       "createdAt": "2024-10-21T15:23:28Z",
       "archived": false,
@@ -2945,8 +2931,8 @@
     },
     "pipecat-ai/pipecat": {
       "nameWithOwner": "pipecat-ai/pipecat",
-      "stars": 17397,
-      "pushedAt": "2026-11-22T23:53:22Z",
+      "stars": 17532,
+      "pushedAt": "2026-11-30T15:17:34Z",
       "createdAt": "2023-12-27T12:59:00Z",
       "archived": false,
       "isFork": false,
@@ -2959,7 +2945,7 @@
     },
     "portkey-ai/gateway": {
       "nameWithOwner": "Portkey-AI/gateway",
-      "stars": 13433,
+      "stars": 13466,
       "pushedAt": "2026-11-20T03:19:48Z",
       "createdAt": "2023-08-23T11:52:47Z",
       "archived": false,
@@ -2973,8 +2959,8 @@
     },
     "primeintellect-ai/prime-rl": {
       "nameWithOwner": "PrimeIntellect-ai/prime-rl",
-      "stars": 2271,
-      "pushedAt": "2026-11-23T15:43:22Z",
+      "stars": 2285,
+      "pushedAt": "2026-11-30T16:42:56Z",
       "createdAt": "2025-02-18T02:56:56Z",
       "archived": false,
       "isFork": false,
@@ -2987,8 +2973,8 @@
     },
     "project-hami/hami": {
       "nameWithOwner": "Project-HAMi/HAMi",
-      "stars": 5061,
-      "pushedAt": "2026-11-23T13:53:44Z",
+      "stars": 5104,
+      "pushedAt": "2026-11-29T20:49:03Z",
       "createdAt": "2021-09-14T11:51:49Z",
       "archived": false,
       "isFork": false,
@@ -3001,22 +2987,22 @@
     },
     "pydantic/pydantic-ai": {
       "nameWithOwner": "pydantic/pydantic-ai",
-      "stars": 21351,
-      "pushedAt": "2026-11-23T15:56:25Z",
+      "stars": 21469,
+      "pushedAt": "2026-11-30T16:52:55Z",
       "createdAt": "2024-06-21T15:55:04Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v2.71.0",
-        "publishedAt": "2026-11-19T02:13:05Z"
+        "tag": "v2.77.0",
+        "publishedAt": "2026-11-27T23:32:31Z"
       },
       "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end."
     },
     "pytorch/ao": {
       "nameWithOwner": "pytorch/ao",
-      "stars": 3032,
-      "pushedAt": "2026-11-22T01:16:47Z",
+      "stars": 3040,
+      "pushedAt": "2026-11-29T13:04:25Z",
       "createdAt": "2023-11-03T21:27:36Z",
       "archived": false,
       "isFork": false,
@@ -3029,8 +3015,8 @@
     },
     "pytorch/executorch": {
       "nameWithOwner": "pytorch/executorch",
-      "stars": 5191,
-      "pushedAt": "2026-11-23T15:56:10Z",
+      "stars": 5202,
+      "pushedAt": "2026-11-30T16:15:34Z",
       "createdAt": "2022-02-25T17:58:31Z",
       "archived": false,
       "isFork": false,
@@ -3043,8 +3029,8 @@
     },
     "pytorch/helion": {
       "nameWithOwner": "pytorch/helion",
-      "stars": 997,
-      "pushedAt": "2026-11-23T05:21:16Z",
+      "stars": 1004,
+      "pushedAt": "2026-11-30T06:27:49Z",
       "createdAt": "2025-04-22T17:50:13Z",
       "archived": false,
       "isFork": false,
@@ -3057,8 +3043,8 @@
     },
     "pytorch/tensorrt": {
       "nameWithOwner": "pytorch/TensorRT",
-      "stars": 3020,
-      "pushedAt": "2026-11-23T13:15:29Z",
+      "stars": 3025,
+      "pushedAt": "2026-11-30T13:15:35Z",
       "createdAt": "2020-03-11T17:17:43Z",
       "archived": false,
       "isFork": false,
@@ -3071,8 +3057,8 @@
     },
     "qdrant/fastembed": {
       "nameWithOwner": "qdrant/fastembed",
-      "stars": 3308,
-      "pushedAt": "2026-11-23T12:39:08Z",
+      "stars": 3315,
+      "pushedAt": "2026-11-30T13:25:00Z",
       "createdAt": "2023-07-14T04:59:33Z",
       "archived": false,
       "isFork": false,
@@ -3096,22 +3082,22 @@
     },
     "qualcomm/geniex": {
       "nameWithOwner": "qualcomm/GenieX",
-      "stars": 8546,
-      "pushedAt": "2026-11-23T12:18:00Z",
+      "stars": 8564,
+      "pushedAt": "2026-11-30T02:38:42Z",
       "createdAt": "2024-08-16T20:13:07Z",
       "archived": false,
       "isFork": false,
       "license": "BSD-3-Clause",
       "latestRelease": {
-        "tag": "v0.11.0",
-        "publishedAt": "2026-11-12T17:54:29Z"
+        "tag": "v0.12.0",
+        "publishedAt": "2026-11-24T19:08:09Z"
       },
       "description": "Run frontier LLMs and VLMs locally on Qualcomm devices across NPU, GPU, and CPU with a few lines of code"
     },
     "qualcomm/vllm-qaic": {
       "nameWithOwner": "qualcomm/vllm-qaic",
-      "stars": 15,
-      "pushedAt": "2026-11-22T03:53:29Z",
+      "stars": 16,
+      "pushedAt": "2026-11-25T21:25:16Z",
       "createdAt": "2026-06-19T18:31:46Z",
       "archived": false,
       "isFork": false,
@@ -3124,8 +3110,8 @@
     },
     "radixark/miles": {
       "nameWithOwner": "radixark/miles",
-      "stars": 3396,
-      "pushedAt": "2026-11-23T09:19:32Z",
+      "stars": 3424,
+      "pushedAt": "2026-11-30T10:44:16Z",
       "createdAt": "2025-10-09T06:04:57Z",
       "archived": false,
       "isFork": false,
@@ -3138,22 +3124,22 @@
     },
     "ray-project/ray": {
       "nameWithOwner": "ray-project/ray",
-      "stars": 44368,
-      "pushedAt": "2026-11-23T15:44:40Z",
+      "stars": 44414,
+      "pushedAt": "2026-11-30T16:45:11Z",
       "createdAt": "2016-10-25T19:38:30Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "ray-2.60.0",
-        "publishedAt": "2026-11-04T02:08:53Z"
+        "tag": "ray-2.60.1",
+        "publishedAt": "2026-11-23T18:48:03Z"
       },
       "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads."
     },
     "replicate/cog": {
       "nameWithOwner": "replicate/cog",
       "stars": 9498,
-      "pushedAt": "2026-11-21T12:08:30Z",
+      "pushedAt": "2026-11-24T12:09:29Z",
       "createdAt": "2021-02-26T23:43:09Z",
       "archived": false,
       "isFork": false,
@@ -3166,8 +3152,8 @@
     },
     "rocm/aiter": {
       "nameWithOwner": "ROCm/aiter",
-      "stars": 621,
-      "pushedAt": "2026-11-23T15:46:47Z",
+      "stars": 628,
+      "pushedAt": "2026-11-30T16:44:42Z",
       "createdAt": "2024-11-11T10:38:20Z",
       "archived": false,
       "isFork": false,
@@ -3180,36 +3166,36 @@
     },
     "rocm/amdmigraphx": {
       "nameWithOwner": "ROCm/AMDMIGraphX",
-      "stars": 341,
-      "pushedAt": "2026-11-23T15:06:56Z",
+      "stars": 342,
+      "pushedAt": "2026-11-30T16:10:13Z",
       "createdAt": "2018-04-23T15:29:10Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "rocm-10.1",
-        "publishedAt": "2026-10-07T14:25:27Z"
+        "tag": "rocm-10.2",
+        "publishedAt": "2026-11-27T11:59:27Z"
       },
       "description": "AMD's graph optimization engine."
     },
     "rocm/atom": {
       "nameWithOwner": "ROCm/ATOM",
-      "stars": 209,
-      "pushedAt": "2026-11-23T15:55:52Z",
+      "stars": 212,
+      "pushedAt": "2026-11-30T16:37:15Z",
       "createdAt": "2025-11-07T03:22:41Z",
       "archived": false,
       "isFork": false,
       "license": "MIT",
       "latestRelease": {
-        "tag": "v0.1.10",
-        "publishedAt": "2026-11-16T06:38:27Z"
+        "tag": "v0.1.11",
+        "publishedAt": "2026-11-30T07:04:59Z"
       },
       "description": "AiTer Optimized Model"
     },
     "rocm/device-metrics-exporter": {
       "nameWithOwner": "ROCm/device-metrics-exporter",
       "stars": 71,
-      "pushedAt": "2026-11-21T02:13:14Z",
+      "pushedAt": "2026-11-26T01:55:22Z",
       "createdAt": "2024-11-14T21:27:56Z",
       "archived": false,
       "isFork": false,
@@ -3222,8 +3208,8 @@
     },
     "rocm/rocm-libraries": {
       "nameWithOwner": "ROCm/rocm-libraries",
-      "stars": 476,
-      "pushedAt": "2026-11-23T15:56:34Z",
+      "stars": 482,
+      "pushedAt": "2026-11-30T16:51:57Z",
       "createdAt": "2025-04-23T18:11:23Z",
       "archived": false,
       "isFork": false,
@@ -3236,8 +3222,8 @@
     },
     "rocm/rocm-systems": {
       "nameWithOwner": "ROCm/rocm-systems",
-      "stars": 568,
-      "pushedAt": "2026-11-23T15:56:23Z",
+      "stars": 575,
+      "pushedAt": "2026-11-30T16:52:53Z",
       "createdAt": "2025-04-07T16:23:38Z",
       "archived": false,
       "isFork": false,
@@ -3250,8 +3236,8 @@
     },
     "rocm/therock": {
       "nameWithOwner": "ROCm/TheRock",
-      "stars": 1454,
-      "pushedAt": "2026-11-23T15:51:16Z",
+      "stars": 1470,
+      "pushedAt": "2026-11-30T16:51:41Z",
       "createdAt": "2024-03-01T08:56:06Z",
       "archived": false,
       "isFork": false,
@@ -3264,7 +3250,7 @@
     },
     "safeailab/eagle": {
       "nameWithOwner": "SafeAILab/EAGLE",
-      "stars": 2583,
+      "stars": 2588,
       "pushedAt": "2026-02-20T02:53:29Z",
       "createdAt": "2023-12-07T19:08:39Z",
       "archived": false,
@@ -3275,8 +3261,8 @@
     },
     "safetensors/safetensors": {
       "nameWithOwner": "safetensors/safetensors",
-      "stars": 3985,
-      "pushedAt": "2026-11-21T17:49:03Z",
+      "stars": 4031,
+      "pushedAt": "2026-11-27T01:38:01Z",
       "createdAt": "2022-09-22T14:54:51Z",
       "archived": false,
       "isFork": false,
@@ -3289,7 +3275,7 @@
     },
     "scalingintelligence/kernelbench": {
       "nameWithOwner": "ScalingIntelligence/KernelBench",
-      "stars": 1338,
+      "stars": 1349,
       "pushedAt": "2026-03-24T04:29:13Z",
       "createdAt": "2024-10-25T00:08:19Z",
       "archived": false,
@@ -3300,8 +3286,8 @@
     },
     "semianalysisai/inferencex": {
       "nameWithOwner": "SemiAnalysisAI/InferenceX",
-      "stars": 2080,
-      "pushedAt": "2026-11-23T14:58:30Z",
+      "stars": 2125,
+      "pushedAt": "2026-11-30T15:56:52Z",
       "createdAt": "2025-07-12T20:07:46Z",
       "archived": false,
       "isFork": false,
@@ -3328,7 +3314,7 @@
     },
     "sgl-project/genai-bench": {
       "nameWithOwner": "sgl-project/genai-bench",
-      "stars": 336,
+      "stars": 338,
       "pushedAt": "2026-10-14T22:01:03Z",
       "createdAt": "2025-06-19T18:44:38Z",
       "archived": false,
@@ -3342,7 +3328,7 @@
     },
     "sgl-project/mini-sglang": {
       "nameWithOwner": "sgl-project/mini-sglang",
-      "stars": 5635,
+      "stars": 5682,
       "pushedAt": "2026-05-17T12:37:42Z",
       "createdAt": "2025-09-01T22:31:45Z",
       "archived": false,
@@ -3353,8 +3339,8 @@
     },
     "sgl-project/rbg": {
       "nameWithOwner": "sgl-project/rbg",
-      "stars": 317,
-      "pushedAt": "2026-11-23T11:50:31Z",
+      "stars": 318,
+      "pushedAt": "2026-11-30T08:50:02Z",
       "createdAt": "2025-08-28T05:55:13Z",
       "archived": false,
       "isFork": false,
@@ -3378,8 +3364,8 @@
     },
     "sgl-project/sglang": {
       "nameWithOwner": "sgl-project/sglang",
-      "stars": 38980,
-      "pushedAt": "2026-11-23T15:51:20Z",
+      "stars": 39219,
+      "pushedAt": "2026-11-30T15:40:34Z",
       "createdAt": "2024-01-08T04:15:52Z",
       "archived": false,
       "isFork": false,
@@ -3392,22 +3378,22 @@
     },
     "sgl-project/sglang-omni": {
       "nameWithOwner": "sgl-project/sglang-omni",
-      "stars": 1920,
-      "pushedAt": "2026-11-23T14:16:37Z",
+      "stars": 1975,
+      "pushedAt": "2026-11-30T16:48:36Z",
       "createdAt": "2026-01-07T06:58:29Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "voxt-v2.1.2",
-        "publishedAt": "2026-11-20T07:45:48Z"
+        "tag": "voxt-v2.1.4",
+        "publishedAt": "2026-11-26T23:20:03Z"
       },
       "description": "High Performance Serving Runtime For Interactive Super Intelligence System"
     },
     "sgl-project/specforge": {
       "nameWithOwner": "sgl-project/SpecForge",
-      "stars": 1290,
-      "pushedAt": "2026-11-23T09:24:28Z",
+      "stars": 1302,
+      "pushedAt": "2026-11-30T10:18:33Z",
       "createdAt": "2025-06-09T05:28:34Z",
       "archived": false,
       "isFork": false,
@@ -3417,7 +3403,7 @@
     },
     "simonw/llm-prices": {
       "nameWithOwner": "simonw/llm-prices",
-      "stars": 201,
+      "stars": 200,
       "pushedAt": "2026-11-18T23:06:10Z",
       "createdAt": "2025-04-24T00:58:54Z",
       "archived": false,
@@ -3428,8 +3414,8 @@
     },
     "skypilot-org/skypilot": {
       "nameWithOwner": "skypilot-org/skypilot",
-      "stars": 10874,
-      "pushedAt": "2026-11-23T14:17:12Z",
+      "stars": 10906,
+      "pushedAt": "2026-11-30T16:16:03Z",
       "createdAt": "2021-08-11T23:32:15Z",
       "archived": false,
       "isFork": false,
@@ -3440,10 +3426,24 @@
       },
       "description": "The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster."
     },
+    "skyrl-project/skyrl": {
+      "nameWithOwner": "skyrl-project/SkyRL",
+      "stars": 2585,
+      "pushedAt": "2026-11-30T16:50:36Z",
+      "createdAt": "2025-04-22T17:33:31Z",
+      "archived": false,
+      "isFork": false,
+      "license": "Apache-2.0",
+      "latestRelease": {
+        "tag": "skyrl-v0.5.0",
+        "publishedAt": "2026-11-17T08:58:42Z"
+      },
+      "description": "SkyRL: A Modular Full-stack RL Library for LLMs"
+    },
     "skyzh/tiny-llm": {
       "nameWithOwner": "skyzh/tiny-llm",
-      "stars": 5805,
-      "pushedAt": "2026-11-23T06:56:41Z",
+      "stars": 5823,
+      "pushedAt": "2026-11-29T00:46:46Z",
       "createdAt": "2025-04-19T20:01:33Z",
       "archived": false,
       "isFork": false,
@@ -3453,8 +3453,8 @@
     },
     "speaches-ai/speaches": {
       "nameWithOwner": "speaches-ai/speaches",
-      "stars": 3778,
-      "pushedAt": "2026-11-23T07:11:41Z",
+      "stars": 3793,
+      "pushedAt": "2026-11-30T08:31:10Z",
       "createdAt": "2024-05-18T02:26:20Z",
       "archived": false,
       "isFork": false,
@@ -3467,8 +3467,8 @@
     },
     "stas00/ml-engineering": {
       "nameWithOwner": "stas00/ml-engineering",
-      "stars": 19742,
-      "pushedAt": "2026-11-21T20:04:12Z",
+      "stars": 19759,
+      "pushedAt": "2026-11-28T22:42:37Z",
       "createdAt": "2020-09-02T19:23:01Z",
       "archived": false,
       "isFork": false,
@@ -3478,22 +3478,22 @@
     },
     "sustainable-computing-io/kepler": {
       "nameWithOwner": "sustainable-computing-io/kepler",
-      "stars": 1606,
-      "pushedAt": "2026-11-23T08:27:04Z",
+      "stars": 1608,
+      "pushedAt": "2026-11-30T14:57:17Z",
       "createdAt": "2022-02-01T19:48:56Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.13.0",
-        "publishedAt": "2026-11-06T14:45:45Z"
+        "tag": "v0.14.1",
+        "publishedAt": "2026-11-30T15:01:32Z"
       },
       "description": "Kepler lets you monitor the energy use of Kubernetes workloads. Kepler is a CNCF Sandbox project. Let's make every watt matter. ⚡"
     },
     "systran/faster-whisper": {
       "nameWithOwner": "SYSTRAN/faster-whisper",
-      "stars": 26961,
-      "pushedAt": "2026-11-12T09:05:56Z",
+      "stars": 27125,
+      "pushedAt": "2026-11-25T18:03:50Z",
       "createdAt": "2023-02-11T09:17:27Z",
       "archived": false,
       "isFork": false,
@@ -3506,8 +3506,8 @@
     },
     "taco-project/flexkv": {
       "nameWithOwner": "taco-project/FlexKV",
-      "stars": 390,
-      "pushedAt": "2026-11-23T03:40:38Z",
+      "stars": 391,
+      "pushedAt": "2026-11-26T09:36:28Z",
       "createdAt": "2025-07-02T04:49:20Z",
       "archived": false,
       "isFork": false,
@@ -3517,22 +3517,22 @@
     },
     "tenstorrent/tt-metal": {
       "nameWithOwner": "tenstorrent/tt-metal",
-      "stars": 139,
-      "pushedAt": "2026-11-23T15:56:41Z",
+      "stars": 154,
+      "pushedAt": "2026-11-30T16:53:00Z",
       "createdAt": "2023-02-13T15:30:05Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.82.0",
-        "publishedAt": "2026-11-17T01:55:26Z"
+        "tag": "v0.83.0",
+        "publishedAt": "2026-11-25T23:23:20Z"
       },
       "description": ":metal: TT-NN operator library, and TT-Metalium low level kernel programming model."
     },
     "theagentrouter/agent-router": {
       "nameWithOwner": "theagentrouter/agent-router",
-      "stars": 2438,
-      "pushedAt": "2026-11-19T23:10:30Z",
+      "stars": 2469,
+      "pushedAt": "2026-11-30T16:25:41Z",
       "createdAt": "2024-10-21T02:59:59Z",
       "archived": false,
       "isFork": false,
@@ -3545,7 +3545,7 @@
     },
     "thinking-machines-lab/batch_invariant_ops": {
       "nameWithOwner": "thinking-machines-lab/batch_invariant_ops",
-      "stars": 1093,
+      "stars": 1094,
       "pushedAt": "2025-11-04T05:08:17Z",
       "createdAt": "2025-09-10T00:08:08Z",
       "archived": false,
@@ -3556,8 +3556,8 @@
     },
     "thu-ml/sageattention": {
       "nameWithOwner": "thu-ml/SageAttention",
-      "stars": 4020,
-      "pushedAt": "2026-01-17T17:43:28Z",
+      "stars": 4028,
+      "pushedAt": "2026-11-30T04:36:46Z",
       "createdAt": "2024-10-03T09:33:18Z",
       "archived": false,
       "isFork": false,
@@ -3567,8 +3567,8 @@
     },
     "thu-pacman/chitu": {
       "nameWithOwner": "thu-pacman/chitu",
-      "stars": 3006,
-      "pushedAt": "2026-11-23T11:29:28Z",
+      "stars": 3008,
+      "pushedAt": "2026-11-28T06:30:33Z",
       "createdAt": "2025-02-20T06:34:38Z",
       "archived": false,
       "isFork": false,
@@ -3581,8 +3581,8 @@
     },
     "thudm/slime": {
       "nameWithOwner": "THUDM/slime",
-      "stars": 8860,
-      "pushedAt": "2026-11-05T23:42:16Z",
+      "stars": 8893,
+      "pushedAt": "2026-11-27T08:05:38Z",
       "createdAt": "2025-06-18T07:15:54Z",
       "archived": false,
       "isFork": false,
@@ -3606,21 +3606,21 @@
     },
     "tile-ai/tilelang": {
       "nameWithOwner": "tile-ai/tilelang",
-      "stars": 9029,
-      "pushedAt": "2026-11-23T13:30:31Z",
+      "stars": 9062,
+      "pushedAt": "2026-11-30T08:40:12Z",
       "createdAt": "2024-10-03T09:25:45Z",
       "archived": false,
       "isFork": false,
       "license": "NOASSERTION",
       "latestRelease": {
-        "tag": "v0.1.15",
-        "publishedAt": "2026-09-30T00:29:55Z"
+        "tag": "v0.1.16",
+        "publishedAt": "2026-11-27T09:25:35Z"
       },
       "description": " Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels"
     },
     "tile-ai/tilert": {
       "nameWithOwner": "tile-ai/TileRT",
-      "stars": 1907,
+      "stars": 1909,
       "pushedAt": "2026-09-24T15:33:21Z",
       "createdAt": "2025-11-12T02:21:07Z",
       "archived": false,
@@ -3634,8 +3634,8 @@
     },
     "tracel-ai/burn": {
       "nameWithOwner": "tracel-ai/burn",
-      "stars": 16330,
-      "pushedAt": "2026-11-23T15:38:50Z",
+      "stars": 16376,
+      "pushedAt": "2026-11-30T15:16:18Z",
       "createdAt": "2022-07-18T23:11:45Z",
       "archived": false,
       "isFork": false,
@@ -3648,8 +3648,8 @@
     },
     "trailofbits/fickling": {
       "nameWithOwner": "trailofbits/fickling",
-      "stars": 678,
-      "pushedAt": "2026-11-19T14:13:39Z",
+      "stars": 680,
+      "pushedAt": "2026-11-30T11:32:07Z",
       "createdAt": "2021-01-21T17:44:51Z",
       "archived": false,
       "isFork": false,
@@ -3663,7 +3663,7 @@
     "triton-inference-server/fil_backend": {
       "nameWithOwner": "triton-inference-server/fil_backend",
       "stars": 94,
-      "pushedAt": "2026-11-03T05:25:28Z",
+      "pushedAt": "2026-11-25T17:13:01Z",
       "createdAt": "2021-03-10T18:56:24Z",
       "archived": false,
       "isFork": false,
@@ -3673,8 +3673,8 @@
     },
     "triton-inference-server/server": {
       "nameWithOwner": "triton-inference-server/server",
-      "stars": 11160,
-      "pushedAt": "2026-11-23T06:43:58Z",
+      "stars": 11170,
+      "pushedAt": "2026-11-30T05:28:26Z",
       "createdAt": "2018-10-04T21:10:30Z",
       "archived": false,
       "isFork": false,
@@ -3687,8 +3687,8 @@
     },
     "triton-lang/triton": {
       "nameWithOwner": "triton-lang/triton",
-      "stars": 20624,
-      "pushedAt": "2026-11-23T15:47:17Z",
+      "stars": 20669,
+      "pushedAt": "2026-11-30T16:32:57Z",
       "createdAt": "2014-08-30T17:07:16Z",
       "archived": false,
       "isFork": false,
@@ -3701,8 +3701,8 @@
     },
     "turboderp-org/exllamav3": {
       "nameWithOwner": "turboderp-org/exllamav3",
-      "stars": 1861,
-      "pushedAt": "2026-11-21T20:54:57Z",
+      "stars": 1882,
+      "pushedAt": "2026-11-29T02:23:58Z",
       "createdAt": "2025-04-06T12:36:08Z",
       "archived": false,
       "isFork": false,
@@ -3715,8 +3715,8 @@
     },
     "uccl-project/uccl": {
       "nameWithOwner": "uccl-project/uccl",
-      "stars": 1591,
-      "pushedAt": "2026-11-21T00:25:05Z",
+      "stars": 1596,
+      "pushedAt": "2026-11-30T05:54:58Z",
       "createdAt": "2025-01-06T06:56:09Z",
       "archived": false,
       "isFork": false,
@@ -3725,12 +3725,12 @@
         "tag": "v0.1.1",
         "publishedAt": "2026-05-10T05:26:14Z"
       },
-      "description": "UCCL is an efficient communication library for GPUs, covering collectives, P2P (e.g., KV cache transfer, RL weight transfer), and EP (e.g., GPU-driven)"
+      "description": "An efficient GPU comm library for collectives, P2P, EP across NV, AMD, AWS EFA, Broadcom and more"
     },
     "ulab-uiuc/llmrouter": {
       "nameWithOwner": "ulab-uiuc/LLMRouter",
-      "stars": 3089,
-      "pushedAt": "2026-11-20T04:25:41Z",
+      "stars": 3103,
+      "pushedAt": "2026-11-28T01:56:12Z",
       "createdAt": "2025-10-07T22:22:55Z",
       "archived": false,
       "isFork": false,
@@ -3740,8 +3740,8 @@
     },
     "verl-project/verl": {
       "nameWithOwner": "verl-project/verl",
-      "stars": 24321,
-      "pushedAt": "2026-11-23T15:27:31Z",
+      "stars": 24414,
+      "pushedAt": "2026-11-30T12:29:58Z",
       "createdAt": "2024-10-31T06:11:15Z",
       "archived": false,
       "isFork": false,
@@ -3754,22 +3754,22 @@
     },
     "vipshop/cache-dit": {
       "nameWithOwner": "vipshop/cache-dit",
-      "stars": 1307,
-      "pushedAt": "2026-11-23T14:52:11Z",
+      "stars": 1312,
+      "pushedAt": "2026-11-30T14:54:12Z",
       "createdAt": "2025-06-12T07:54:30Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v1.5.6",
-        "publishedAt": "2026-11-20T07:57:41Z"
+        "tag": "v1.5.7",
+        "publishedAt": "2026-11-26T04:11:49Z"
       },
       "description": "A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs."
     },
     "vllm-project/afd-plugin": {
       "nameWithOwner": "vllm-project/afd-plugin",
-      "stars": 254,
-      "pushedAt": "2026-11-23T15:06:29Z",
+      "stars": 256,
+      "pushedAt": "2026-11-30T15:52:46Z",
       "createdAt": "2026-05-14T06:44:20Z",
       "archived": false,
       "isFork": false,
@@ -3782,8 +3782,8 @@
     },
     "vllm-project/aibrix": {
       "nameWithOwner": "vllm-project/aibrix",
-      "stars": 5201,
-      "pushedAt": "2026-11-23T11:26:03Z",
+      "stars": 5220,
+      "pushedAt": "2026-11-30T02:07:19Z",
       "createdAt": "2024-06-10T23:06:10Z",
       "archived": false,
       "isFork": false,
@@ -3796,8 +3796,8 @@
     },
     "vllm-project/guidellm": {
       "nameWithOwner": "vllm-project/guidellm",
-      "stars": 1804,
-      "pushedAt": "2026-11-23T06:07:59Z",
+      "stars": 1816,
+      "pushedAt": "2026-11-30T16:22:51Z",
       "createdAt": "2024-05-29T21:54:22Z",
       "archived": false,
       "isFork": false,
@@ -3810,8 +3810,8 @@
     },
     "vllm-project/llm-compressor": {
       "nameWithOwner": "vllm-project/llm-compressor",
-      "stars": 3986,
-      "pushedAt": "2026-11-21T04:33:17Z",
+      "stars": 4001,
+      "pushedAt": "2026-11-30T05:48:20Z",
       "createdAt": "2024-06-20T20:13:34Z",
       "archived": false,
       "isFork": false,
@@ -3824,7 +3824,7 @@
     },
     "vllm-project/production-stack": {
       "nameWithOwner": "vllm-project/production-stack",
-      "stars": 2730,
+      "stars": 2747,
       "pushedAt": "2026-11-07T01:46:35Z",
       "createdAt": "2025-01-21T23:09:11Z",
       "archived": false,
@@ -3838,22 +3838,22 @@
     },
     "vllm-project/router": {
       "nameWithOwner": "vllm-project/router",
-      "stars": 530,
-      "pushedAt": "2026-11-23T11:35:01Z",
+      "stars": 542,
+      "pushedAt": "2026-11-30T11:41:18Z",
       "createdAt": "2025-07-29T20:44:59Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.1.17",
-        "publishedAt": "2026-11-04T02:25:30Z"
+        "tag": "v0.1.18",
+        "publishedAt": "2026-11-30T10:32:09Z"
       },
       "description": "A high-performance and light-weight router for vLLM large scale deployment"
     },
     "vllm-project/semantic-router": {
       "nameWithOwner": "vllm-project/semantic-router",
-      "stars": 6520,
-      "pushedAt": "2026-11-23T15:54:23Z",
+      "stars": 6591,
+      "pushedAt": "2026-11-30T16:41:03Z",
       "createdAt": "2025-08-26T21:49:50Z",
       "archived": false,
       "isFork": false,
@@ -3866,8 +3866,8 @@
     },
     "vllm-project/speculators": {
       "nameWithOwner": "vllm-project/speculators",
-      "stars": 976,
-      "pushedAt": "2026-11-23T15:47:03Z",
+      "stars": 982,
+      "pushedAt": "2026-11-30T11:09:28Z",
       "createdAt": "2025-04-08T20:53:33Z",
       "archived": false,
       "isFork": false,
@@ -3880,22 +3880,22 @@
     },
     "vllm-project/tpu-inference": {
       "nameWithOwner": "vllm-project/tpu-inference",
-      "stars": 481,
-      "pushedAt": "2026-11-23T11:34:54Z",
+      "stars": 483,
+      "pushedAt": "2026-11-30T11:45:54Z",
       "createdAt": "2025-05-06T00:10:06Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.33.0",
-        "publishedAt": "2026-11-11T00:04:49Z"
+        "tag": "v0.34.0",
+        "publishedAt": "2026-11-24T17:51:01Z"
       },
       "description": "Moving to vllm-project/vllm-jax. TPU inference for vLLM, with unified JAX and PyTorch support."
     },
     "vllm-project/vllm": {
       "nameWithOwner": "vllm-project/vllm",
-      "stars": 97405,
-      "pushedAt": "2026-11-23T15:48:50Z",
+      "stars": 97909,
+      "pushedAt": "2026-11-30T16:28:07Z",
       "createdAt": "2023-02-09T11:23:20Z",
       "archived": false,
       "isFork": false,
@@ -3908,8 +3908,8 @@
     },
     "vllm-project/vllm-ascend": {
       "nameWithOwner": "vllm-project/vllm-ascend",
-      "stars": 3134,
-      "pushedAt": "2026-11-23T14:44:16Z",
+      "stars": 3176,
+      "pushedAt": "2026-11-30T16:28:29Z",
       "createdAt": "2025-01-29T10:44:12Z",
       "archived": false,
       "isFork": false,
@@ -3922,8 +3922,8 @@
     },
     "vllm-project/vllm-gaudi": {
       "nameWithOwner": "vllm-project/vllm-gaudi",
-      "stars": 68,
-      "pushedAt": "2026-11-23T13:17:58Z",
+      "stars": 71,
+      "pushedAt": "2026-11-30T16:41:12Z",
       "createdAt": "2025-06-25T16:01:09Z",
       "archived": false,
       "isFork": false,
@@ -3936,22 +3936,22 @@
     },
     "vllm-project/vllm-metal": {
       "nameWithOwner": "vllm-project/vllm-metal",
-      "stars": 2015,
-      "pushedAt": "2026-11-23T11:18:43Z",
+      "stars": 2030,
+      "pushedAt": "2026-11-30T15:41:19Z",
       "createdAt": "2025-12-12T20:37:25Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v0.33.0",
-        "publishedAt": "2026-11-04T09:20:18Z"
+        "tag": "v0.34.0",
+        "publishedAt": "2026-11-25T01:46:18Z"
       },
       "description": "Community maintained hardware plugin for vLLM on Apple Silicon"
     },
     "vllm-project/vllm-omni": {
       "nameWithOwner": "vllm-project/vllm-omni",
-      "stars": 7920,
-      "pushedAt": "2026-11-23T15:14:20Z",
+      "stars": 8032,
+      "pushedAt": "2026-11-30T16:49:01Z",
       "createdAt": "2025-09-11T00:34:43Z",
       "archived": false,
       "isFork": false,
@@ -3964,8 +3964,8 @@
     },
     "volcano-sh/kthena": {
       "nameWithOwner": "volcano-sh/kthena",
-      "stars": 511,
-      "pushedAt": "2026-11-23T12:26:22Z",
+      "stars": 514,
+      "pushedAt": "2026-11-30T11:59:27Z",
       "createdAt": "2025-05-08T08:14:48Z",
       "archived": false,
       "isFork": false,
@@ -3978,7 +3978,7 @@
     },
     "webmachinelearning/webnn": {
       "nameWithOwner": "webmachinelearning/webnn",
-      "stars": 573,
+      "stars": 574,
       "pushedAt": "2026-11-20T23:22:21Z",
       "createdAt": "2018-10-31T18:47:41Z",
       "archived": false,
@@ -3989,8 +3989,8 @@
     },
     "xdit-project/xdit": {
       "nameWithOwner": "xdit-project/xDiT",
-      "stars": 2757,
-      "pushedAt": "2026-11-23T15:24:57Z",
+      "stars": 2760,
+      "pushedAt": "2026-11-30T15:11:11Z",
       "createdAt": "2024-03-19T06:19:55Z",
       "archived": false,
       "isFork": false,
@@ -4003,8 +4003,8 @@
     },
     "xllm-ai/xllm": {
       "nameWithOwner": "xLLM-AI/xllm",
-      "stars": 1630,
-      "pushedAt": "2026-11-23T14:00:48Z",
+      "stars": 1636,
+      "pushedAt": "2026-11-30T15:19:19Z",
       "createdAt": "2025-08-12T13:16:07Z",
       "archived": false,
       "isFork": false,
@@ -4031,22 +4031,22 @@
     },
     "xorbitsai/inference": {
       "nameWithOwner": "xorbitsai/inference",
-      "stars": 9668,
-      "pushedAt": "2026-11-23T15:47:52Z",
+      "stars": 9686,
+      "pushedAt": "2026-11-30T11:00:49Z",
       "createdAt": "2023-06-14T07:05:04Z",
       "archived": false,
       "isFork": false,
       "license": "Apache-2.0",
       "latestRelease": {
-        "tag": "v4.2.0",
-        "publishedAt": "2026-11-07T13:07:47Z"
+        "tag": "v4.3.0",
+        "publishedAt": "2026-11-26T08:29:12Z"
       },
       "description": "Open-source inference platform for language, vision, embedding, reranking, image, audio, and video models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs."
     },
     "zml/zml": {
       "nameWithOwner": "zml/zml",
-      "stars": 4324,
-      "pushedAt": "2026-11-23T14:43:42Z",
+      "stars": 4359,
+      "pushedAt": "2026-11-30T16:39:39Z",
       "createdAt": "2024-09-17T09:13:32Z",
       "archived": false,
       "isFork": false,
@@ -4059,8 +4059,8 @@
     },
     "ztxz16/fastllm": {
       "nameWithOwner": "ztxz16/fastllm",
-      "stars": 5134,
-      "pushedAt": "2026-11-23T15:53:32Z",
+      "stars": 5135,
+      "pushedAt": "2026-11-30T06:59:42Z",
       "createdAt": "2023-05-13T08:32:51Z",
       "archived": false,
       "isFork": false,
