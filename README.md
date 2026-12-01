@@ -4,7 +4,7 @@
 
 A curated, continuously verified map of inference engineering: the tools, techniques, hardware, and knowledge for serving AI models fast, cheaply, and reliably, from GPU kernels to global fleets.
 
-[![Entries](https://img.shields.io/badge/entries-659-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
+[![Entries](https://img.shields.io/badge/entries-691-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
 
 **[Website](https://0xmsu.github.io/awesome-inference-engineering/)** · **[Catalog](https://0xmsu.github.io/awesome-inference-engineering/catalog/)** · **[Contributing](CONTRIBUTING.md)** · **[JSON](https://0xmsu.github.io/awesome-inference-engineering/api/entries.json)**
 
@@ -13,7 +13,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
 ## Contents
 
 - [Start Here](#start-here) <sub>10</sub>
-- [Inference Engines](#inference-engines) <sub>46</sub>
+- [Inference Engines](#inference-engines) <sub>45</sub>
   - [Datacenter Engines](#datacenter-engines)
   - [Local & Desktop Runtimes](#local--desktop-runtimes)
   - [Hybrid CPU–GPU & Offloading](#hybrid-cpugpu--offloading)
@@ -49,7 +49,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [Parallelism & MoE Serving](#parallelism--moe-serving)
   - [Long-Context Inference](#long-context-inference)
   - [Multi-LoRA & Multi-Tenant Serving](#multi-lora--multi-tenant-serving)
-- [Kernels & GPU Programming](#kernels--gpu-programming) <sub>49</sub>
+- [Kernels & GPU Programming](#kernels--gpu-programming) <sub>67</sub>
   - [Kernel Libraries](#kernel-libraries)
   - [Kernel Languages & DSLs](#kernel-languages--dsls)
   - [Megakernels & Superoptimizers](#megakernels--superoptimizers)
@@ -59,7 +59,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [PyTorch Compilation Stack](#pytorch-compilation-stack)
   - [Vendor Runtimes](#vendor-runtimes)
   - [Open Compiler Stacks](#open-compiler-stacks)
-- [Hardware & Accelerators](#hardware--accelerators) <sub>45</sub>
+- [Hardware & Accelerators](#hardware--accelerators) <sub>58</sub>
   - [NVIDIA](#nvidia)
   - [AMD](#amd)
   - [Google TPU](#google-tpu)
@@ -107,7 +107,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
 - [Case Studies & Engineering Blogs](#case-studies--engineering-blogs) <sub>25</sub>
   - [Production Case Studies](#production-case-studies)
   - [Engineering Blogs](#engineering-blogs)
-- [Learning Resources](#learning-resources) <sub>68</sub>
+- [Learning Resources](#learning-resources) <sub>70</sub>
   - [Books](#books)
   - [Courses](#courses)
   - [Learning Paths](#learning-paths)
@@ -198,7 +198,6 @@ Small, readable implementations for learning how production engines work.
 - **[Mini-SGLang](https://github.com/sgl-project/mini-sglang)** — Compact, type-annotated rewrite of SGLang in about 5,000 lines of Python, with radix cache, chunked prefill, and overlap scheduling. <sub>MIT · ★ 5.7k · updated 2026-05</sub>
 - **[tiny-vllm](https://github.com/jmaczan/tiny-vllm)** — Course plus C++/CUDA codebase that builds a small vLLM-style server step by step, from safetensors loading to paged attention. <sub>Apache-2.0 · ★ 1.2k · updated 2026-11</sub>
 - **[tiny-llm](https://github.com/skyzh/tiny-llm)** 🎓 — Course that builds a Qwen serving stack on MLX from array ops up, adding KV cache, batching, and hand-written Metal kernels. <sub>Apache-2.0 · ★ 5.8k · updated 2026-11</sub>
-- **[gpt-fast](https://github.com/meta-pytorch/gpt-fast)** ⚠️ — Under 1,000 lines of PyTorch showing how torch.compile, int8/int4 weight quantization, and speculative decoding speed up generation. <sub>BSD-3-Clause · ★ 6.3k · updated 2025-08</sub>
 
 ## Distributed Serving & Orchestration
 
@@ -499,7 +498,18 @@ The GPU code underneath the engines.
 - **[Kernels (Hugging Face)](https://github.com/huggingface/kernels)** — Loader and build tooling that fetches precompiled, version-pinned compute kernels from the Hugging Face Hub at runtime. <sub>Apache-2.0 · ★ 796 · updated 2026-11</sub>
 - **[TileKernels](https://github.com/deepseek-ai/TileKernels)** — DeepSeek's TileLang kernels for MoE routing, FP8 and FP4 quantization, Engram gating, and hyper-connections on NVIDIA GPUs and Ascend NPUs. <sub>MIT · ★ 2.1k · updated 2026-11</sub>
 - **[DeepSelect](https://github.com/deepseek-ai/DeepSelect)** — Top-k selection kernels for the lightning indexer in DeepSeek Sparse Attention and for token samplers, on CUDA and Ascend. <sub>MIT · ★ 559 · updated 2026-11</sub>
+
+<details>
+<summary>Show 6 more</summary>
+
 - **[Marlin](https://github.com/IST-DASLab/marlin)** ⚠️ — Reference FP16xINT4 mixed-precision GEMM kernel for small-batch decoding; maintained Marlin variants now ship inside vLLM. <sub>Apache-2.0 · ★ 1.2k · updated 2024-09</sub>
+- **[cuDNN Frontend](https://github.com/NVIDIA/cudnn-frontend)** — NVIDIA's open-source C++ and Python entry point to the cuDNN graph API, with attention and MoE grouped-GEMM kernels for Hopper and Blackwell.
+- **[GemLite](https://github.com/dropbox/gemlite)** — Triton kernels for low-bit matrix multiplication, with variants tuned for different matrix shapes; built by Mobius Labs, now hosted by Dropbox.
+- **[oneDNN](https://github.com/uxlfoundation/oneDNN)** — Cross-platform library of optimized deep learning primitives such as matmul, convolution, and attention for x64 and AArch64 CPUs and for GPUs.
+- **[XNNPACK](https://github.com/google/XNNPACK)** — Low-level neural network operators for ARM, x86, WebAssembly, and RISC-V that TensorFlow Lite, ExecuTorch, and ONNX Runtime build on.
+- **[KleidiAI](https://github.com/ARM-software/kleidiai)** — Arm's micro-kernels for AI workloads on Arm CPUs, shipped as standalone C files that framework developers can pull in individually. <sub>Apache-2.0</sub>
+
+</details>
 
 ### Kernel Languages & DSLs
 
@@ -516,6 +526,10 @@ The GPU code underneath the engines.
 - **[Pallas](https://docs.jax.dev/en/latest/pallas/index.html)** — JAX extension for writing custom kernels that lower through Mosaic on TPUs and through Triton or Mosaic GPU on NVIDIA GPUs. <sub>Apache-2.0 · ★ 37k · updated 2026-11</sub>
 - **[NKI (Neuron Kernel Interface)](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/nki/get-started/nki-language-guide.html)** — Tile-level Python kernel language for AWS Trainium and Inferentia NeuronCores with explicit control over on-chip memory and engines.
 - **[Mojo GPU Programming](https://max.modular.com/gpu/fundamentals/)** — Guide to writing GPU kernels in Mojo, a Python-syntax systems language that targets NVIDIA, AMD, and Apple GPUs from one codebase. <sub>★ 30k · updated 2026-11</sub>
+- **[CUDA Python](https://github.com/NVIDIA/cuda-python)** — NVIDIA's Python packages for CUDA, spanning low-level bindings, cuda.core runtime access, and Numba-based JIT compilation of SIMT kernels.
+- **[Triton-Ascend](https://github.com/triton-lang/triton-ascend)** — Triton language and compiler port for Huawei Ascend NPUs, with key Triton operators from vLLM and SGLang adapted to it.
+- **[Cerebras SDK Examples](https://github.com/Cerebras/sdk-examples)** — Self-contained CSL example programs that compile with the Cerebras SDK and run on its fabric simulator or on wafer-scale hardware.
+- **[Furiosa Optimizer](https://github.com/furiosa-ai/furiosa-opt)** — Rust compiler and standard library for programming FuriosaAI NPUs.
 
 ### Megakernels & Superoptimizers
 
@@ -545,6 +559,15 @@ The GPU code underneath the engines.
 - **[SOL-ExecBench](https://github.com/NVIDIA/SOL-ExecBench)** — Scores AI-written kernels in several DSLs against an analytical B200 speed-of-light bound, with correctness and reward-hack checks. <sub>Apache-2.0 · ★ 347 · updated 2026-07</sub>
 - **[KernelGuard](https://icml.cc/virtual/2026/67922)** 📄 — Integrity layer of static rules, physics-floor timing checks, and an LLM judge that catches reward-hacked submissions in kernel competitions. <sub>ICML 2026</sub>
 - **[TritonBench](https://github.com/meta-pytorch/tritonbench)** — Operator benchmark suite that times Triton kernels against PyTorch eager, vendor libraries, and other baselines on standard inputs. <sub>BSD-3-Clause · ★ 378 · updated 2026-11</sub>
+- **[KernelAgent](https://github.com/meta-pytorch/KernelAgent)** — Meta's multi-agent pipeline that turns PyTorch programs into verified Triton kernels, then iteratively optimizes them with hardware feedback.
+- **[AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization](https://proceedings.mlsys.org/paper_files/paper/2026/hash/0f8426558905746fc38da5e335700aec-Abstract-Conference.html)** 📄 — Agent that optimizes AWS Trainium NKI kernels using beam search plus a memory of past slow-to-fast rewrites, evaluated on the NKIBench suite. <sub>MLSys 2026 · [code](https://github.com/zhang677/AccelOpt)</sub>
+- **[Kevin: Multi-Turn RL for Generating CUDA Kernels](https://arxiv.org/abs/2507.11948)** 📄 — Trains a model with multi-turn reinforcement learning to write CUDA kernels, tackling long trajectories and reward attribution across turns. <sub>arXiv 2025</sub>
+- **[CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation](https://arxiv.org/abs/2602.24286)** 📄 — Agentic reinforcement learning system that trains a model's own CUDA optimization ability instead of relying on training-free refinement loops. <sub>arXiv 2026</sub>
+- **[Towards Automated Kernel Generation in the Era of LLMs](https://arxiv.org/abs/2601.15727)** 📄 — Survey of how LLMs and LLM-based agents are being used to generate and optimize GPU kernels. <sub>IJCAI 2026</sub>
+- **[ComputeEval](https://github.com/NVIDIA/compute-eval)** — NVIDIA benchmark of handcrafted CUDA programming challenges that scores LLM-generated code on correctness and, optionally, GPU execution time.
+- **[FastKernels: Benchmarking GPU Kernel Generation in Production](https://arxiv.org/abs/2605.23215)** 📄 — Benchmark of 384 kernel tasks drawn from 47 architectures, scored against the kernels production frameworks ship rather than weak baselines. <sub>arXiv 2026</sub>
+- **[CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?](https://arxiv.org/abs/2608.04450)** 📄 — Benchmark of over 100 expert-curated GPU communication tasks, from point-to-point and collectives to expert-parallel and fused compute-communication. <sub>arXiv 2026</sub>
+- **[GPU MODE KernelBot](https://github.com/gpu-mode/kernelbot)** — Backend of the GPU MODE kernel leaderboards, where kernel submissions from humans and AI are evaluated and ranked against each other.
 
 ## Compilers & Graph Runtimes
 
@@ -621,9 +644,24 @@ Architecture guides, whitepapers, and software stacks for the chips that run inf
 
 - **[TT-Metalium](https://github.com/tenstorrent/tt-metal)** ⭐ — Tenstorrent's low-level kernel programming model and TT-NN operator library for its Wormhole and Blackhole accelerators. <sub>Apache-2.0 · ★ 154 · updated 2026-11</sub>
 - **[Think Fast: A Tensor Streaming Processor (TSP) for Accelerating Deep Learning Workloads](https://doi.org/10.1109/ISCA45697.2020.00023)** 📄 — Groq's ISCA 2020 paper on the deterministic, compiler-scheduled Tensor Streaming Processor behind its LPU accelerators. <sub>ISCA 2020</sub>
+- **[A Software-defined Tensor Streaming Multiprocessor for Large-scale Machine Learning](https://doi.org/10.1145/3470496.3527405)** 📄 — Groq's follow-up on scaling Tensor Streaming Processors into large systems, covering packaging, routing, and a software-defined Dragonfly topology. <sub>ISCA 2022</sub>
 - **[Cerebras SDK](https://sdk.cerebras.ai/)** — Documentation for writing custom CSL kernels on the Cerebras Wafer-Scale Engine, with the host runtime and hardware model.
+- **[Cerebras Architecture Deep Dive: First Look Inside the Hardware/Software Co-Design for Deep Learning](https://doi.org/10.1109/MM.2023.3256384)** 📄 — IEEE Micro article by Cerebras on the hardware and software co-design of its wafer-scale engine for deep learning. <sub>IEEE Micro 2023</sub>
+- **[WaferLLM: Large Language Model Inference at Wafer Scale](https://arxiv.org/abs/2502.04563)** 📄 — LLM inference system designed for wafer-scale accelerators, guided by a PLMR model of their mesh cores and distributed on-chip memory. <sub>arXiv 2025</sub>
 - **[SambaNova SN50 RDU](https://sambanova.ai/hubfs/SambaNova%20SN50%20RDU.pdf)** — SambaNova's datasheet for the pre-shipping SN50 Reconfigurable Dataflow Unit, built for the memory-bound decode phase of inference.
+- **[SambaNova SN40L: Scaling the AI Memory Wall with Dataflow and Composition of Experts](https://arxiv.org/abs/2405.07518)** 📄 — MICRO 2024 paper on the SN40L reconfigurable dataflow unit, designed around the memory wall of serving compositions of expert models. <sub>MICRO 2024</sub>
 - **[d-Matrix DMX Compressor](https://github.com/d-matrix-ai/dmx-compressor)** — PyTorch toolkit for quantization, sparsity, and operator approximation that targets deployment on d-Matrix Corsair hardware. <sub>Apache-2.0 · ★ 21 · updated 2026-09</sub>
+- **[TT-Forge](https://github.com/tenstorrent/tt-forge)** — Tenstorrent's open-source MLIR-based compiler stack on top of TT-Metalium, with PyTorch, JAX, and ONNX frontends and a kernel DSL.
+- **[TT-Inference-Server](https://github.com/tenstorrent/tt-inference-server)** — Deployment tooling for serving LLM, vision-language, image, video, and audio models on Tenstorrent hardware.
+- **[TCP: A Tensor Contraction Processor for AI Workloads](https://doi.org/10.1109/ISCA59077.2024.00069)** 📄 — FuriosaAI's ISCA 2024 paper on the Tensor Contraction Processor architecture behind its RNGD inference chip. <sub>ISCA 2024</sub>
+- **[FuriosaAI Developer Center](https://developer.furiosa.ai/latest/en/)** — Developer documentation for FuriosaAI's SDK and its RNGD inference accelerator.
+- **[RBLN SDK User Guide](https://docs.rbln.ai/)** — User guide for the Rebellions SDK, covering the RBLN compiler, Python and C++ runtimes, and Optimum integration for its NPUs.
+- **[vLLM RBLN Plugin](https://github.com/RBLN-SW/vllm-rbln)** — Hardware plugin that runs vLLM on Rebellions ATOM and REBEL NPUs through vLLM's plugin system.
+
+<details>
+<summary>Show 10 more</summary>
+
+- **[The Path to Ubiquitous AI (Taalas HC1)](https://taalas.com/the-path-to-ubiquitous-ai/)** — Taalas's announcement of HC1, an ASIC with a Llama 3.1 8B model hard-wired into the silicon, and its case for model-specific chips.
 - **[Qualcomm Cloud AI SDK](https://github.com/qualcomm/cloud-ai-sdk)** — Qualcomm's compiler, runtime, and model recipes for deploying vision and generative AI models on Cloud AI 100 accelerators. <sub>BSD-3-Clause-Clear · ★ 87 · updated 2026-11</sub>
 - **[vLLM QAIC Plugin](https://github.com/qualcomm/vllm-qaic)** — Hardware plugin that serves inference through the Qualcomm Cloud AI Compiler on Cloud AI 100 and 100 Ultra accelerators. <sub>Apache-2.0 · ★ 16 · updated 2026-11</sub>
 - **[CANN (Compute Architecture for Neural Networks)](https://www.hiascend.com/document/detail/en/CANNCommunityEdition/900/index/index.html)** — Huawei's heterogeneous computing software stack for Ascend NPUs, covering operator libraries, the graph engine, and Ascend C.
@@ -633,6 +671,8 @@ Architecture guides, whitepapers, and software stacks for the chips that run inf
 - **[Intel GPU D-Series (Crescent Island)](https://www.intel.com/content/www/us/en/products/details/discrete-gpus/data-center-gpu/d-series.html)** — Intel's pre-release product page for the Crescent Island inference GPU, built on Xe3P with up to 480GB of LPDDR5X and no HBM.
 - **[Maia 200](https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/)** — Microsoft's announcement of the Maia 200 inference accelerator, covering its HBM3e memory, FP4/FP8 tensor cores, and scale-up network.
 - **[Meta MTIA](https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/)** — Meta's roadmap post on its MTIA chip family, covering the MTIA 300 through 500 generations and their PyTorch-based software stack.
+
+</details>
 
 ### Interconnects & Networking
 
@@ -647,6 +687,8 @@ Architecture guides, whitepapers, and software stacks for the chips that run inf
 - **[Chips and Cheese](https://chipsandcheese.com/)** — Independent site publishing microarchitecture deep dives and microbenchmarks of GPUs, CPUs, and AI accelerators.
 - **[Epoch AI Machine Learning Hardware Database](https://epoch.ai/data/machine-learning-hardware)** — Dataset of specifications, release dates, and prices for GPUs and TPUs used in notable AI models, downloadable as CSV.
 - **[TechPowerUp GPU Database](https://www.techpowerup.com/gpu-specs/)** — Searchable database of GPU specifications, including datacenter accelerators, compiled from vendor datasheets.
+- **[AI Accelerators for Large Language Model Inference: Architecture Analysis and Scaling Strategies](https://arxiv.org/abs/2506.00008)** 📄 — Workload-centric comparison of commercial LLM inference accelerators across GPUs, hybrid packages, and wafer-scale engines, with scaling strategies. <sub>arXiv 2025</sub>
+- **[AI Hardware Accelerators for Large Language Models: Architectures and the Memory Wall](https://arxiv.org/abs/2608.28048)** 📄 — Survey of LLM accelerators from GPUs and ASICs to processing-in-memory, neuromorphic, and photonic designs, framed around the memory wall. <sub>arXiv 2026</sub>
 
 ## Benchmarking & Capacity Planning
 
@@ -1049,6 +1091,8 @@ Books, courses, learning paths, and long-form writing for going deeper.
 - **[ML Systems Onboarding Reading List](https://github.com/gpu-mode/awesomeMLSys)** — Annotated reading list from GPU MODE that says where to start on attention, serving optimizations, quantization, long context, and parallelism. <sub>★ 1.2k · updated 2026-02</sub>
 - **[Triton Puzzles](https://github.com/gpu-mode/Triton-Puzzles)** 🎓 — Notebook puzzles that teach Triton from first principles, building from vector ops up to matmul and FlashAttention with a visual debugger. <sub>Apache-2.0 · ★ 2.7k · updated 2026-04</sub>
 - **[Mojo GPU Puzzles](https://puzzles.modular.com/)** 🎓 — Progressive puzzles that teach GPU programming in Mojo, from threads and shared memory to warp-level code, tensor cores, and profiling. <sub>Apache-2.0 WITH LLVM-exception · ★ 448 · updated 2026-11</sub>
+- **[GPU Puzzles](https://github.com/srush/GPU-Puzzles)** 🎓 — Notebook of interactive exercises by Sasha Rush that teach beginner GPU programming by writing CUDA kernels in Python with Numba.
+- **[LeetGPU](https://leetgpu.com)** — Online platform with GPU programming challenges for practicing kernel writing in the browser.
 - **[NVIDIA Accelerated Computing Hub](https://github.com/NVIDIA/accelerated-computing-hub)** 🎓 — Open notebooks and syllabi from NVIDIA for CUDA C++, CUDA Python, and CUDA Tile, runnable on cloud GPUs or Colab. <sub>Apache-2.0 AND CC-BY-NC-SA-4.0 · ★ 2.3k · updated 2026-11</sub>
 
 ### Deep Dives & Essays

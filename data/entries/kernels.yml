@@ -156,6 +156,52 @@
   status: maintenance
   added: 2026-10-27
 
+- id: cudnn-frontend
+  name: cuDNN Frontend
+  url: https://github.com/NVIDIA/cudnn-frontend
+  description: NVIDIA's open-source C++ and Python entry point to the cuDNN graph API, with attention and MoE grouped-GEMM kernels for Hopper and Blackwell.
+  section: kernels/libraries
+  type: library
+  tags: [nvidia, cuda, cpp, python]
+  added: 2026-12-01
+
+- id: gemlite
+  name: GemLite
+  url: https://github.com/dropbox/gemlite
+  description: Triton kernels for low-bit matrix multiplication, with variants tuned for different matrix shapes; built by Mobius Labs, now hosted by Dropbox.
+  section: kernels/libraries
+  type: library
+  tags: [llm, nvidia, python]
+  added: 2026-12-01
+
+- id: onednn
+  name: oneDNN
+  url: https://github.com/uxlfoundation/oneDNN
+  description: Cross-platform library of optimized deep learning primitives such as matmul, convolution, and attention for x64 and AArch64 CPUs and for GPUs.
+  section: kernels/libraries
+  type: library
+  tags: [intel, cpu, cpp]
+  added: 2026-12-01
+
+- id: xnnpack
+  name: XNNPACK
+  url: https://github.com/google/XNNPACK
+  description: Low-level neural network operators for ARM, x86, WebAssembly, and RISC-V that TensorFlow Lite, ExecuTorch, and ONNX Runtime build on.
+  section: kernels/libraries
+  type: library
+  tags: [cpu, cpp]
+  added: 2026-12-01
+
+- id: kleidiai
+  name: KleidiAI
+  url: https://github.com/ARM-software/kleidiai
+  description: Arm's micro-kernels for AI workloads on Arm CPUs, shipped as standalone C files that framework developers can pull in individually.
+  section: kernels/libraries
+  type: library
+  tags: [cpu, cpp]
+  license: Apache-2.0
+  added: 2026-12-01
+
 # kernels/languages
 
 - id: triton
@@ -291,6 +337,42 @@
   tags: [nvidia, amd, apple, mojo]
   repo: modular/modular
   added: 2026-10-27
+
+- id: cuda-python
+  name: CUDA Python
+  url: https://github.com/NVIDIA/cuda-python
+  description: NVIDIA's Python packages for CUDA, spanning low-level bindings, cuda.core runtime access, and Numba-based JIT compilation of SIMT kernels.
+  section: kernels/languages
+  type: tool
+  tags: [nvidia, cuda, python]
+  added: 2026-12-01
+
+- id: triton-ascend
+  name: Triton-Ascend
+  url: https://github.com/triton-lang/triton-ascend
+  description: Triton language and compiler port for Huawei Ascend NPUs, with key Triton operators from vLLM and SGLang adapted to it.
+  section: kernels/languages
+  type: tool
+  tags: [ascend, npu, python]
+  added: 2026-12-01
+
+- id: cerebras-sdk-examples
+  name: Cerebras SDK Examples
+  url: https://github.com/Cerebras/sdk-examples
+  description: Self-contained CSL example programs that compile with the Cerebras SDK and run on its fabric simulator or on wafer-scale hardware.
+  section: kernels/languages
+  type: tool
+  tags: [other-asic]
+  added: 2026-12-01
+
+- id: furiosa-opt
+  name: Furiosa Optimizer
+  url: https://github.com/furiosa-ai/furiosa-opt
+  description: Rust compiler and standard library for programming FuriosaAI NPUs.
+  section: kernels/languages
+  type: tool
+  tags: [other-asic, npu, rust]
+  added: 2026-12-01
 
 # kernels/megakernels
 
@@ -495,3 +577,87 @@
   type: benchmark
   tags: [nvidia, amd, python]
   added: 2026-10-27
+
+- id: kernelagent
+  name: KernelAgent
+  url: https://github.com/meta-pytorch/KernelAgent
+  description: Meta's multi-agent pipeline that turns PyTorch programs into verified Triton kernels, then iteratively optimizes them with hardware feedback.
+  section: kernels/ai-generated
+  type: tool
+  tags: [nvidia, python]
+  added: 2026-12-01
+
+- id: accelopt
+  name: "AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization"
+  url: https://proceedings.mlsys.org/paper_files/paper/2026/hash/0f8426558905746fc38da5e335700aec-Abstract-Conference.html
+  description: Agent that optimizes AWS Trainium NKI kernels using beam search plus a memory of past slow-to-fast rewrites, evaluated on the NKIBench suite.
+  section: kernels/ai-generated
+  type: paper
+  tags: [trainium]
+  paper: { venue: MLSys, year: 2026, code: https://github.com/zhang677/AccelOpt }
+  added: 2026-12-01
+
+- id: kevin-cuda-rl
+  name: "Kevin: Multi-Turn RL for Generating CUDA Kernels"
+  url: https://arxiv.org/abs/2507.11948
+  description: Trains a model with multi-turn reinforcement learning to write CUDA kernels, tackling long trajectories and reward attribution across turns.
+  section: kernels/ai-generated
+  type: paper
+  tags: [nvidia, cuda]
+  paper: { venue: arXiv, year: 2025 }
+  added: 2026-12-01
+
+- id: cuda-agent
+  name: "CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation"
+  url: https://arxiv.org/abs/2602.24286
+  description: Agentic reinforcement learning system that trains a model's own CUDA optimization ability instead of relying on training-free refinement loops.
+  section: kernels/ai-generated
+  type: paper
+  tags: [nvidia, cuda]
+  paper: { venue: arXiv, year: 2026 }
+  added: 2026-12-01
+
+- id: automated-kernel-generation-survey
+  name: Towards Automated Kernel Generation in the Era of LLMs
+  url: https://arxiv.org/abs/2601.15727
+  description: Survey of how LLMs and LLM-based agents are being used to generate and optimize GPU kernels.
+  section: kernels/ai-generated
+  type: paper
+  paper: { venue: IJCAI, year: 2026 }
+  added: 2026-12-01
+
+- id: compute-eval
+  name: ComputeEval
+  url: https://github.com/NVIDIA/compute-eval
+  description: NVIDIA benchmark of handcrafted CUDA programming challenges that scores LLM-generated code on correctness and, optionally, GPU execution time.
+  section: kernels/ai-generated
+  type: benchmark
+  tags: [nvidia, cuda]
+  added: 2026-12-01
+
+- id: fastkernels
+  name: "FastKernels: Benchmarking GPU Kernel Generation in Production"
+  url: https://arxiv.org/abs/2605.23215
+  description: Benchmark of 384 kernel tasks drawn from 47 architectures, scored against the kernels production frameworks ship rather than weak baselines.
+  section: kernels/ai-generated
+  type: paper
+  paper: { venue: arXiv, year: 2026 }
+  added: 2026-12-01
+
+- id: commbench
+  name: "CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?"
+  url: https://arxiv.org/abs/2608.04450
+  description: Benchmark of over 100 expert-curated GPU communication tasks, from point-to-point and collectives to expert-parallel and fused compute-communication.
+  section: kernels/ai-generated
+  type: paper
+  paper: { venue: arXiv, year: 2026 }
+  added: 2026-12-01
+
+- id: gpu-mode-kernelbot
+  name: GPU MODE KernelBot
+  url: https://github.com/gpu-mode/kernelbot
+  description: Backend of the GPU MODE kernel leaderboards, where kernel submissions from humans and AI are evaluated and ranked against each other.
+  section: kernels/ai-generated
+  type: tool
+  tags: [python]
+  added: 2026-12-01
