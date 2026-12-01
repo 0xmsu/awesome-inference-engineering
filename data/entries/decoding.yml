@@ -249,3 +249,14 @@
   type: benchmark
   tags: [llm]
   added: 2026-10-27
+
+- id: domino
+  name: "Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation"
+  url: https://proceedings.mlr.press/v235/beurer-kellner24a.html
+  description: Introduces DOMINO, a constrained decoding algorithm that aligns constraints with subword tokens and uses precomputation to avoid overhead.
+  section: decoding/structured-outputs
+  type: paper
+  tags: [llm]
+  paper: { venue: ICML, year: 2024, code: "https://github.com/eth-sri/domino" }
+  via: [wafer-ai]
+  added: 2026-12-01

@@ -79,6 +79,16 @@
   tags: [llm]
   added: 2026-10-27
 
+- id: clockwork
+  name: "Serving DNNs like Clockwork: Performance Predictability from the Bottom Up"
+  url: https://www.usenix.org/conference/osdi20/presentation/gujarati
+  description: Model serving system built on the observation that DNN inference times are predictable, using that to control tail latency across many models.
+  section: scheduling/batching
+  type: paper
+  paper: { venue: OSDI, year: 2020 }
+  via: [wafer-ai]
+  added: 2026-12-01
+
 # --- scheduling/disaggregation ---
 
 - id: distserve

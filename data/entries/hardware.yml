@@ -192,6 +192,38 @@
   maturity: experimental
   added: 2026-10-27
 
+- id: tpu-v1-paper
+  name: In-Datacenter Performance Analysis of a Tensor Processing Unit
+  url: https://research.google/pubs/in-datacenter-performance-analysis-of-a-tensor-processing-unit/
+  description: Google's paper on the first TPU, an inference ASIC built around an 8-bit matrix multiply unit and deployed in its datacenters since 2015.
+  section: hardware/tpu
+  type: paper
+  tags: [tpu]
+  paper: { venue: ISCA, year: 2017 }
+  via: [wafer-ai]
+  added: 2026-12-01
+
+- id: tpuv4i-ten-lessons
+  name: Ten Lessons From Three Generations Shaped Google's TPUv4i
+  url: https://doi.org/10.1109/ISCA52012.2021.00010
+  description: Industrial ISCA paper on the lessons from three TPU generations that shaped the design of the TPUv4i inference chip.
+  section: hardware/tpu
+  type: paper
+  tags: [tpu]
+  paper: { venue: ISCA, year: 2021 }
+  via: [wafer-ai]
+  added: 2026-12-01
+
+- id: tpu-codesign
+  name: TPU Model Design Considerations and Optimization Guide
+  url: https://github.com/AI-Hypercomputer/tpu-codesign
+  description: Google's guide to model architecture, MoE, low-precision, and parallelism choices that fit Cloud TPU hardware, centered on Ironwood.
+  section: hardware/tpu
+  type: docs
+  tags: [llm, moe, tpu]
+  via: [wafer-ai]
+  added: 2026-12-01
+
 # --- AWS Trainium & Inferentia ---
 
 - id: trainium-inferentia2-architecture
