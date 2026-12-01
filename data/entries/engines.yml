@@ -456,13 +456,3 @@
   type: course
   tags: [llm, apple, python]
   added: 2026-10-27
-
-- id: gpt-fast
-  name: gpt-fast
-  url: https://github.com/meta-pytorch/gpt-fast
-  description: Under 1,000 lines of PyTorch showing how torch.compile, int8/int4 weight quantization, and speculative decoding speed up generation.
-  section: engines/minimal
-  type: tool
-  tags: [llm, nvidia, python]
-  status: maintenance
-  added: 2026-10-27

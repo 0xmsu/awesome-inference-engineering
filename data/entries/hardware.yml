@@ -258,6 +258,16 @@
     year: 2020
   added: 2026-10-27
 
+- id: groq-tsp-multiprocessor
+  name: A Software-defined Tensor Streaming Multiprocessor for Large-scale Machine Learning
+  url: https://doi.org/10.1145/3470496.3527405
+  description: Groq's follow-up on scaling Tensor Streaming Processors into large systems, covering packaging, routing, and a software-defined Dragonfly topology.
+  section: hardware/other-accelerators
+  type: paper
+  tags: [other-asic]
+  paper: { venue: ISCA, year: 2022 }
+  added: 2026-12-01
+
 - id: cerebras-sdk
   name: Cerebras SDK
   url: https://sdk.cerebras.ai/
@@ -266,6 +276,26 @@
   type: docs
   tags: [other-asic, python]
   added: 2026-10-27
+
+- id: cerebras-architecture-deep-dive
+  name: "Cerebras Architecture Deep Dive: First Look Inside the Hardware/Software Co-Design for Deep Learning"
+  url: https://doi.org/10.1109/MM.2023.3256384
+  description: IEEE Micro article by Cerebras on the hardware and software co-design of its wafer-scale engine for deep learning.
+  section: hardware/other-accelerators
+  type: paper
+  tags: [other-asic]
+  paper: { venue: IEEE Micro, year: 2023 }
+  added: 2026-12-01
+
+- id: waferllm
+  name: "WaferLLM: Large Language Model Inference at Wafer Scale"
+  url: https://arxiv.org/abs/2502.04563
+  description: LLM inference system designed for wafer-scale accelerators, guided by a PLMR model of their mesh cores and distributed on-chip memory.
+  section: hardware/other-accelerators
+  type: paper
+  tags: [llm, other-asic]
+  paper: { venue: arXiv, year: 2025 }
+  added: 2026-12-01
 
 - id: sambanova-sn50
   name: SambaNova SN50 RDU
@@ -276,6 +306,16 @@
   tags: [other-asic]
   verified: 2026-10-27
   added: 2026-10-27
+
+- id: sambanova-sn40l
+  name: "SambaNova SN40L: Scaling the AI Memory Wall with Dataflow and Composition of Experts"
+  url: https://arxiv.org/abs/2405.07518
+  description: MICRO 2024 paper on the SN40L reconfigurable dataflow unit, designed around the memory wall of serving compositions of expert models.
+  section: hardware/other-accelerators
+  type: paper
+  tags: [llm, other-asic]
+  paper: { venue: MICRO, year: 2024 }
+  added: 2026-12-01
 
 - id: dmatrix-dmx-compressor
   name: d-Matrix DMX Compressor
@@ -295,6 +335,70 @@
   tags: [other-asic, python, cpp]
   featured: true
   added: 2026-10-27
+
+- id: tenstorrent-tt-forge
+  name: TT-Forge
+  url: https://github.com/tenstorrent/tt-forge
+  description: Tenstorrent's open-source MLIR-based compiler stack on top of TT-Metalium, with PyTorch, JAX, and ONNX frontends and a kernel DSL.
+  section: hardware/other-accelerators
+  type: tool
+  tags: [other-asic, python]
+  added: 2026-12-01
+
+- id: tenstorrent-tt-inference-server
+  name: TT-Inference-Server
+  url: https://github.com/tenstorrent/tt-inference-server
+  description: Deployment tooling for serving LLM, vision-language, image, video, and audio models on Tenstorrent hardware.
+  section: hardware/other-accelerators
+  type: tool
+  tags: [llm, other-asic, python]
+  added: 2026-12-01
+
+- id: furiosa-tcp-paper
+  name: "TCP: A Tensor Contraction Processor for AI Workloads"
+  url: https://doi.org/10.1109/ISCA59077.2024.00069
+  description: FuriosaAI's ISCA 2024 paper on the Tensor Contraction Processor architecture behind its RNGD inference chip.
+  section: hardware/other-accelerators
+  type: paper
+  tags: [other-asic]
+  paper: { venue: ISCA, year: 2024 }
+  added: 2026-12-01
+
+- id: furiosa-docs
+  name: FuriosaAI Developer Center
+  url: https://developer.furiosa.ai/latest/en/
+  description: Developer documentation for FuriosaAI's SDK and its RNGD inference accelerator.
+  section: hardware/other-accelerators
+  type: docs
+  tags: [other-asic]
+  added: 2026-12-01
+
+- id: rbln-sdk-docs
+  name: RBLN SDK User Guide
+  url: https://docs.rbln.ai/
+  description: User guide for the Rebellions SDK, covering the RBLN compiler, Python and C++ runtimes, and Optimum integration for its NPUs.
+  section: hardware/other-accelerators
+  type: docs
+  tags: [other-asic, npu]
+  added: 2026-12-01
+
+- id: vllm-rbln
+  name: vLLM RBLN Plugin
+  url: https://github.com/RBLN-SW/vllm-rbln
+  description: Hardware plugin that runs vLLM on Rebellions ATOM and REBEL NPUs through vLLM's plugin system.
+  section: hardware/other-accelerators
+  type: tool
+  tags: [llm, other-asic, npu, python]
+  added: 2026-12-01
+
+- id: taalas-hc1
+  name: The Path to Ubiquitous AI (Taalas HC1)
+  url: https://taalas.com/the-path-to-ubiquitous-ai/
+  description: Taalas's announcement of HC1, an ASIC with a Llama 3.1 8B model hard-wired into the silicon, and its case for model-specific chips.
+  section: hardware/other-accelerators
+  type: article
+  tags: [llm, other-asic]
+  added: 2026-12-01
 
 - id: qualcomm-cloud-ai-sdk
   name: Qualcomm Cloud AI SDK
@@ -454,3 +558,23 @@
   section: hardware/analysis
   type: tool
   added: 2026-10-27
+
+- id: llm-accelerators-architecture-analysis
+  name: "AI Accelerators for Large Language Model Inference: Architecture Analysis and Scaling Strategies"
+  url: https://arxiv.org/abs/2506.00008
+  description: Workload-centric comparison of commercial LLM inference accelerators across GPUs, hybrid packages, and wafer-scale engines, with scaling strategies.
+  section: hardware/analysis
+  type: paper
+  tags: [llm]
+  paper: { venue: arXiv, year: 2025 }
+  added: 2026-12-01
+
+- id: llm-accelerators-memory-wall-survey
+  name: "AI Hardware Accelerators for Large Language Models: Architectures and the Memory Wall"
+  url: https://arxiv.org/abs/2608.28048
+  description: Survey of LLM accelerators from GPUs and ASICs to processing-in-memory, neuromorphic, and photonic designs, framed around the memory wall.
+  section: hardware/analysis
+  type: paper
+  tags: [llm]
+  paper: { venue: arXiv, year: 2026 }
+  added: 2026-12-01
