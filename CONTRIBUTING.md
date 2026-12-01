@@ -14,7 +14,7 @@ pnpm check      # schema, style rules, lint, types, tests
 
 Valid section ids are listed in [`data/taxonomy.yml`](data/taxonomy.yml) (`<section>/<subsection>`), and tags in [`data/tags.yml`](data/tags.yml).
 
-Prefer not to touch YAML? [Open an issue](../../issues/new/choose) with the "Add a resource" form instead.
+Prefer not to touch YAML? [Open an issue](https://github.com/0xmsu/awesome-inference-engineering/issues/new/choose) with the "Add a resource" form instead.
 
 ## What belongs here
 

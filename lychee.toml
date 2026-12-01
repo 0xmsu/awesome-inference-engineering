@@ -13,4 +13,6 @@ exclude = [
   "^https://img\\.shields\\.io/",
   "^https://0xmsu\\.github\\.io/awesome-inference-engineering",
   "^https://(www\\.)?linkedin\\.com/",
+  # AMD serves these PDFs fine to browsers but resets the checker's HTTP/2 connection.
+  "^https://www\\.amd\\.com/content/dam/amd/.*\\.pdf$",
 ]
