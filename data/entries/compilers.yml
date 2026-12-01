@@ -84,21 +84,23 @@
 
 - id: onnxruntime
   name: ONNX Runtime
-  url: https://github.com/microsoft/onnxruntime
+  url: https://onnxruntime.ai/docs/
   description: Cross-platform runtime for ONNX graphs that applies graph optimizations and dispatches to execution providers like CUDA, TensorRT, and QNN.
   section: compilers/vendor-runtimes
   type: tool
   tags: [nvidia, amd, intel, qualcomm, cpu, npu, cpp, python]
   featured: true
+  repo: microsoft/onnxruntime
   added: 2026-10-27
 
 - id: onnxruntime-genai
   name: ONNX Runtime GenAI
-  url: https://github.com/microsoft/onnxruntime-genai
+  url: https://onnxruntime.ai/docs/genai/
   description: Generation loop on top of ONNX Runtime with KV cache handling, sampling, and a model builder that exports LLMs to optimized ONNX.
   section: compilers/vendor-runtimes
   type: library
   tags: [llm, npu, cpu, nvidia, local, cpp, python]
+  repo: microsoft/onnxruntime-genai
   added: 2026-10-27
 
 - id: openvino

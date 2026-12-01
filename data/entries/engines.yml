@@ -275,12 +275,13 @@
 
 - id: foundry-local
   name: Foundry Local
-  url: https://github.com/microsoft/foundry-local
+  url: https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local
   description: Microsoft's on-device runtime and SDKs that pick NPU, GPU, or CPU execution through ONNX Runtime for apps that embed local models.
   section: engines/local
   type: tool
   tags: [llm, speech, npu, cpu, nvidia, local, cpp]
   license: MIT AND LicenseRef-Proprietary
+  repo: microsoft/foundry-local
   added: 2026-10-27
 
 - id: lemonade
