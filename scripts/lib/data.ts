@@ -212,6 +212,9 @@ export function normalizeUrl(url: string): string {
     let host = u.hostname.toLowerCase().replace(/^www\./, "");
     let path = u.pathname.replace(/\/+$/, "");
     if (host === "github.com") path = path.toLowerCase();
+    // arXiv serves one paper at /abs, /html, and /pdf, with an optional version suffix.
+    const arxiv = host === "arxiv.org" ? /^\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$/.exec(path) : null;
+    if (arxiv) return `arxiv.org/abs/${arxiv[1]}`;
     return `${host}${path}${u.search}`;
   } catch {
     return url.trim().toLowerCase();

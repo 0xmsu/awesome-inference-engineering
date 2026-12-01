@@ -99,6 +99,16 @@
   pricing: freemium
   added: 2026-10-27
 
+- id: nextbit
+  name: Nextbit
+  url: https://www.nextbit256.com/en/docs/quickstart
+  description: Spain-based provider serving open models through OpenAI- and Anthropic-compatible APIs, per token or on dedicated endpoints, with an EU-restricted endpoint.
+  section: providers/model-apis
+  type: service
+  tags: [llm, serverless, datacenter]
+  pricing: commercial
+  added: 2026-12-01
+
 # Serverless GPU Platforms
 - id: modal
   name: Modal

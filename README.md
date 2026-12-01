@@ -4,7 +4,7 @@
 
 A curated, continuously verified map of inference engineering: the tools, techniques, hardware, and knowledge for serving AI models fast, cheaply, and reliably, from GPU kernels to global fleets.
 
-[![Entries](https://img.shields.io/badge/entries-697-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
+[![Entries](https://img.shields.io/badge/entries-699-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
 
 **[Website](https://0xmsu.github.io/awesome-inference-engineering/)** · **[Catalog](https://0xmsu.github.io/awesome-inference-engineering/catalog/)** · **[Contributing](CONTRIBUTING.md)** · **[JSON](https://0xmsu.github.io/awesome-inference-engineering/api/entries.json)**
 
@@ -97,7 +97,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [Robotics & Embodied AI](#robotics--embodied-ai)
   - [Diffusion Language Models](#diffusion-language-models)
   - [Classical ML & RecSys](#classical-ml--recsys)
-- [Providers & Clouds](#providers--clouds) <sub>40</sub>
+- [Providers & Clouds](#providers--clouds) <sub>41</sub>
   - [Model APIs & Serverless Inference](#model-apis--serverless-inference)
   - [Serverless GPU Platforms](#serverless-gpu-platforms)
   - [GPU Clouds](#gpu-clouds)
@@ -107,7 +107,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
 - [Case Studies & Engineering Blogs](#case-studies--engineering-blogs) <sub>28</sub>
   - [Production Case Studies](#production-case-studies)
   - [Engineering Blogs](#engineering-blogs)
-- [Learning Resources](#learning-resources) <sub>70</sub>
+- [Learning Resources](#learning-resources) <sub>71</sub>
   - [Books](#books)
   - [Courses](#courses)
   - [Learning Paths](#learning-paths)
@@ -980,6 +980,7 @@ Commercial places to run inference. Listed for completeness and marked 💲; no 
 - **[SambaNova Cloud](https://docs.sambanova.ai/docs/en/get-started/overview)** — API for open models on SambaNova hardware, with OpenAI- and Anthropic-compatible endpoints, function calling, prompt caching, and vision and audio models.
 - **[Nebius Token Factory](https://nebius.com/services/token-factory)** 💲 — Nebius inference service, formerly AI Studio, with serverless public endpoints, dedicated endpoints, custom model weights, and post-training.
 - **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)** — Serverless inference for open models on GPUs across Cloudflare's network, callable from Workers or the REST API, with batch requests and LoRA adapters.
+- **[Nextbit](https://www.nextbit256.com/en/docs/quickstart)** 💲 — Spain-based provider serving open models through OpenAI- and Anthropic-compatible APIs, per token or on dedicated endpoints, with an EU-restricted endpoint.
 
 ### Serverless GPU Platforms
 
@@ -1120,9 +1121,10 @@ Books, courses, learning paths, and long-form writing for going deeper.
 - **[Flash-Decoding for Long-Context Inference](https://crfm.stanford.edu/2023/10/12/flashdecoding.html)** — Introduces splitting the KV sequence across thread blocks during decode and merging partial softmax results so small batches still fill the GPU.
 
 <details>
-<summary>Show 6 more</summary>
+<summary>Show 7 more</summary>
 
 - **[Accelerating Generative AI with PyTorch II: GPT, Fast](https://pytorch.org/blog/accelerating-generative-ai-2/)** — Shows how far plain PyTorch goes for LLM decoding with torch.compile, int8 and int4 weights, speculative decoding, and tensor parallelism.
+- **[Speculative Decoding in Depth: Acceptance Maths, Draft Models, EAGLE and N-grams](https://inferenceacademy.com/learn/inf-techniques/speculative-decoding-in-depth)** — Works through the accept-reject rule, expected tokens per verification step, and speedup after draft cost, then compares drafters from EAGLE to n-gram lookup.
 - **[Fast LLM Inference From Scratch](https://andrewkchan.dev/posts/yalm.html)** — Builds a single-GPU inference engine in C++ and CUDA without libraries, profiling each step from a naive CPU loop to fused kernels.
 - **[vLLM V1: A Major Upgrade to vLLM's Core Architecture](https://vllm.ai/blog/2025-01-27-v1-alpha-release)** — Design notes on vLLM's rewritten core, covering the unified scheduler, a separate engine-core process, prefix caching, and piecewise CUDA graphs.
 - **[Optimizing AI Inference at Character.AI](https://blog.character.ai/optimizing-ai-inference-at-character-ai/)** — Shows how multi-query attention, hybrid local-global layers, cross-layer KV sharing, and int8 shrink KV memory for long conversations.
