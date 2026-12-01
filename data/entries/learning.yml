@@ -208,6 +208,24 @@
   license: Apache-2.0 WITH LLVM-exception
   added: 2026-10-27
 
+- id: gpu-puzzles
+  name: GPU Puzzles
+  url: https://github.com/srush/GPU-Puzzles
+  description: Notebook of interactive exercises by Sasha Rush that teach beginner GPU programming by writing CUDA kernels in Python with Numba.
+  section: learning/learning-paths
+  type: course
+  tags: [nvidia, cuda, python]
+  added: 2026-12-01
+
+- id: leetgpu
+  name: LeetGPU
+  url: https://leetgpu.com
+  description: Online platform with GPU programming challenges for practicing kernel writing in the browser.
+  section: learning/learning-paths
+  type: service
+  tags: [nvidia]
+  added: 2026-12-01
+
 - id: nvidia-accelerated-computing-hub
   name: NVIDIA Accelerated Computing Hub
   url: https://github.com/NVIDIA/accelerated-computing-hub
