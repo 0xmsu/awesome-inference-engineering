@@ -36,9 +36,9 @@
   "devDependencies": {
     "@types/node": "^26.6.6",
     "github-slugger": "^2.0.0",
-    "markdownlint-cli2": "^0.24.1",
+    "markdownlint-cli2": "^0.24.2",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   }
 }
