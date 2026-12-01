@@ -389,6 +389,15 @@
   tags: [llm, python]
   added: 2026-10-27
 
+- id: speculative-decoding-in-depth
+  name: "Speculative Decoding in Depth: Acceptance Maths, Draft Models, EAGLE and N-grams"
+  url: https://inferenceacademy.com/learn/inf-techniques/speculative-decoding-in-depth
+  description: Works through the accept-reject rule, expected tokens per verification step, and speedup after draft cost, then compares drafters from EAGLE to n-gram lookup.
+  section: learning/deep-dives
+  type: article
+  tags: [llm]
+  added: 2026-12-01
+
 - id: fast-llm-inference-from-scratch
   name: Fast LLM Inference From Scratch
   url: https://andrewkchan.dev/posts/yalm.html
