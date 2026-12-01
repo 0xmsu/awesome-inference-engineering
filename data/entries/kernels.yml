@@ -202,6 +202,38 @@
   license: Apache-2.0
   added: 2026-12-01
 
+- id: nki-library
+  name: NKI Library
+  url: https://github.com/aws-neuron/nki-library
+  description: Pre-built reference kernels for the AWS Neuron SDK, written in NKI for Trainium.
+  section: kernels/libraries
+  type: library
+  tags: [trainium, python]
+  via: [wafer-ai]
+  added: 2026-12-01
+
+- id: flywheel-tpu
+  name: "FlyWheel: Attention Kernels Built for the TPU"
+  url: https://arxiv.org/abs/2611.01426
+  description: TPU kernels for softmax and linear attention that cut vector work, reuse matrix operands, and overlap computation to keep matrix units busy.
+  section: kernels/libraries
+  type: paper
+  tags: [llm, tpu]
+  paper: { venue: arXiv, year: 2026 }
+  via: [wafer-ai]
+  added: 2026-12-01
+
+- id: fuse-all-moe
+  name: Fuse-All MoE Inference Kernel with Load Balancing on TPUs
+  url: https://arxiv.org/abs/2611.17857
+  description: TPU kernel design for MoE inference that fuses token collection, expert projections, activation, and output writes with load balancing.
+  section: kernels/libraries
+  type: paper
+  tags: [llm, moe, tpu]
+  paper: { venue: arXiv, year: 2026 }
+  via: [wafer-ai]
+  added: 2026-12-01
+
 # kernels/languages
 
 - id: triton
@@ -372,6 +404,36 @@
   section: kernels/languages
   type: tool
   tags: [other-asic, npu, rust]
+  added: 2026-12-01
+
+- id: triton-paper
+  name: "Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations"
+  url: https://doi.org/10.1145/3315508.3329973
+  description: Paper that introduced Triton as a tile-based intermediate language and compiler for neural network kernels.
+  section: kernels/languages
+  type: paper
+  paper: { venue: MAPL, year: 2019 }
+  via: [wafer-ai]
+  added: 2026-12-01
+
+- id: linear-layouts
+  name: "Linear Layouts: Robust Code Generation of Efficient Tensor Computation Using F2"
+  url: https://arxiv.org/abs/2505.23819
+  description: Models tensor layouts as binary matrices over F2 so a compiler can define and convert them generically; developed for Triton.
+  section: kernels/languages
+  type: paper
+  paper: { venue: arXiv, year: 2025 }
+  via: [wafer-ai]
+  added: 2026-12-01
+
+- id: pallas-design
+  name: Pallas Design
+  url: https://docs.jax.dev/en/latest/pallas/design/design.html
+  description: Design note on why JAX added Pallas as an escape hatch for hand-tuned kernels beyond what XLA compiles, and the choices behind its API.
+  section: kernels/languages
+  type: docs
+  tags: [tpu, python]
+  via: [wafer-ai]
   added: 2026-12-01
 
 # kernels/megakernels

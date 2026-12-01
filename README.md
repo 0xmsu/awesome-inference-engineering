@@ -4,7 +4,7 @@
 
 A curated, continuously verified map of inference engineering: the tools, techniques, hardware, and knowledge for serving AI models fast, cheaply, and reliably, from GPU kernels to global fleets.
 
-[![Entries](https://img.shields.io/badge/entries-691-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
+[![Entries](https://img.shields.io/badge/entries-705-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
 
 **[Website](https://0xmsu.github.io/awesome-inference-engineering/)** · **[Catalog](https://0xmsu.github.io/awesome-inference-engineering/catalog/)** · **[Contributing](CONTRIBUTING.md)** · **[JSON](https://0xmsu.github.io/awesome-inference-engineering/api/entries.json)**
 
@@ -34,7 +34,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [Quantization Toolkits](#quantization-toolkits)
   - [Number Formats & Specs](#number-formats--specs)
   - [Pruning, Sparsity & Distillation](#pruning-sparsity--distillation)
-- [Decoding Acceleration](#decoding-acceleration) <sub>22</sub>
+- [Decoding Acceleration](#decoding-acceleration) <sub>23</sub>
   - [Speculative Decoding](#speculative-decoding)
   - [Drafter Training](#drafter-training)
   - [Structured Outputs & Constrained Decoding](#structured-outputs--constrained-decoding)
@@ -43,13 +43,13 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [KV Compression & Eviction](#kv-compression--eviction)
   - [Prefix & Prompt Caching](#prefix--prompt-caching)
   - [Sparse, Linear & Hybrid Attention](#sparse-linear--hybrid-attention)
-- [Scheduling & Parallelism](#scheduling--parallelism) <sub>31</sub>
+- [Scheduling & Parallelism](#scheduling--parallelism) <sub>32</sub>
   - [Batching & Scheduling](#batching--scheduling)
   - [Prefill–Decode Disaggregation](#prefilldecode-disaggregation)
   - [Parallelism & MoE Serving](#parallelism--moe-serving)
   - [Long-Context Inference](#long-context-inference)
   - [Multi-LoRA & Multi-Tenant Serving](#multi-lora--multi-tenant-serving)
-- [Kernels & GPU Programming](#kernels--gpu-programming) <sub>67</sub>
+- [Kernels & GPU Programming](#kernels--gpu-programming) <sub>73</sub>
   - [Kernel Libraries](#kernel-libraries)
   - [Kernel Languages & DSLs](#kernel-languages--dsls)
   - [Megakernels & Superoptimizers](#megakernels--superoptimizers)
@@ -59,7 +59,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [PyTorch Compilation Stack](#pytorch-compilation-stack)
   - [Vendor Runtimes](#vendor-runtimes)
   - [Open Compiler Stacks](#open-compiler-stacks)
-- [Hardware & Accelerators](#hardware--accelerators) <sub>58</sub>
+- [Hardware & Accelerators](#hardware--accelerators) <sub>61</sub>
   - [NVIDIA](#nvidia)
   - [AMD](#amd)
   - [Google TPU](#google-tpu)
@@ -107,7 +107,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
 - [Case Studies & Engineering Blogs](#case-studies--engineering-blogs) <sub>25</sub>
   - [Production Case Studies](#production-case-studies)
   - [Engineering Blogs](#engineering-blogs)
-- [Learning Resources](#learning-resources) <sub>70</sub>
+- [Learning Resources](#learning-resources) <sub>73</sub>
   - [Books](#books)
   - [Courses](#courses)
   - [Learning Paths](#learning-paths)
@@ -378,6 +378,7 @@ Techniques that produce more useful tokens per forward pass: speculative decodin
 - **[Guidance](https://github.com/guidance-ai/guidance)** — Python programming model that interleaves prompts, generation, and grammar constraints in one program, with llguidance as its engine. <sub>MIT · ★ 22k · updated 2026-05</sub>
 - **[LM Format Enforcer](https://github.com/noamgat/lm-format-enforcer)** — Enforces JSON Schema or regex output by walking a character-level parser alongside the tokenizer prefix tree; also a vLLM backend. <sub>MIT · ★ 2k · updated 2026-04</sub>
 - **[JSONSchemaBench](https://github.com/guidance-ai/jsonschemabench)** — Real-world JSON Schemas for comparing constrained-decoding engines on coverage, speed, and output quality, plus MaskBench for mask latency. <sub>★ 106 · updated 2026-09</sub>
+- **[Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation](https://proceedings.mlr.press/v235/beurer-kellner24a.html)** 📄 — Introduces DOMINO, a constrained decoding algorithm that aligns constraints with subword tokens and uses precomputation to avoid overhead. <sub>ICML 2024 · [code](https://github.com/eth-sri/domino)</sub>
 
 ## KV Cache & Attention
 
@@ -439,6 +440,7 @@ How requests are batched and scheduled, and how models are split across GPUs and
 - **[DeepSpeed-FastGen](https://arxiv.org/abs/2401.08671)** 📄 — Introduced Dynamic SplitFuse, which builds each forward pass from prompt chunks and decode tokens to keep the batch at a steady token count. <sub>2024 · [code](https://github.com/deepspeedai/DeepSpeed-MII)</sub>
 - **[NanoFlow](https://arxiv.org/abs/2408.12757)** 📄 — Splits batches into nano-batches and overlaps compute-, memory-, and network-bound operations inside one GPU to raise serving throughput. <sub>OSDI 2025 · [code](https://github.com/efeslab/Nanoflow)</sub>
 - **[vLLM Optimization and Tuning](https://docs.vllm.ai/en/latest/configuration/optimization/)** — Covers vLLM preemption, chunked-prefill token budgets, and parallelism choices that trade throughput against latency.
+- **[Serving DNNs like Clockwork: Performance Predictability from the Bottom Up](https://www.usenix.org/conference/osdi20/presentation/gujarati)** 📄 — Model serving system built on the observation that DNN inference times are predictable, using that to control tail latency across many models. <sub>OSDI 2020</sub>
 
 ### Prefill–Decode Disaggregation
 
@@ -500,7 +502,7 @@ The GPU code underneath the engines.
 - **[DeepSelect](https://github.com/deepseek-ai/DeepSelect)** — Top-k selection kernels for the lightning indexer in DeepSeek Sparse Attention and for token samplers, on CUDA and Ascend. <sub>MIT · ★ 559 · updated 2026-11</sub>
 
 <details>
-<summary>Show 6 more</summary>
+<summary>Show 9 more</summary>
 
 - **[Marlin](https://github.com/IST-DASLab/marlin)** ⚠️ — Reference FP16xINT4 mixed-precision GEMM kernel for small-batch decoding; maintained Marlin variants now ship inside vLLM. <sub>Apache-2.0 · ★ 1.2k · updated 2024-09</sub>
 - **[cuDNN Frontend](https://github.com/NVIDIA/cudnn-frontend)** — NVIDIA's open-source C++ and Python entry point to the cuDNN graph API, with attention and MoE grouped-GEMM kernels for Hopper and Blackwell.
@@ -508,6 +510,9 @@ The GPU code underneath the engines.
 - **[oneDNN](https://github.com/uxlfoundation/oneDNN)** — Cross-platform library of optimized deep learning primitives such as matmul, convolution, and attention for x64 and AArch64 CPUs and for GPUs.
 - **[XNNPACK](https://github.com/google/XNNPACK)** — Low-level neural network operators for ARM, x86, WebAssembly, and RISC-V that TensorFlow Lite, ExecuTorch, and ONNX Runtime build on.
 - **[KleidiAI](https://github.com/ARM-software/kleidiai)** — Arm's micro-kernels for AI workloads on Arm CPUs, shipped as standalone C files that framework developers can pull in individually. <sub>Apache-2.0</sub>
+- **[NKI Library](https://github.com/aws-neuron/nki-library)** — Pre-built reference kernels for the AWS Neuron SDK, written in NKI for Trainium.
+- **[FlyWheel: Attention Kernels Built for the TPU](https://arxiv.org/abs/2611.01426)** 📄 — TPU kernels for softmax and linear attention that cut vector work, reuse matrix operands, and overlap computation to keep matrix units busy. <sub>arXiv 2026</sub>
+- **[Fuse-All MoE Inference Kernel with Load Balancing on TPUs](https://arxiv.org/abs/2611.17857)** 📄 — TPU kernel design for MoE inference that fuses token collection, expert projections, activation, and output writes with load balancing. <sub>arXiv 2026</sub>
 
 </details>
 
@@ -530,6 +535,9 @@ The GPU code underneath the engines.
 - **[Triton-Ascend](https://github.com/triton-lang/triton-ascend)** — Triton language and compiler port for Huawei Ascend NPUs, with key Triton operators from vLLM and SGLang adapted to it.
 - **[Cerebras SDK Examples](https://github.com/Cerebras/sdk-examples)** — Self-contained CSL example programs that compile with the Cerebras SDK and run on its fabric simulator or on wafer-scale hardware.
 - **[Furiosa Optimizer](https://github.com/furiosa-ai/furiosa-opt)** — Rust compiler and standard library for programming FuriosaAI NPUs.
+- **[Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations](https://doi.org/10.1145/3315508.3329973)** 📄 — Paper that introduced Triton as a tile-based intermediate language and compiler for neural network kernels. <sub>MAPL 2019</sub>
+- **[Linear Layouts: Robust Code Generation of Efficient Tensor Computation Using F2](https://arxiv.org/abs/2505.23819)** 📄 — Models tensor layouts as binary matrices over F2 so a compiler can define and convert them generically; developed for Triton. <sub>arXiv 2025</sub>
+- **[Pallas Design](https://docs.jax.dev/en/latest/pallas/design/design.html)** — Design note on why JAX added Pallas as an escape hatch for hand-tuned kernels beyond what XLA compiles, and the choices behind its API.
 
 ### Megakernels & Superoptimizers
 
@@ -631,6 +639,9 @@ Architecture guides, whitepapers, and software stacks for the chips that run inf
 - **[Pallas TPU Hardware Model](https://docs.jax.dev/en/latest/pallas/tpu/hardware.html)** — JAX documentation on the TPU memory spaces, core structure, and pipelining that Pallas kernels must account for.
 - **[TPU v4](https://arxiv.org/abs/2304.01433)** 📄 — Google's paper on the TPU v4 supercomputer, its optical circuit-switched interconnect, and embedding-accelerating SparseCores. <sub>ISCA 2023</sub>
 - **[vLLM JAX (tpu-inference)](https://github.com/vllm-project/tpu-inference)** 🧪 — Hardware plugin that serves JAX and PyTorch models on TPUs through vLLM, moving to the vllm-project/vllm-jax repository. <sub>Apache-2.0 · ★ 483 · updated 2026-11</sub>
+- **[In-Datacenter Performance Analysis of a Tensor Processing Unit](https://research.google/pubs/in-datacenter-performance-analysis-of-a-tensor-processing-unit/)** 📄 — Google's paper on the first TPU, an inference ASIC built around an 8-bit matrix multiply unit and deployed in its datacenters since 2015. <sub>ISCA 2017</sub>
+- **[Ten Lessons From Three Generations Shaped Google's TPUv4i](https://doi.org/10.1109/ISCA52012.2021.00010)** 📄 — Industrial ISCA paper on the lessons from three TPU generations that shaped the design of the TPUv4i inference chip. <sub>ISCA 2021</sub>
+- **[TPU Model Design Considerations and Optimization Guide](https://github.com/AI-Hypercomputer/tpu-codesign)** — Google's guide to model architecture, MoE, low-precision, and parallelism choices that fit Cloud TPU hardware, centered on Ironwood.
 
 ### AWS Trainium & Inferentia
 
@@ -1114,7 +1125,7 @@ Books, courses, learning paths, and long-form writing for going deeper.
 - **[Flash-Decoding for Long-Context Inference](https://crfm.stanford.edu/2023/10/12/flashdecoding.html)** — Introduces splitting the KV sequence across thread blocks during decode and merging partial softmax results so small batches still fill the GPU.
 
 <details>
-<summary>Show 6 more</summary>
+<summary>Show 9 more</summary>
 
 - **[Accelerating Generative AI with PyTorch II: GPT, Fast](https://pytorch.org/blog/accelerating-generative-ai-2/)** — Shows how far plain PyTorch goes for LLM decoding with torch.compile, int8 and int4 weights, speculative decoding, and tensor parallelism.
 - **[Fast LLM Inference From Scratch](https://andrewkchan.dev/posts/yalm.html)** — Builds a single-GPU inference engine in C++ and CUDA without libraries, profiling each step from a naive CPU loop to fused kernels.
@@ -1122,6 +1133,9 @@ Books, courses, learning paths, and long-form writing for going deeper.
 - **[Optimizing AI Inference at Character.AI](https://blog.character.ai/optimizing-ai-inference-at-character-ai/)** — Shows how multi-query attention, hybrid local-global layers, cross-layer KV sharing, and int8 shrink KV memory for long conversations.
 - **[DeepSeek-V3/R1 Inference System Overview](https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md)** — First-hand account of serving V3/R1 with cross-node expert parallelism, a prefill-decode split, compute-communication overlap, and load balancing. <sub>CC0-1.0 · ★ 8.1k · updated 2025-05</sub>
 - **[Deploying DeepSeek with PD Disaggregation and Large-Scale Expert Parallelism](https://www.lmsys.org/blog/2025-05-05-large-scale-ep/)** — Reproduces DeepSeek-style serving in SGLang on 96 H100s by combining prefill-decode disaggregation, DeepEP, two-batch overlap, and EPLB.
+- **[From Naive to Near-Peak: Building High-Performance GEMM Kernels with Gluon](https://rocm.blogs.amd.com/software-tools-optimization/gluon-gemm-tutorial/README.html)** — AMD walkthrough of ten versions of an FP16 GEMM kernel in Gluon on MI355, then the same design applied to BF8 and MXFP4.
+- **[An Educational GEMM Ladder for Helios GPUs](https://rocm.blogs.amd.com/software-tools-optimization/hipkittens-gemm-ladder/README.html)** — Ladder of BF16 GEMM kernels in HipKittens that progressively adopts the hardware features of AMD's Helios platform.
+- **[Feeding the Matrix Cores: Assembly FP4 GEMM Kernel Design on AMD Instinct MI455X GPUs](https://rocm.blogs.amd.com/software-tools-optimization/mi450-asm-fp4-gemm-opt/README.html)** — Explains the hand-written assembly FP4 GEMM kernels in AITER for MI455X, from tile sizing and Tensor Data Mover loads to loop pipelining.
 
 </details>
 
