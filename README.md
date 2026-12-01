@@ -167,7 +167,7 @@ The runtimes that actually execute models: batching requests, managing the KV ca
 - **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — Inference library for consumer NVIDIA GPUs built around the QTIP-based EXL3 format, with tensor parallelism and TabbyAPI as its server. <sub>MIT · ★ 1.9k · updated 2026-11</sub>
 - **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** — Single-executable llama.cpp distribution with a bundled web UI and compatible APIs, plus image, speech, and music generation. <sub>AGPL-3.0 · ★ 12k · updated 2026-11</sub>
 - **[TextGen (text-generation-webui)](https://github.com/oobabooga/textgen)** — Desktop app and API for local models that switches between llama.cpp, ExLlamaV3, and Transformers backends, with portable builds. <sub>AGPL-3.0 · ★ 48k · updated 2026-08</sub>
-- **[Foundry Local](https://github.com/microsoft/foundry-local)** — Microsoft's on-device runtime and SDKs that pick NPU, GPU, or CPU execution through ONNX Runtime for apps that embed local models. <sub>MIT AND LicenseRef-Proprietary</sub>
+- **[Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local)** — Microsoft's on-device runtime and SDKs that pick NPU, GPU, or CPU execution through ONNX Runtime for apps that embed local models. <sub>MIT AND LicenseRef-Proprietary</sub>
 - **[Lemonade](https://github.com/lemonade-sdk/lemonade)** — Local server with OpenAI-, Anthropic-, and Ollama-compatible APIs, tuned by AMD engineers for Ryzen AI NPUs and Radeon GPUs. <sub>Apache-2.0 · ★ 6.3k · updated 2026-11</sub>
 
 ### Hybrid CPU–GPU & Offloading
@@ -587,9 +587,9 @@ Whole-graph compilers and vendor runtimes that turn a model into an optimized ex
 ### Vendor Runtimes
 
 - **[TensorRT](https://docs.nvidia.com/deeplearning/tensorrt/latest/)** ⭐ — NVIDIA's inference optimizer and runtime; version 11 removed weakly typed networks, implicit quantization, and IPluginV2. <sub>proprietary · ★ 13k · updated 2026-11</sub>
-- **[ONNX Runtime](https://github.com/microsoft/onnxruntime)** ⭐ — Cross-platform runtime for ONNX graphs that applies graph optimizations and dispatches to execution providers like CUDA, TensorRT, and QNN.
+- **[ONNX Runtime](https://onnxruntime.ai/docs/)** ⭐ — Cross-platform runtime for ONNX graphs that applies graph optimizations and dispatches to execution providers like CUDA, TensorRT, and QNN.
 - **[TensorRT for RTX](https://docs.nvidia.com/deeplearning/tensorrt-rtx/latest/)** — Lightweight TensorRT variant for RTX PCs and workstations that finishes engine optimization just-in-time on the end user's GPU. <sub>proprietary · ★ 117 · updated 2026-10</sub>
-- **[ONNX Runtime GenAI](https://github.com/microsoft/onnxruntime-genai)** — Generation loop on top of ONNX Runtime with KV cache handling, sampling, and a model builder that exports LLMs to optimized ONNX.
+- **[ONNX Runtime GenAI](https://onnxruntime.ai/docs/genai/)** — Generation loop on top of ONNX Runtime with KV cache handling, sampling, and a model builder that exports LLMs to optimized ONNX.
 - **[OpenVINO](https://github.com/openvinotoolkit/openvino)** — Intel's toolkit for converting, optimizing, and running models on Intel CPUs, integrated and discrete GPUs, and NPUs. <sub>Apache-2.0 · ★ 13k · updated 2026-11</sub>
 - **[OpenVINO GenAI](https://github.com/openvinotoolkit/openvino.genai)** — C++ and Python pipelines for LLMs, VLMs, Whisper, and image generation on OpenVINO, with continuous batching and speculative decoding. <sub>Apache-2.0 · ★ 632 · updated 2026-11</sub>
 - **[MIGraphX](https://github.com/ROCm/AMDMIGraphX)** — AMD's graph compiler for ROCm that imports ONNX models, fuses operators, and tunes kernels for Instinct and Radeon GPUs. <sub>MIT · ★ 342 · updated 2026-11</sub>
