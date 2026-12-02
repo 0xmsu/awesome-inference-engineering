@@ -337,6 +337,16 @@
   pricing: commercial
   added: 2026-10-27
 
+- id: vectoree
+  name: Vectoree
+  url: https://vectoree.ai
+  description: Hosted OpenAI-compatible API that routes to many model providers behind one project key, with pay-as-you-go billing.
+  section: providers/aggregators
+  type: service
+  tags: [llm]
+  pricing: commercial
+  added: 2026-12-02
+
 - id: shadeform
   name: Shadeform
   url: https://shadeform.com/
