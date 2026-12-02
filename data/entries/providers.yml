@@ -337,6 +337,16 @@
   pricing: commercial
   added: 2026-10-27
 
+- id: inferbase
+  name: Inferbase
+  url: https://inferbase.ai/docs
+  description: Hosted gateway that picks a model per request across managed models and the caller's own provider keys, and returns the routing decision with each response.
+  section: providers/aggregators
+  type: service
+  tags: [llm]
+  pricing: commercial
+  added: 2026-11-30
+
 - id: shadeform
   name: Shadeform
   url: https://shadeform.com/
