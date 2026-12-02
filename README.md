@@ -4,7 +4,7 @@
 
 A curated, continuously verified map of inference engineering: the tools, techniques, hardware, and knowledge for serving AI models fast, cheaply, and reliably, from GPU kernels to global fleets.
 
-[![Entries](https://img.shields.io/badge/entries-713-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
+[![Entries](https://img.shields.io/badge/entries-714-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
 
 **[Website](https://0xmsu.github.io/awesome-inference-engineering/)** · **[Catalog](https://0xmsu.github.io/awesome-inference-engineering/catalog/)** · **[Contributing](CONTRIBUTING.md)** · **[JSON](https://0xmsu.github.io/awesome-inference-engineering/api/entries.json)**
 
@@ -97,7 +97,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [Robotics & Embodied AI](#robotics--embodied-ai)
   - [Diffusion Language Models](#diffusion-language-models)
   - [Classical ML & RecSys](#classical-ml--recsys)
-- [Providers & Clouds](#providers--clouds) <sub>41</sub>
+- [Providers & Clouds](#providers--clouds) <sub>42</sub>
   - [Model APIs & Serverless Inference](#model-apis--serverless-inference)
   - [Serverless GPU Platforms](#serverless-gpu-platforms)
   - [GPU Clouds](#gpu-clouds)
@@ -1026,6 +1026,7 @@ Commercial places to run inference. Listed for completeness and marked 💲; no 
 
 - **[OpenRouter](https://openrouter.ai/docs/quickstart)** — Single API and credit balance that routes requests to models from many providers, with provider selection, fallbacks, and per-request data policies.
 - **[Vercel AI Gateway](https://vercel.com/docs/ai-gateway)** 💲 — Hosted endpoint from Vercel that fronts models from many providers behind one key, with routing, fallbacks, and usage observability.
+- **[Vectoree](https://vectoree.ai)** 💲 — Hosted OpenAI-compatible API that routes to many model providers behind one project key, with pay-as-you-go billing.
 - **[Shadeform](https://shadeform.com/)** 💲 — GPU marketplace that provisions instances across many cloud providers from one console, with centralized billing and support.
 - **[SF Compute](https://sfcompute.com/)** 💲 — GPU cloud offering VMs, bare metal, and managed Slurm, with a scheduler that lets tenants sell unused reserved capacity back to others.
 
