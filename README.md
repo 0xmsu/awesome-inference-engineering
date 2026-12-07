@@ -4,7 +4,7 @@
 
 A curated, continuously verified map of inference engineering: the tools, techniques, hardware, and knowledge for serving AI models fast, cheaply, and reliably, from GPU kernels to global fleets.
 
-[![Entries](https://img.shields.io/badge/entries-714-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
+[![Entries](https://img.shields.io/badge/entries-715-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
 
 **[Website](https://0xmsu.github.io/awesome-inference-engineering/)** · **[Catalog](https://0xmsu.github.io/awesome-inference-engineering/catalog/)** · **[Contributing](CONTRIBUTING.md)** · **[JSON](https://0xmsu.github.io/awesome-inference-engineering/api/entries.json)**
 
@@ -49,7 +49,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [Parallelism & MoE Serving](#parallelism--moe-serving)
   - [Long-Context Inference](#long-context-inference)
   - [Multi-LoRA & Multi-Tenant Serving](#multi-lora--multi-tenant-serving)
-- [Kernels & GPU Programming](#kernels--gpu-programming) <sub>73</sub>
+- [Kernels & GPU Programming](#kernels--gpu-programming) <sub>74</sub>
   - [Kernel Libraries](#kernel-libraries)
   - [Kernel Languages & DSLs](#kernel-languages--dsls)
   - [Megakernels & Superoptimizers](#megakernels--superoptimizers)
@@ -565,6 +565,7 @@ The GPU code underneath the engines.
 
 - **[KernelBench](https://github.com/ScalingIntelligence/KernelBench)** ⭐ — Stanford benchmark of PyTorch operators and models that LLMs must rewrite as correct, faster GPU kernels; introduced at ICML 2025. <sub>MIT · ★ 1.3k · updated 2026-03</sub>
 - **[KernelBench-Verified](https://arxiv.org/abs/2607.16241)** 📄 — Shows how reward hacking inflates KernelBench speedups and adds TF32 baselines, hidden multi-distribution tests, and memory metrics. <sub>arXiv 2026</sub>
+- **[kernelbench.com](https://kernelbench.com/)** — Independent, reward-hack audited leaderboard for coding agents optimizing pure-CUDA inference operators and decode megakernels, with public traces.
 - **[FlashInfer-Bench](https://github.com/flashinfer-ai/flashinfer-bench)** — Kernel tasks and workloads captured from LLM serving, with tooling to swap verified AI-written kernels into SGLang and vLLM. <sub>Apache-2.0 · ★ 313 · updated 2026-09</sub>
 - **[SOL-ExecBench](https://github.com/NVIDIA/SOL-ExecBench)** — Scores AI-written kernels in several DSLs against an analytical B200 speed-of-light bound, with correctness and reward-hack checks. <sub>Apache-2.0 · ★ 347 · updated 2026-07</sub>
 - **[KernelGuard](https://icml.cc/virtual/2026/67922)** 📄 — Integrity layer of static rules, physics-floor timing checks, and an LLM judge that catches reward-hacked submissions in kernel competitions. <sub>ICML 2026</sub>
