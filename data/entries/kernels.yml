@@ -601,6 +601,17 @@
   via: [wafer-ai]
   added: 2026-10-27
 
+- id: kernelbench-com
+  name: kernelbench.com
+  url: https://kernelbench.com/
+  description: Independent, reward-hack audited leaderboard for coding agents optimizing pure-CUDA inference operators and decode megakernels, with public traces.
+  section: kernels/ai-generated
+  type: benchmark
+  tags: [agents, nvidia, cuda, python]
+  repo: Infatoshi/kernelbench.com
+  verified: 2026-12-07
+  added: 2026-12-07
+
 - id: flashinfer-bench
   name: FlashInfer-Bench
   url: https://github.com/flashinfer-ai/flashinfer-bench
