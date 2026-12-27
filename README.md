@@ -4,7 +4,7 @@
 
 A curated, continuously verified map of inference engineering: the tools, techniques, hardware, and knowledge for serving AI models fast, cheaply, and reliably, from GPU kernels to global fleets.
 
-[![Entries](https://img.shields.io/badge/entries-715-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
+[![Entries](https://img.shields.io/badge/entries-716-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
 
 **[Website](https://0xmsu.github.io/awesome-inference-engineering/)** · **[Catalog](https://0xmsu.github.io/awesome-inference-engineering/catalog/)** · **[Contributing](CONTRIBUTING.md)** · **[JSON](https://0xmsu.github.io/awesome-inference-engineering/api/entries.json)**
 
@@ -97,7 +97,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
   - [Robotics & Embodied AI](#robotics--embodied-ai)
   - [Diffusion Language Models](#diffusion-language-models)
   - [Classical ML & RecSys](#classical-ml--recsys)
-- [Providers & Clouds](#providers--clouds) <sub>42</sub>
+- [Providers & Clouds](#providers--clouds) <sub>43</sub>
   - [Model APIs & Serverless Inference](#model-apis--serverless-inference)
   - [Serverless GPU Platforms](#serverless-gpu-platforms)
   - [GPU Clouds](#gpu-clouds)
@@ -985,6 +985,7 @@ Commercial places to run inference. Listed for completeness and marked 💲; no 
 - **[Together AI](https://docs.together.ai/intro)** 💲 — Hosted API for open and partner models across chat, image, video, speech, and rerank, with dedicated model and container endpoints and post-training.
 - **[Fireworks AI](https://docs.fireworks.ai/getting-started/introduction)** 💲 — Inference platform with serverless and dedicated deployments for open models, plus batch, fine-tuning, custom model upload, and reserved throughput.
 - **[Baseten Model APIs](https://www.baseten.co/products/model-apis/)** 💲 — Hosted APIs for open models that run on the Baseten inference stack, alongside dedicated deployments of custom models on the same platform.
+- **[GreenPT](https://docs.greenpt.ai/get-started)** 💲 — OpenAI-compatible API for open-weight models, embeddings and speech recognition with EU inference by default and a separate US endpoint.
 - **[DeepInfra](https://docs.deepinfra.com/)** 💲 — Pay-per-use API for open models covering chat, embeddings, reranking, image, and speech, with batch processing and private or LoRA-adapted deployments.
 - **[Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers/index)** 💲 — Router that reaches partner inference providers through one Hugging Face token and an OpenAI-compatible endpoint, with provider selection policies and failover.
 - **[GroqCloud](https://console.groq.com/docs/overview)** — API for open models served on Groq hardware, with OpenAI-compatible endpoints, tool use, speech models, and batch and flex service tiers.

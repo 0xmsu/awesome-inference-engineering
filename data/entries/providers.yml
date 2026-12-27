@@ -29,6 +29,16 @@
   pricing: commercial
   added: 2026-10-27
 
+- id: greenpt
+  name: GreenPT
+  url: https://docs.greenpt.ai/get-started
+  description: OpenAI-compatible API for open-weight models, embeddings and speech recognition with EU inference by default and a separate US endpoint.
+  section: providers/model-apis
+  type: service
+  tags: [llm, embeddings, speech, datacenter]
+  pricing: commercial
+  added: 2026-12-27
+
 - id: deepinfra
   name: DeepInfra
   url: https://docs.deepinfra.com/
