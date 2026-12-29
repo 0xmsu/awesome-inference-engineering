@@ -293,6 +293,17 @@
   tags: [llm, speech, diffusion, amd, npu, local, cpp]
   added: 2026-10-27
 
+- id: pascal-mt-sm61
+  name: pascal-mt-sm61
+  url: https://github.com/omnidocai/pascal-mt-sm61
+  description: Specialized Pascal sm_61 DP4A CUDA engines for Hy-MT3-1.8B and Index-Translate-2B, with an OpenAI-compatible dynamic-batching server.
+  section: engines/local
+  type: tool
+  tags: [llm, nvidia, local, cuda, python]
+  license: LicenseRef-MIT-NC
+  verified: 2026-12-29
+  added: 2026-12-29
+
 # --- engines/hybrid-offloading ---
 
 - id: ktransformers
