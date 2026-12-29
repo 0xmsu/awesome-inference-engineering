@@ -4,7 +4,7 @@
 
 A curated, continuously verified map of inference engineering: the tools, techniques, hardware, and knowledge for serving AI models fast, cheaply, and reliably, from GPU kernels to global fleets.
 
-[![Entries](https://img.shields.io/badge/entries-715-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
+[![Entries](https://img.shields.io/badge/entries-716-0a7e5c)](#contents) [![Last verified](https://img.shields.io/badge/verified-2026--11--30-0a7e5c)](data/generated/metadata.json) [![Content license: CC0-1.0](https://img.shields.io/badge/content-CC0--1.0-lightgrey)](LICENSE)
 
 **[Website](https://0xmsu.github.io/awesome-inference-engineering/)** · **[Catalog](https://0xmsu.github.io/awesome-inference-engineering/catalog/)** · **[Contributing](CONTRIBUTING.md)** · **[JSON](https://0xmsu.github.io/awesome-inference-engineering/api/entries.json)**
 
@@ -13,7 +13,7 @@ A curated, continuously verified map of inference engineering: the tools, techni
 ## Contents
 
 - [Start Here](#start-here) <sub>10</sub>
-- [Inference Engines](#inference-engines) <sub>46</sub>
+- [Inference Engines](#inference-engines) <sub>47</sub>
   - [Datacenter Engines](#datacenter-engines)
   - [Local & Desktop Runtimes](#local--desktop-runtimes)
   - [Hybrid CPU–GPU & Offloading](#hybrid-cpugpu--offloading)
@@ -169,6 +169,7 @@ The runtimes that actually execute models: batching requests, managing the KV ca
 - **[TextGen (text-generation-webui)](https://github.com/oobabooga/textgen)** — Desktop app and API for local models that switches between llama.cpp, ExLlamaV3, and Transformers backends, with portable builds. <sub>AGPL-3.0 · ★ 48k · updated 2026-08</sub>
 - **[Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local)** — Microsoft's on-device runtime and SDKs that pick NPU, GPU, or CPU execution through ONNX Runtime for apps that embed local models. <sub>MIT AND LicenseRef-Proprietary</sub>
 - **[Lemonade](https://github.com/lemonade-sdk/lemonade)** — Local server with OpenAI-, Anthropic-, and Ollama-compatible APIs, tuned by AMD engineers for Ryzen AI NPUs and Radeon GPUs. <sub>Apache-2.0 · ★ 6.3k · updated 2026-11</sub>
+- **[pascal-mt-sm61](https://github.com/omnidocai/pascal-mt-sm61)** — Specialized Pascal sm_61 DP4A CUDA engines for Hy-MT3-1.8B and Index-Translate-2B, with an OpenAI-compatible dynamic-batching server. <sub>LicenseRef-MIT-NC</sub>
 
 ### Hybrid CPU–GPU & Offloading
 
