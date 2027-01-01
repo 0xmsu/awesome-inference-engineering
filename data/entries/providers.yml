@@ -347,6 +347,16 @@
   pricing: commercial
   added: 2026-11-30
 
+- id: supertoken
+  name: SuperToken
+  url: https://supertoken.id/en/
+  description: Prepaid hosted gateway with OpenAI- and Anthropic-compatible endpoints for 20 paid models, billed from prepaid IDR packages.
+  section: providers/aggregators
+  type: service
+  tags: [llm]
+  pricing: commercial
+  added: 2027-01-01
+
 - id: shadeform
   name: Shadeform
   url: https://shadeform.com/
